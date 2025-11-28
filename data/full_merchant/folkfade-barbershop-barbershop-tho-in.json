@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/FOLK%26FADE+BARBERSHOP%7C+BARBERSHOP+TH%E1%BA%A2O+%C4%90I%E1%BB%80N/data=!4m7!3m6!1s0x31752700fe05820f:0xa55ae918c1db599d!8m2!3d10.8020288!4d106.7292459!16s%2Fg%2F11xtxd25v9!19sChIJD4IF_gAndTERnVnbwRjpWqU?authuser=0&hl=en&rclk=1",
+  "name": "FOLK&FADE BARBERSHOP| BARBERSHOP THẢO ĐIỀN",
+  "address": "44a Đường số 54, Thảo Điền, Thủ Đức, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 192,
+  "phone": "+84 707 881 668",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8020288,
+    "longitude": 106.7292459
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwPhgHpHg848cB3ykCP7g09CTnSp3Z46Mt74iEsZihtlODErJuPxXpZfBBN2YQRWfhK37kO4AEVo_6mBEjLccck9NMyxTv1npcKMcDJeYGxX3QoBG8kUQWRJ3nz50aXngimPSvcyfh6IEsS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPdDMMPDdp1356gBOxLW5F3_WMXfz-sU3MZRVt-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6L-gqalZ2mw7sX6wJ_uiZu_M8yE2zrVe0w27mB2nx7s8ADWEIm-lHszJ1FHdJufQzXFU23xdz6dQi5MWCmu2a_2X_XGwtwK50Yo1vtqOChrjYdw9E_nSFLYx063UKKv74R8MEi3A1neNF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOGOA_TEnvOsP8AA3yiP8ahtRDfgNuGv8e8je4V=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzISsJWhLd0qszDKB-PtWAHG7SDRSbGtBhmKSv9x_mmm1gc99BdTNDqzPIDImE-cz1x2ZtQkEWR9WMG-Y1WSeK2pjL0mYunAfY-GlovkucCEQosq8UpAexXeTOqOY-iNAfUXB4Euujv2C5U=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyP3mwvLWMnXgV7yglA8ZlCpTze8CPVgfhgP2mCGe_gA6ooFVPf-B1U3BQOyPQmtqf3Czuhn9L13fGg_aRcp4nMgs-zMK9DiGasCU8sL9z1mAerxncsmH189iHZmpAnp6b-DkpEujczoAY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMbyQKXBRuFAZ_VqG75c7QLM_0LqlZ_pXod1CUO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyRI5HOEId3Hg7NejJyGUdlPVMwnSxCljwFkQRlLj2Ms1H5sfH3IbtcVnkO1U0ol7z59q0OXHWAZVfmcuHIZevrJH0Ar7lIVFpq6nQNb2AHo-zfhvP9lIudRUABzXwNI_ixFnxim7nsPTMg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOuEKNfJblcJAReJtZfHbqrnNd9hbtJs9K9VTcX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxCw6iJ_hQCUv15qn0NmdIV3HEypvvxRRwyucf6u1kwMOcozucsXUCYe1PCkVuCdRGmh-vq9s3YAboW40a8bB1uVHSe9OJcEOrA_e2BcaTlHPwPnBbWKeo6Aj1iUYzfplOXxWGptTtIJABj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxEuKlRcYpU8AECS-NkW4IyF0zkHG211v4ghdqDEOHf_CHTVauA5V9wQSig3YdGAZ3ON_gz7LvEx2OmFJuEWC12EDMWyi7mIbNfLzMPcwCBQFKGz5cXZ46LiaG17MnE0SrVmr9YmT3L383W=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzd6aTxrx0fojk3UxNVsbDyDQt-6TOkE6hBknbZ2zbmbTwnT0L8Tnrj9lgdOp9p5YF0wZwHudX940E8dPqMqdr4A9CW_IfKj2MTP1a_z935xsAeyFXVscdnS6Dxe93m0qT8_nizwpbpsCLB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzHSxhuCGeMLM5N5I5sj7Sa2NQWNDqcV0WsiP-Ke9x67XaMv92ORFTqMSfCjleolEC3RvbrzS6VyEad_DjdISbDitmJFpOUkNytZoHqUhGUGEmYq-WDbjaPOiaL4cYGDqArB9u1l9fj7oaZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzEr9nfU6acPc8DGLQafPQWeD02f2_GlheevgwXb1L6yJXNXkTU6ZnPOKvrGMN9YL7p9URhNO-OLbNIcNQ9BuOlFfKLaHteMvzLXtq8VlKPlbzZQHvzHj0rLZHn0lZpTLGMuZvQQAn0fLU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzSFTGT7bdcXQ9SJeeTNfxvZ6Y8oVgyK0NwUc0biVWlia_e_83tEtzTNR88rzAQ-Gc9sREbZPiJpMfeGXXP2OhBPlE04eQ2hTclA9wlAnaQe39TsV8d70MvGB_cnr6YaoeHFLIFAO6qkhdi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5LyZFJK7tGve8zRLjf5NN738zk7KzYTXeUGoZ366Yeze2GYOcBHQadQmHv7YjVUXIJ2FR7KJ_Ng_Le0rJJq9H0ohvzAnXV1Kwy0bySnZK_QoZJXD72MmMedNrkwZhyfehu4d5KPTMMR2S=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyBkBiG3JUX8Bk_5_wwmh8DTC15SsISYDnAUXRTcvue1DkMWZv99P7wPl21d5h2-UPpb4NOvxWnApq81v1l-N-IR_NfSUkFwkpehmtIHuycqsKUl2vdh7IhHa2Lw0RMEdFTqtr9Du-6fXkC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWF1Opx2fCRCt3ylFQahWGB22hHaUk67hdFHCGKyKUMF0UX4AWOhwtI8y9whubTvOZFB9iu3eBg8cL8IxTwQJhEDfd1mJ9ok1vS9sePMj1xqeOH48q8nc_rBlzoaHMqgE5Q5FO-dAUlb4L=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxORoJ-GRZi7rZJjITDFd_peU7vc8FnSnmF5MNUn5IKfPirG3F0U4EefyHAKgnlfNiUplcSl2oxSjWzBxcl6asEPVLg2lIa-l3kTn24Agg8WkrqH9wTgjVfHMab6sEbNx-Xe433FGwxB_8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxXMdAivt44RLLwK8rU98ic1wTNwZAgSoBfLtqnzG3kWNvBStXV3gmYW2EyUCVoeNUCwodgzIPyUMdeGlvyPTUY7FPDeAA0SjWsOTn4_PkNyFvl4YKfR93YLW-OIB9jnBXCj30aur8-GUSb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy_U2sef0LR9FVOc4OKJ1R2gQlqjLn7hyAVrSBv3ABGxyZO_pQvgw0RnA-_U4t43VI5j8LffgwcIkUW11HMbjLz7epsvTb-4ZEzbIsbfyn0o2pyzKQPcUQHS2mTWyJaDDkyPAvY-0kH9AyP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyp4bCOqjCJZRDixJsrHWb2n7i_rew1k-t8IAXoqUqLltyW3WVAmeSZ65SzWPVl5GyVj10iHSZ4abpPWBR8cQHaKknxIUKKnbGcXlBxpATjklPL2FTNsSvJV1b8rqwdQ6ucw-OvmCNKhJg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxfobDzmdyzAuMMVpr6VQxr_ZRwt7FJPz4_rBN4OGhLpQBmBHdfIHTUuVXKB1F0kY9mkTFpe_J73TWLV4uVZSMz9GD1DeTbMdCag-OVCl7KUN0uuYoDjpPAJdpGqXo5oCmN-MKkDRbrJjat=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUSHL_eet4UNwlQxfz53xnFUIvI1yTxznKFZnNia_0JBqDzxs1Af4mqRAxv5ulfS3d9_mCaOLsPyBZEEMPB6ACVgykOuqwqXo9vQWzI0vEwn0iX7P8mhwEucRLFK1zDNyjEu5NubQvhJY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlWS8LILcxfA-_5NM2u_wBn3Il9gSpsir_DnjqiiznP0V2k-c_VzKWPB7XF_r4baxD1JY5lZRcUNSIbJtzKfLWalV6jzvtZ48ZYhQU_5ezCdxD4o39aUG3-i2lpeMMHGavvXpK4Uix5yCR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwfDjMtXDB8aEgvnnr0bhPxyQJO3pKSa0FCGOiaV8OQNs2OIjE_nLvzxCnIHEc8d6wS450hqU7WhmAxBzdrjS_SsxVqQoFXv1FVU-tlPaWmbwiRvy_jIeAAxrE_pjMZLA68ro1YUcnxG42e=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzoeeeiIqgFNQObU1WfFc86bhABZdIJ-MnjuIehtLyNwfQ9qgpB1U7JT3yfxee2PRpfG3oKub6H3Xr5Vl6OfPUc8y4u9g4KM_NbvItBpKxUPuy6GeH5wJ6Mzds9YhQH9zK8gQdUIfJ60xI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz1FNqbvBE5vmnT5dhmsJefcDsc5AoxohAXYbm_y_4mpsB-i45Tm0Dd9IVuAPJofsW3Y4e8LTn1UNswHuhiPmLGEypI7Q91i388xt3ZnSA2D3JR4AOY2N7RW09FLpo9U_BezJOfxAErCicK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkIjkAt65CsYLvH6zUmzzQZlu66TXogoUgg59RAYi4nPpYtC2-8wBB9OiOSpP79PPE3-Ro9qDhpSlqzWcBr9sjlRUl1wumMy1zlMK7Lv1QlTi6KLchLAzDXP6It1ncNgbX1OJ5uQb8NrGC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzRRah7ZOyRmKliY4s0CmIssw1zAFLKLobuaiN_zB9ulJeVaLK5c9QA6ehUf8Zr6Fvp49l0l4sZpMm7bXa5FPVeWXqXG_ZIOA_i2edKRjuFZs2b6AHFqdn8vvpbv_u12Hiiv9wgu89DoaTF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwAjot-vqo7HiMbBwJ3erP_VnRUOtFzk2kSs6yRwmGaIYXXOuVH9poTYLVpGGuQxR6zqQFyZFzfZpRm5agXcpbZFDnklOiPTIWCJPciMJBlmqJDIfYtojsCv2YcrV0cmaQENKgbjTtdPnY7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxR-3d17qSORuNZ2czlxMb7jOAsu_EORAQelMY_qQA9-9McBwUG91eFmBgIOzTWU7yhwaCb0Gi2oL-u8q3XNlE4uPUcMH1Yj9hy81clZCt6nSk3kQGjacYYg_qFJDlYIsSohf4NDn932ZcS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxAvSz1bPAdz9I227FVKsy1ZMf8uLXvfmA0z7348sRWV0EHCZrZNAKA6Z5d9940HjWkgWdkH2x4Fvc_DAERBrbfnDJ0hBs_hz2An5rZaVgSfL2HCAFxmSwjvqahy46H-tqaJw59o1NVv0JT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyxZgd4WZLRIj2ETfhGwzTnwNOTluynp9BZgq3pzxvf4_hBJ0520oh0cGffRFmWQcVHkxlczyBTtdnNzLgdijGMgTeG2e9jIC4_4Z10QulSYQ9nu7Fyig9ZXg2iw64oavnak-fIl3qbpFmg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwyrrGvAqvEQK1BaMczkQF0g4jMGMTScrwOyBmedYMXNa5M3ioaVYaxFEz04Mi-jUmHIdrCUpSHx4olpIHxR_TyxwWDr81jy3LrXAVu4Hd9zOgKYkOO8Oz7l7_Op9DInU7XxKw16bCaFieP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwBB-EhgELAKzeiPngyqDwsonQWnxIsEfaOIOe_h_m6NoJFGt5L77S-zvhm7vURzfhXMFngzz1uQlDvJRwXFcEc7Pai9yh5AUxO-HijxdjtpGb0i2MyTkIOMFrKQ0AIGvhZ70sJv_K5jYXq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxgUdcaCvjd4QTQvhXl7LrWExFR3hjWOLivVZJXyP6PX7icqTJ42GmQTnfwMwN29yOqOSiD8fC4BmgqEfLw-7shlJ6IK_LCq4-4IIajvYQzLDOXDD8jeIFgqVNgpakdi9eX4weIYzDJZ6Kk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwbYIX51Pp6ZKgEsBf7REmfgKXYmFnC21c7WKskcBDoKTOYLL2q2niw2JWWxiKaLBQdHkITvqcv0puKqCWGVRa5LKSH1YcSa0D398loEzRRRH2dhIK798hfymWDPyE7Xi9RU948OpB-8Us6=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "dong hoe kim",
+      "rating": 5,
+      "time": "4 hours ago",
+      "text": "I highly recommend Tao Diem’s best barbershop they’re friendly and incredibly skilled."
+    },
+    {
+      "author": "valeron",
+      "rating": 5,
+      "time": "a day ago",
+      "text": "Good service, excellent haircut by Khoa"
+    },
+    {
+      "author": "Phuong Pham",
+      "rating": 5,
+      "time": "a day ago",
+      "text": "Khuyên các bạn tới đây trải nghiệm mọi thứ đều tốt nhân viên thân thiện"
+    },
+    {
+      "author": "Xuan Pham",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Tôi đã đến đây trải nghiệm và cảm nhận được dịch vụ tốt tại đây khuyên các bạn đến đây"
+    },
+    {
+      "author": "Christoph Carsten",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Fantastic barber experience - such attention to detail is unprecedented. Make sure to bring some time, and you will enjoy it! Dang Khoa took great care of hair and beard."
+    },
+    {
+      "author": "Giang To",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "I’ve been getting my hair cut by Khoa for a while now and he never disappoints. He’s extremely attentive, takes his time to understand the style I want, and always delivers a clean, sharp cut. The fade is smooth, the line-up is precise, and …"
+    },
+    {
+      "author": "Jesse Peterson",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Great fade"
+    },
+    {
+      "author": "John Ellis",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "Excellent service"
+    },
+    {
+      "author": "Chiêu Hoài",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "So beautiful and professional, my brother loves it and keeps praising it."
+    },
+    {
+      "author": "Hoang Vu",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "The boss is cheerful and enthusiastic, 10 points"
+    }
+  ]
+}

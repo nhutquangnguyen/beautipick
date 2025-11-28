@@ -1,0 +1,105 @@
+{
+  "url": "https://www.google.com/maps/place/Massage+Queen/data=!4m7!3m6!1s0x317529c0e7ed3065:0x24394eed84176d9b!8m2!3d10.7920459!4d106.692945!16s%2Fg%2F11jj5zjkzz!19sChIJZTDt58ApdTERm20XhO1OOSQ?authuser=0&hl=en&rclk=1",
+  "name": "Massage Queen",
+  "address": "93 Trần Quang Khải, Phường Tân Định, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.1,
+  "total_reviews": 81,
+  "phone": "+84 888 216 666",
+  "website": null,
+  "category": "Massage spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7920459,
+    "longitude": 106.692945
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipPA7OExhS6lvIuxWlZId8PeV-bYjgB5XVchtMn2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJevp8N4jNxdEqbEX_PgyZHYqupYhlfuE_AdLBDfKofN8uPeozh0Dj8BV5TeeKA9Ww-pLXVkkIqxOdxugFKGqD8NN4Z5LLR2INyJ_8i1HgomgwbVuSCMZfNTwoCgZt9lNQ2AXP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPL3GEpFzJtLMEZYZVdAB6UXYaheFoLBkSxqjsx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyJNi5EQJYa3WvWdmcOBapa1e2DBOhGHBMbVyEEHjuyQCDvhqi7_UnLDIvHscHhBbnyn0R6o-q6txas9EsnGEZ06UIgQTefxCeiMw4vXwbIF6EbjALVbhQpT57Jo6d4MCeUvD-2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP_sFrj2w6VNsCDCoH6XadYXCZQbl1N1YbJrLb2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM88lV-OInsidaDbOUE-FQ_olr6PJLpv9OjTV2F=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNJYsGbjvL0D6vcyZAApuTbskBtAW5Gnw91_pGZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP64Ehjt8QAOy4wp3KYkDL5Sp-VezhLzgb3BYDq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPzYLRHoIFjlvXexScEZNKYPRYoGPeX3GFpyuQx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzC_PDbiCbkCvO9UXPKYiYPDlyBQClL28Wjvwne4AsnGFZBhKlrHuheGMMO0fNfxXSbBlfGQjUBm2lX0AsUSMgJC4fzDMzWI1GuSWXwbtLewJV_wqHGc0P9U_lWxM-76ZQSOgfZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMuX8-ZryxkviR1XcUt6g-zWgUEhP3u-zUWTyhY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSye5_91dH3fTnbxmz7vm01n_l7ZhMFKHteTvrZ7JNpbL4tm7czilwgL0JhdF3nckyCtFQwpkORiNL9Pb7M22LHJ7VnhjLFZ0fqZg1IyTvmRoSFWhIoCwLT6eM3AOYyG5DCTlfD5Qg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwwJTeFoUca82NIAWWuMvb-S3RGO56mlRejHmqMrEN1QbLUfr-aXGvn683U_4wb9WmbNSXsFrfJ9lzWWYdeW6os9Z-BnopJghaDuimfsE45gCtlQ5MvM2H9D_VPF8Va3ZrU31KI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwwZXgv772DTnraslS-2s3MOh7GrJmcOEdWAdeMdpnaVvKxF7CbxdHrnASAwwaoM8s-omFjVWTwm6pNY1uhQ1Iz23eEKDEwHWdSb8gyHmBefHN-3lXUoRtloK94IcPfS6sHSID8bQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSznY_pQt6myziKiJbcHG4BQDWo9N2q_NKNLMepan7_OsCKWdq9LfPSxEus1sy3vuOa5gpJvCa26ITUIzz4h9r09qGN7a9ruqqrAUMAnHLuFxtGkhmn2oVHHvuJl_X2Xpo0qy_ye0QlZRZs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN_KN_VzBQoiN4X8wK-hKHpiymUrgFyqgilWLaX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOIKPEMchUXSqa8uOYEQFZLBJNM-IR03LNR4vLF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySZrEz9aMFHxphr7GW7l5WGtW8z3Ca3sCrSV6FfaK3cZUkjMZA4qZIShIdySQkMzcrVHF4zwTFn6BKD6N8EIaSDWPtIuF9ljoHdk9Pzi_cflqFFX44PJTBu47zhKeDKrkV7RtQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwlcm2TZ17Tp9dPFksSkpbTkGMkxoboF13vDFMoRBYFCKNCgh1M11R9FG5XgRaASwJMMm20qlQ7m145GfCR6Iv1LkZ8c6sKyAu78DV0nJmo2ScfzM6k2uCb6Huw_cOo7p8AeIuy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyD12CQY3s8F_577UpaONSy2S8KsMZXDT2UwKBPSv8jjyrzLaKLufhQvoGaCjaYC6jvlpGJdRC9gAzow3xV3vam5UF-aO7hYVoeX2MGnDERugn7Vp4GIVdt8elXWJDuosVhVZo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOOLm-gmaOX77hnFJREapkCbpwgiuM8RNn1IdWP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_ZIWa2ixSnmgXDorEw66ejcsoFNF3A_evxmTueooGvKHbxxul0leel7VzuHB81MEw-ARdHnY8RFgIE-0N1WDgFWx2tF9EZBQoc_ZHap95kCV9xub7mnlotdydYDkpTdv2qOc5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyChIqXzakGDX82H--4FBoitXaqtOKNlEqumqzGnbj5FkpYut5dsFyoaiOlgNZ-DGgIznf_iCR0jqiT49se4EYfl1wUUX28wN2q7WsZ9GU7bIB4fEd8AYrPC_Z5lfKfYJjcRnI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMJHX890Y1Q_HLEN-IUr9p8smssuVo3nD8Ob6APnoGS8nBkmtEORIta3t1aUykp1ENJMA-UPvCsP7hgdRvgRQVp00OGJUDkVCzd3pEzkdnOJxtQ5PtnqSggUHKrt-LKDMr-FNmsQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwqrFHwPIF_UMzGJPN1tDh7PmcSYpJC1JTYNraGJfLiS4bGScEKSRFFvayh15LB7Tpx5S1pyNWQSTmnl5UEnB04lPLlAaOHeh2PPPRsxQWxGtmhg1F_EJ7nsKwKBozXuZkhIo2D=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPfLCdzOQspfm5ze62dLCP5EhvqYP_7p-7_uK78=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPbjlNsGSCCJ0aHcB9SzWT2pIUUaXBLHrFGY9hX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxbsKtSwyDLO9Gjhd-1on5bu7orzkc6uw38lSggXcEbGhXdFOZDcJja1Z0jWNtk_TQQHHllcWmNrRurMNU1esnejXdtq3VZczG7skWzkwgGGuYVLFDmuswHt3RJQeq5XVMKqxX-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyo1t3uvHU_YbRvYZEvYaReaOG6n2G4ZNc-4fUoRgwI4QPvbeo18RokiDBK7SW7RDceOOGZRCbQtKJW4XrzObKu-8_-3sN6m2HpCyfuynP4qiGkad-Xogi1Jn51H55lzno8kwMkLt6_40Y=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Alex Albrecht",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Was auto assigned lady #19, very hard working lady, out to please. Pictures dosent do her justice either as she looks better in person. Would highly recommend"
+    },
+    {
+      "author": "江利川康信",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "tommy hung",
+      "rating": 1,
+      "time": "2 months ago",
+      "text": "好彩看了客戶評語，服務體驗實在太差了，原本打算今晚去試試，現在我也不敢去，避免踩坑，轉去別的場地玩了🥳 …"
+    },
+    {
+      "author": "Phương Trịnh",
+      "rating": 1,
+      "time": "3 months ago",
+      "text": "Quá tệ. Gọi điện book thì bảo khách tới đi. Khách chạy tới nơi thì bảo full lịch"
+    },
+    {
+      "author": "Thuocbvtv chiase",
+      "rating": 5,
+      "time": "3 months ago"
+    },
+    {
+      "author": "DJ Chris Purple",
+      "rating": 5,
+      "time": "Edited 4 months ago",
+      "text": "Great massage place.\nClean and professional massage.\nService with a smile.\nExcellent service"
+    },
+    {
+      "author": "Hào Híp",
+      "rating": 5,
+      "time": "4 months ago"
+    },
+    {
+      "author": "4J",
+      "rating": 1,
+      "time": "5 months ago",
+      "text": "沒熱水 沒烤箱 沒蒸汽"
+    },
+    {
+      "author": "Timothy Westh",
+      "rating": 5,
+      "time": "Edited 5 months ago",
+      "text": "Good service, friendly staff."
+    },
+    {
+      "author": "Ron Hughes",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Clean, professional, and classy space. Very good!"
+    }
+  ]
+}

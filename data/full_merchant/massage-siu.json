@@ -1,0 +1,112 @@
+{
+  "url": "https://www.google.com/maps/place/Massage+Si%C4%93u/data=!4m7!3m6!1s0x31752f07a002d4d1:0xee88a2c2b567428d!8m2!3d10.7777712!4d106.6640946!16s%2Fg%2F11g1lwp4ql!19sChIJ0dQCoAcvdTERjUJntcKiiO4?authuser=0&hl=en&rclk=1",
+  "name": "Massage Siēu",
+  "address": "28 Đ. Đồng Nai, Phường 15, Quận 10, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.4,
+  "total_reviews": 113,
+  "phone": "+84 901 684 040",
+  "website": null,
+  "category": "Massage therapist",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7777712,
+    "longitude": 106.6640946
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxEyY9Qd-u58i_nOVfnmFn7IFH1oc8fGiZ9Z9kXBDmtBIjHYVj2eQlHcNnObAq-5pBE0-6p_Z07NSVnk6UP2rKpvE7FC4mJFT4mlKaRwgm0iqdqufbo2gMBMmETa6iTwyE5Yz2jXQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzHScqZgoA7PrCVDip3oTg_vXCNpikreRHCGT4_xFD0Hj4uvrQkElMOmkSS9FVj12WHH8Nagv637YDzJPflZYcR52h27gjyhWQsYP-uTEVFoXGVTwx7u90Y6uRTh39by61n614z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyLap6pwiN3z2ZQnMAP96xhgVsaWQxWXYWmXcZixMjpATaUIast6OL0hWwmrDwj_T92T8eZPkDBcN9Gv9n6NFKo8fHRoSQCsKBWc_734HGxmvMm5gm6lbeMOXoKzocqu_jXTpH0Zw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyATtJD1l0pv5bY7fZRt2HxIx9PwcZCKKNNbR0z3JpVp8z5MFhkKfpdXl1MAWtE8H9oylzGrb_p8Dsyc8OeKJsjrWhD65Up6qF0EWyKBZ1u78n2InVtOYWEKzADGV28S3vBYRF1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx9pwILMnu8uHwCPaBFZxjKNxMF366zHKLoguOPIzt1E7B1X3XK93onEA33HAoBuDNg3n5NRl0plXeBeaQco22wPtkCLOWyVk5QEyy2zqdOxXSdhBVCpBq4XiUiaz769XdNirqL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxjBEMfdjDpoYIumcUPtJUsvNVSCclnuPcgEx0Jne73vjMoTvzBZFmYDdW4xprHxxh30hUH7HUslGpXtMrpe8ClE756NFIxEprNRjD_mwrvqmm_ByGhf5wZwlfx1JvRK4Ol3Ex-hA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzkYUe0YBbcLGQbBK9AgZNVzrd8hSX1oNDADvxVtBwrhcPQbjNKpvAbEkJCbIB0vZbLfLghj33gdn65BWdvmEYgdbSTXYVI8W13YvVCft1nQFaBKk6xxdtJjTxlqcsGYR9duFxq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzYfzKZrqThp6jK1DYU-9uaXAYljZj8R7wEeXn0fZ8Ylrt0qg3mqRvDGSN91QQnnLrJ26iszXHgMBTsEWXtW6VNDXExUQ4c5EY7Wp0Kp1q52PRLomWSf3p0Y7-XtvpMMOvKAoxS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkNGnFdcH4eUYqk5sxVR8_Yoyenr7TjVI4cRSvmHpTHsS1pLturRXIZ3t-aUnNQwrhZPVnNF2zmYxAbS_emFwfp-tlbipcQF4hMXe8TIo0ZZzb9lnZN5pZIk0lA6TQsJKHxKS8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJVgDCysoNfVSX51vQ9OR2y2rryURa1QTh6-cRTlpxM1SAlbVY7WyHYb4AWLGnp9Oe8dNDGVD4h6H8-JYH_99db2do1Po2PnfWdQcy4fg8sk0M4EdrOoCP5_QG2983lJ4RS2UQOg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwT9i9Ew639vNLaAH00fm2kPXo-T8aESNm9eHSC07gCSXzSKm0i-sTirFAe1nIZz0GFspx0oVA9sv2tMKWlScjpT-nKfZSnGOfR7V7OCMI3ilNZYDP7nRN2IT8b47OeNLZ5Nojf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxQeOGz_tHYy02nb-JknGu7-LX15Vm9Hd3b68oKHc9rNh1lGab8KF3gJgh1fwwUjs2Sr4aNyO4IwOztIvJS_JjwOU9TCWxNb8p9FwipytXKLvy_gC54db3C2M2QM4987zVhtya4Tg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxiZiszzecUeu8F_Hr22FpRMQcyEu7FQiOjlhrRLltaI88ns0wau3GiBmlQLXyaa8sMwDVpyGdL3XPpgriZydqOwqlhEzrV4kUOznqBAXaDCx-4yUiWQABBvPFXjGkKvcVdNS4W=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlusG8IB1fEssTefJkMwYSFv0QxiUAW8PxJAFK6cZQMCMvkqkO-1gonFbQKyjt1jOQwu-msDEUizxOAyKwPcFpi4BXRbAt_fSJN8NHPhNiP0mu2Yh32uxlTWb_5yc26YNDM0kI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxa2icItU-QTycS8IB8iwqgfmhk9ST0gnD6JcUwCrElD7VoAbnjmuLT8oZO8AzWV8aR43YAR4upHOqeTGIUBsqkKi10P0-GxfKiW7iEvWKMiv1-jpYlHJV1N9-y-8qUNlYJ4Q0S=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVCOJ2uTXbBshF_3sgVIf3YEe9SGeCRm5hSeGF0oc9o5-WgxaZmLGfxIhpIeDYM8XOeUVLYCZjh8FZtbG6I1JpaYUmErQc-ZN9-8rUqjEb-8pHRJ-4kSUfZFPEVqhM6G0Q3Fi8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwwE8T_2scn4KIQ3oGBUfvKeZlKEVA3hDssrP9Dy9NNBnGkYlRZySJqBYIL6Sgj8KEgMGo_JvyasBsBvrkK8hXo6de8hignZQufVUMuip_1Qcg6GiYY85uVzlclb7gJ9EX8wReVpQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6J-rY8a9mOr-U_YU9FTKb_4fDYAf0KV8ZeEHeGNeriWU7-wcLGlTVhEKJpp6RgIFWke0SKtDc4gR1xZOxRbKBrWjtf_nJJxPFvdTopPYEbqo16XjK3C529seFOuTrCJcXisMhuQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy0u1cjU3Us7OayoxfpuMrGwYaH8MKNCJSlF1Yn4JDRchL90qE_54zd_SlLXZTM1MqAh7PqOwLgz2uPcKUhMKNYufFfJtGQ6tgCU9R_3fv9ZdczN3lh5wqm8eelDAIrqwTwuh-Wag=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzXgUHtdWnKVuGbSkNCWWo-BaLt0mePh4Gkuatm1_LyE7ZZTNr0UeJGy05Z-QsEtqHrDsMjNRaxVuwtVIZGYvEhk1V4C2IwT8QeETvEF1TaubE9HeuqA5qOf13V07bDzkvvYKhE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlrCI7c7Yy6mm54wnXzYZ6bpacKglni4n2TWv7CqQBUvsyr6vKyRLIzlhYEbOXWrual4YWBFbeXDye8D4oaKNuR9ToIKMrb032-NidXe8qo7OZycS2n6o4_yEhHChXlewJGJfI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwD-mL3zcKUAM49N-JWpbEUNttTGR1lacjBoteiYe-YjZFyXc5p5vGsSVsEpFfOGqCm7ddnqZHDg2003rSPw0zyIawz16XwS0g1hxOxo7BKi60UCsySpIf1J7f33XCofP4PWP0_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxD-0YdYwAKT6C7mXCUtKRa2K88BXtYgeuk7WIyd5YZQzNToO11Sv9Vuf0troQx269cFgvje3jMYafIlbXV5YzseWOYZpI-WcH-E0GYhqesCjTnapDQs8oSeVO_rpMkv148MoFB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_yehDzhah35fkPrZ-lvaqPcFUaorFLQW_NJTbX-ZTPjMJld77Tyls-zCr3WlV2E7EXtXj2fpGswx4nFArvHG_SIHtnhl845CCI3ZS0vKXHgBUULVLBdxduDc_F7vUWaz4kYZfcw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzf2AzUXjL9wfvrWybRqaZpATbmXxyGse0N_QvgMPkEnjHaKnWa9AR9laf19IMJb5v51lm4QOZDnVtGcJL8N4mwaHRA4B4aVngJ5sW4gnXdojrGEzfCBcEixrItgPWRCafJZq3k=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz0mnIsMcANzy5c-pgk4bGp-p-zE8scOnVtvraxWYzOePK7fyB_7rTd2RUmtAPA9G5-5VjIUyWstq1-ujjFX8lNLpdmY0MFok7LjhQAa7U0hgiBLYATCf1_qHS4-FfR4qqtCaVrZg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw0yH8to8u0jHrcU57lUXIlPCqDHVvXtESfkXdQR0z4nQ7_cYCEhtOW1V2qyeCDor4zQowSHhEntbqgS0XqV0U7Mvl6n07eS5d2DlDgEaJLIpEYPQlWIn0Ps0_l-XN7aDvjh8WC0w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxLN-g1giu6NssIlRpj3XF8JyUgY8ym7TRbM1OuijB6QY0NNIj0dAgNkAtUuceg-cDupqv4yUv_5LqaZaV97Jt949Tq6Bef2yTfez0Jx49fwEa5K5EROMU0A1QD8zMTvviyy3uV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzBkL2potXXgmzwyA1yA-pRqfRax9TNzl2MhOKa4jrAKJWFlo8WcAbNYvth_qbdCTUHGkvUfrZeV-8Qw0TyvIhJ9qO5ZCU5JsunyvX0v7Gou9WqrZpZN01D6m1hVH5LftclGEqC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzji13bGnvlW6k8CF7-fK6k7Ix42EbkCWVIpVtw6P0PeAt6Tw57xVz751vv0-rHLWpJ36sFV0ZDtqHxCgAcfe2XkCu6p5FxdMtoprbHntL12abssaq2yXlOcw4JrOA9qmiTAB6v=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxC8e1ur8Vc4jipeYJN8aKRsX-eI9z-GjNAIRxaMk06H_UU5O6YVPc1GRIBiBTQ6ySCgX6-o5xMCYiQB7zmc9aL3z82Zc6IT0WfxghnqNk3YwjhxpyJPUD25G6YieXfkG9O1BOQLQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwTA0IgCzul_9LpPsijcRM_jgZS1YRmubNN33L-1Dk_UAbmf46Gi0lHnWKkpPM1bAByoqMflcrqgwUIgPpJkCn-BXwaD8GgRyxEGhMw7oco73XeH3DTADAepJqNvRbhlFez_UDYIA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw6ty7iBtrk-WtpEdfqYCer-R5SHsSLv8gSv1C9W3S519DjXxJsncexyYW6txGkNis3CVB0V0fzmCIPpLcXoqI48f04y2Q6pDkyiiJz-1bYLdbkFZOwvIw9TCwBK80JXcK4hrqz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzicCCEhX2mlxPolbWG92j4LPpBc6x3dnOX4HJD-vpoKp3ZaE21VBHXra1PJuq4VUbQ2aUhHNiOa_aJhTqwqERydR9wBDzIHtIPU_14dwUSsoB0rsFR1baM8IzkQDDJk7Q726GRwg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyFmsrLNiBshvfc6B-BG1MkYSCoBnHdbUaQeSikrvh60VwnBZaWEHRERh8OibQ1nYoX2QxJe-Eho2isgC-vgb-4p8gg2_b_OEqCaVlhSqmV02UBnIcn6CPcOBnLvBOPLl1a0KjiWA=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "William Clews",
+      "rating": 5,
+      "time": "a day ago",
+      "text": "Great massage at Massage Siêu! Sauna and steam room included in the price of the massage as well!"
+    },
+    {
+      "author": "Huy Nguyen Le Thien",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Nhân viên nhiệt tình, có các loại massage cổ vai gáy, body, foot. Giá đã bao gồm xông hơi và tip -> Ưu điểm của chỗ này là tay nghề ổn định, mỗi lần đi sẽ có voucher 100k để khuyến khích khách hàng tới lần sau trải nghiệm.\nCó phòng cho couple -> nên đến trải nghiệm"
+    },
+    {
+      "author": "Nhung Hong",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Tôi ở ngoài Hà Nội từng sống và làm việc ở Hcm, đi masa nhiều nơi nhưng tôi rất thích ở siêu massa.Bên mình có đào tạo kỹ thuật viên hay mở chi nhánh ngoài hà nội không ạ?"
+    },
+    {
+      "author": "Lan Tran",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Nhân viên rất chu đáo. Không khí massage dễ chịu!!"
+    },
+    {
+      "author": "Ngọc Trường Hân Tô",
+      "rating": 5,
+      "time": "Edited 5 months ago",
+      "text": "Tay nghề chuẩn , phục vụ chu đáo"
+    },
+    {
+      "author": "Kash Fox",
+      "rating": 1,
+      "time": "6 months ago",
+      "text": "I had a terrible experience with a massage from a woman named Duong. She seemed completely uninterested in doing her job properly. The massage was lazy and inconsistent, with barely any effort or technique. She kept pausing multiple times during the session to drink water and take breaks, which made it feel even more unprofessional.\n\nOn top of that, she was overweight and  physically unfit for the job—constantly moving slowly and lacking the energy or strength you’d expect from a massage therapist. It felt like she just wanted the session to be over, and I left feeling frustrated, not relaxed.\n\nI paid for a full massage and got the bare minimum. I honestly felt ripped off. I wouldn’t recommend Duong if you’re looking for someone who takes pride in their work or this business"
+    },
+    {
+      "author": "Honganh Bui",
+      "rating": 5,
+      "time": "6 months ago"
+    },
+    {
+      "author": "Phương Trần",
+      "rating": 1,
+      "time": "7 months ago"
+    },
+    {
+      "author": "Sang Hồ",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Nhân viên tư vấn dễ thương, kỹ thuật viên giỏi, tay nghề tốt"
+    },
+    {
+      "author": "Thinh Tran Nguyen",
+      "rating": 5,
+      "time": "9 months ago",
+      "text": "Không gian ổn. Kỹ thuật viên có tâm. Người mình cứng, có bữa mình biết bạn mệt nhưng vẫn cố gắng bấm lực mạnh. Giá cả ok."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "url": "https://www.google.com/maps/place/SOLID+FITNESS/data=!4m7!3m6!1s0x3175299601512a01:0xc85a96ee9a2b360f!8m2!3d10.7942427!4d106.6802689!16s%2Fg%2F11vf341kdv!19sChIJASpRAZYpdTERDzYrmu6WWsg?authuser=0&hl=en&rclk=1",
+  "name": "SOLID FITNESS",
+  "address": "Đ. Nguyễn Văn Trỗi/38/6K Cầu Kiệu, phường, Phú Nhuận, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 38,
+  "phone": "+84 931 826 591",
+  "website": null,
+  "category": "Fitness center",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7942427,
+    "longitude": 106.6802689
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipPGqBS6-eXBiTaKj7Blc2aXxnorYZ7cO6B8KeTa=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw9SbHcZ0iuQP3WWVUJhS86sSxfXfN8PjtwZK3Usb7Ncll4Xf2CNJc0ezqAdUbD4Kkci-NklJrxcbzZHuZvatP38N-T0y2x79pPKkMXhMR0XuvyEZEuCSAO9JTHa-5cQOi1GhLU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwByX3u-rvW4VICuLg8-q48ZJSkvfBrzlSqx-mtBVbwt8mmlK27RatwchnMb9QoZnFDLcUGnw-ROryZwk_fUXAF3qUfty1PoizYrM64NVjDPVS5koPkDQE-TtJLqAKge1rmsQz5rhVS0pDL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMBORCMZ0PLh8l0BvWbGrfIFoQwksYWaLiKongEoxbB_4gcB_XAxcbXleu79EL3ANO9KjhV-AZVRx1_cMWQPrIIQAhKGXQu8mvlKQnx3-PtJFpZg_8cbTQWBQz8phmqyf4Sas=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzQ_QHxLzEPTaJrAd2i_3x3XrzXCj5ZGvb_n0kDIOzBnYFWC8u86P5SNCsxD3lzFNP3qoBBu1TJuwkorcz_u0pRl9N0NWUYZqKez0NRDqOphtVNnWJdMa4hDZE46jmw2Crx8KI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzdEuHeverIHqGJHW-SE7pMBrB9c8rdNTqvISCNiqPW2JP53rQZ95HaAUnJzJYYGMI8i12Fy0VEh97wuAGmOZMbEce3n253sswjtpE0X4KA6AmasOYCnNacmX3h44K5_ZbzEtuR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwFZozbrp5gArlMdMfbB3gBtB_nUYdNsLYLnjrmWF5VdGYbIdIKi1JGshu7CfwwlmIawbVU6c_mtykEMf89k00a4AWymopY6oMdaOB84vKTmOChWtPjDrHi0sNgv_WkAsuMMyYg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxRakgsilux1iO2SMxWPQZbxpqE9QCn0Ang7In9JBKBZFvx7hz1_nNjjo4t7H4K_zgJQpP9Z6ngWWZVcThD1TCPvtFmiLshpAlIfhwUdSQ67aRlsvnpRBgLzFOhH37MPd6dxr1c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyz-9zyArAbxgn9EO_KOli6I2cgKiPws3avkux0MWjJXX-uiZQmFZGGPq6Ww0hT6WjnXN6K5Zk-eOnIGhkttD62sSTnwogtSl3UUBC5Ip-RpcduM0O50-C95DFaT3ue0D-r35J_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw1NF5jfaJVm717vIHpqy8O8hX9X_hUDsaRgD706r7_QfbPJG3N4WeAo-8yvr5GlNWxlwDOsEWPoKGkeKzw_bqJ3DH4pfWtnydVcLN1eRlKsx7DOSzKDS1W07XoxDO8LM5ElWY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx1z5HGlV5ohkkia1lXzSWEBX08Y0GdOaUuECG_ftcgfDgJ73JaFyntXfCY513Kxy526CWt7awBX7PCuFqUU0sB-CiD-0vbrWzrmgXmDgqo294Fsqnvyy3ko8HiOWtHpfNiewWB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHAwkgpya_L5vVwezVgXg50QZpIk5H7hQAn0iBqqW02n1mHrAcA9kFYdF7y07W03xBl9MUjlQOaHkufIhYuKrfS0sNTNut6kjGPbxg1dFpNMHMx5bJnanxaKMbwADyu4SPjUwU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzEdi4_QbXpm68LIagM-AqWBpS-nWANNBDIh5jPDXYc2HAWE5FT2FZOwHQzdOV9NHk_4VS7gggK0p_UkrosjDrlELDKVNI9WAxvxvqfSTJf9QQarDi_EpehHm4Lz6Wr0GfIyBNgqw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxc13Ceb41C7RH9sza036dy6IjutccYPkwAHgLRz6abeNztmkaGGXx2XFuMPrmvDrbUtuA68jEJIWPr2yiZ6Xwq3BaMmlDdihjUfX0P5q6YQ0pxQhQu4vKyh87BwSMiG_D1yCqQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwBCRUCeaz3NJAW2YA5J89-gezYyovpg3KDC84erxlzWt9_7GvrEPot0cDS3fZ7D_xG0vE4Ttk2pp55ZnsZEtx1i_ut-XvV9VJBpUsMJLvKj9CbPo0PSIujsjO-Ec07y3Oyj3WY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxsXo7tZ0sg8X2P_loFPhGMBh61pBpnvqb0ANJKLnPrUBGMHZvd7dJG6vjLOpg7vYo0DYV-oWl-aE3f0KZ-fBRTMYTOk2zWQFxKJwNYJUC45wf6ff_LhrBPXCElCTgOzegl1WgA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyKEWdIn0Bx5IVrLFmCglefDUiIRFDVquG3XxxGZ7sDr4BjnRwIrRcR8Tz3owsXpDfTUG8a6HxC1kj_znMBHd7EewJd48RtdOYbC_a0f0ifCtbdW7TwNdEvBGOznY1rBA0BmXwXBg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxANkh8Mb6MXO9dTDCLQxX0XVg73eCC9lE7O1ONkJath7s1ZkxlZd8QZvxCFPsXyDFkEVyn_-mMoRjZcvv_D1vM1-GWDmVHIolKlg0LEi9IJnOpsxbTD34CHjteWRjST1tB9hI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIKRUsZbWw94T9MqTvhhIAd36eGcI7JBZ4YtTd2npnZpAMiQcS8f6cEUmOtzZO_TLMHAn69EFSJ0FtsoAL3gxbhgOuErWn-_jO_oxpY7tX0TPn8tAmRNzEfhcv4e-OWWzTFix_NA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyCeUqGIWfq_iuc0rFKJsAyB13jENOWSfnxGVQe-2TBFZPwWMTHv-dA7JVnaetsFdLu3H964uDqGRfELS4c2CzE2bNGdk5_M0z1WZq9zF7mGFF38PBgyqgTg3xAmZTRipCpQ2Vo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyU357V-9qT-iKOmd2brXRV_Q_af-vh-IOSeSfqfKnC_gT9-00TawFi5ePZkjcMMt-PhnsletkvGNfxLHFgV_q3LvrEFGwcD5Y3d5HBCsYEIT9rhf6Ub8d6yNRVi2RzolpfaIRi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwfa3jnvk4y6esX_TWZER4Nc-3IFj1WVldRIwu1jx0b4nKoX-KyzauYHeicRgSITlAZtJnQ6Lx-G_UteBwlQrD37-P-bC1G4kjvFV2l5ZF_BWByucIqsEzux6IMd7_egnIhDxqv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyZFTlNwhmanxWlNdeMWjQkz8WWhuMbMpr7jYzye0izR-xo8j1z0-yc2EpXDtpFGjmgr0CZ8s9ar3pOnz_b5ttuQWdb8pHznAv2Ol_cfG3iFFSAi7N-gh8YUgZT-0Xfal8qP7FKxA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwywfwfiNAmTXhQCO5Ud7pdOuFiG2g7EqnbL0FZpZe_Wh2batv0iDk7crX10sb1s2tbC5dk6hX9GUaU7lVsSrnNt9Pxwqie7POdo8aHKMkfA1tYvEEC-s3kOIzQyCkchrTL1z3s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwjiTrjkQx_QlvyqngOHhGpIipQqGyhbTf_w9L0gF45ukllxlVyXVTGDcivPWBi1_C3rryf91s-8RiJ7_qVFXzX1qJmtQVmiVwOLzeRBCe2jxz-UC4PRSLJUrxKYTk4PkMx7zbk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx6eXs4tq9TiS9sBodo6hEe4HR79tGjU7RPrrSDXo9Y-kCQgd_Mq8AXFSMEet4sodNwHAaDEN9sl97bA7CLGqNPAwI3QXS86By-iNb4DHJyVjwSOiRpfysGbcKc9UTSTuFT4ccg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwimvDUQssop9Y6N1eL9SeeTTLEJeYaLcmwTBUii7CZvH4Ol1C1epA5FPqo1mzEzaWRSdmMglEbGKLfmsfMcT-oowknn6Wg749VOqDtldPdL5dEXqWvNfam8ZTh6ccdG9XxL5Bc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxb85Z-KBcFRIxbAWSVlQmLiRjZ1iFMNlP_9A4AS3sud1Yy4cjNj9ZxZQHSGRGUYQgsVPluVvpt4GTVk5XfMSByEJrevvPbDh2_8wobrhMDXBNxufzQVwjLboPLK-0M8c3GkFBV2A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwvsy4GEEz-VIrzVrPOAt7mZZH93tTe7JxPSUmjg85qtCSrqgb1fKgH0FiMTD15DX_rBmA2OO4JRPPvk-4fCqNPo0vSSOwsX5dK1B_cGgwksxfVIRmYD9BagKTFEncur6xJrd8bV4s_RkmH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz-amBnjPZQiGX-YXrHycU7NfNu0_dlw4KYr4TQPaGrAYXnmOfuCE8AGRLIgOVM-DU6kDgCZX7iU8dATSrNFWPLGSyywOH2mbccRfmAQzOqV6wbLR7Bu9j57k0ty_tbJF_t1jtN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx86andG_3qeo5CdWj13GlAPuM6mfeYQvQib5Lb95oJJM4IRGSPoADFsaoKTLBLLqfrFakj7HLoPWlGxBwtBBjr1gOnq4KWUOh_7fiCLMt-JZfVXFiCHbjkUQb6-ifRHFH8hJjl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzhm29rxzFh3NjG6qbFN7KSP7DfbZELKt6-Qa5q8xvTAntimDx_RgxavQxRug3EhrM6jLcF8oKD6i4Jqhvk8X4C7Xg4cLrv5twtdnGrsFbu7seJhC-iXYg8N-7Jw--ml6YIW9UzNg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIGuj9FMiR3r_lc3Ct-iJWeI47sdogcxVnoPKlOAewHL0wfUM0knpKORtX8WMZV8TcMuuOlmm3K84JuVleJGa6QJ0Izl-fQ-6PlY4hNySM2rpuWri_RDTfH8GnKsEs6jvwOWhU-g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxKTtC2wMbh-cFOI6vOqObUBn-d6-f3COUKujs1kSgzsPa4Jz0lMOMJhIug2dC6F2FH4lw4FIFQwgWde_dDO3aAInKtANGbUEMxA50Ph4-JkemOcvxWNYXwdw9V8cyX6fbwymvoN-2auXYr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9GSOooObWZYVdzNAKo_kLvBuDAffAge0HvsJT5_EcPtHGjeP-wSvvHydnoXSb7YXDlD3ZufnVpssBHibanA15Lf5K3ECfTWgeTcO4OtAWd4vRaUp6RIBS88EFOUMxMvzsjJ70Hg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzvcjTQ0XhY0-mEPgHKGeX5Eu0XpI9LPD6Bf_fEIRvMap8cWBLG6hygyP6Y020vU1vAiYwhc0Gf3bCw05XRmhMYyxLyaWKIaDCZn5blUe4WVY1fdv-nwDvS2DdoARTU-GZZ16ouEMGk-XYH=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Thanh Trang",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Been training here for a while now and honestly love it. The place is super clean, stylish, and the vibe’s good. Trainers actually know what they’re doing, techniques on point. Equipment’s all new and solid, bathroom’s spotless, and everyone’s friendly and respectful. Easily one of the best gym in the city"
+    },
+    {
+      "author": "Nghia Le Trung ID: 4311",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Tốt cho những bạn vừa bắt đầu làm quen với fitness. Các bạn nhân viên đều nắm rất rõ kiến thức về nutrition và vận động của từng nhóm cơ. Tâm lý tập thoải mái (điều quan trọng nhất) và kết quả đi kèm rất đáng với công sức bỏ ra. Chúc team vững bền và phát triển."
+    },
+    {
+      "author": "Jess Nguyen",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Tạp được 1 năm rồi, dịch vụ tốt, anh pt có tâm"
+    },
+    {
+      "author": "Chirisang",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Không gian tập rộng rãi, năng động. Phòng gym private nên khá riêng tư, dễ chịu. PT nhiệt tình, không trực tiếp bán gói tập nên rất thoải mái. 10 điểm không nhưng ạ 😌 …"
+    },
+    {
+      "author": "Chau Le",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Hè năm nay, thay vì để con ở nhà ôm điện thoại cả ngày, mình quyết định tìm chỗ cho bé vận động. May sao biết đến Solid Fitness – vừa gần nhà, vừa phù hợp cho mấy bạn nhỏ mới bắt đầu. Tập xong thấy con khỏe hơn, ăn uống điều độ hơn, mà cũng bớt dán mắt vào màn hình smarphone\n\nPhòng tập nhỏ gọn, riêng tư, không kiểu đông đúc ồn ào như mấy chỗ thương mại. HLV ở đây dễ thương, tập trung chỉnh từng động tác. Nhìn chung, mình thấy dịch vụ rất chỉn chu, không phải kiểu chỉ hình thức trên mạng.\n\nLúc đầu cũng hơi lo vì nhiều mùa hè trước cũng cho con thử khoá kĩ năng sống này kia nhưng vài hôm rồi con than chán nên mình cũng sợ con đi vài bữa lại bỏ ngang. Nhưng ngược lại, chính bé thấy mình “thon gọn hơn”, rồi còn khoe hôm nay tập được thêm reps, được HLV khen. Về nhà hay kể chuyện tập luyện, thấy con có hứng thú thật sự với vận động là mình yên tâm rồi"
+    },
+    {
+      "author": "Hanh Hoang",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Phòng tập thoải mái, không xô bồ ồn ào, các thành viên PT dễ mến hoà đồng lịch sự, không chèo kéo, chừng mực, không làm phiền người tập (vì đây là các điểm cân nhắc đầu tiên khi mình lựa chọn Solid Fitness), nếu để mình giới thiệu sẽ là bạn PT Hữu Lãm rất dễ thương và nhiệt tình hướng dẫn,tập trung theo sát học viên, không dùng đt riêng trong giờ tập 👍👍👍"
+    },
+    {
+      "author": "Nhat Linh Nguyen",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Sau nhiều năm ngồi một chỗ, làm việc và chăm con, gần đây cuối cùng mình cũng bắt đầu cố gắng tập đều đặn. Một lời cảm ơn rất lớn cho bản thân và SOLID, phòng tập design đẹp, gọn gàng; PT vui vẻ và dễ thương, PT vui vẻ và dễ thương, PT vui vẻ và dễ thương (việc quan trọng phải nhấn mạnh 3 lần :))) ) , cho mình cảm giác đi tập rất thoải mái. Trước giờ mình rất ngại đi tập phòng gym, mình cũng tìm hiểu nhiều phòng tập, và mình thấy lựa chọn private gym là 1 quyết định đúng đắn, tập có người hướng dẫn có hiệu quả và chất lượng hơn nhiều."
+    },
+    {
+      "author": "Van Do",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Tôi đã tham khảo rất nhiều phòng tập cá nhân & quyết định chọn SOLID FITNESS cho con gái mình.Bé 16t & thể trạng dư cân rất nhiều.\nSau hơn 2 tháng tập luyện ,bé đã giảm dc 8kg & vẫn dg nỗ lực để tiếp tục tới mục tiêu kì vọng.\nPhòng tập sạch sẽ ,gọn gàng & đầy đủ máy tập cần thiết.\nHLV rất nhiệt tình,chuyên nghiệp,có lộ trình giảm cân rõ ràng & theo sát tình hình mỗi ngày.\nCảm ơn e Thành hlv rất nhiều ."
+    },
+    {
+      "author": "Mỹ Hiền Trần",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Although the private gym is small, it has enough toys, PT is caring and builds good exercises. Everyone in the gym is happy and enthusiastic. Lost 4.5 kg in 4 weeks, good shape but still eat well and sleep well. Thanks to going to the gym regularly, I received a gift today. Thank you Lam and Solid."
+    },
+    {
+      "author": "Phát Võ Thành",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "The gym is comfortable, cool, clean, airy, and has a very pleasant scent. There are clean, fragrant towels and a water filter for me to use. Mr. Lam is a very attentive, friendly, and enthusiastic PT with his students. He is also thoughtful and delicate. JUST SHUT UP AND TAKE MY MONEY!!!"
+    }
+  ]
+}

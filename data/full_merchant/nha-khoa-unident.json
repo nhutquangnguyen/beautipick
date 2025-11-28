@@ -1,0 +1,100 @@
+{
+  "url": "https://www.google.com/maps/place/Nha+Khoa+UNIDENT/data=!4m7!3m6!1s0x31752f21a8aa2d2f:0xb9cd96a4987a5bb8!8m2!3d10.7833201!4d106.6854879!16s%2Fg%2F11gdgck3jr!19sChIJLy2qqCEvdTERuFt6mKSWzbk?authuser=0&hl=en&rclk=1",
+  "name": "Nha Khoa UNIDENT",
+  "address": "115/5A Trần Quốc Thảo, Ward 7, Quận 3, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 3.5,
+  "total_reviews": 20,
+  "phone": "+84 981 674 717",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7833201,
+    "longitude": 106.6854879
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyqDze4usWadBQwVfm9oDwi8n7W0Wd8as7UCF7Qo-fT0-cNlxES2T3oPO6CPNWmazRimI0os6crRj2WuSqN58_fRrHfB6ss08Cr1x1IywST3rGfbsEyjWT8KfZZ9sliObwfLZYN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPABUtnQMVYq5oBHOMxs-ITUZE2ooYZvIFt5a6_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzkEfsKXbZUdcy3HhQDq0Ihzur2mcn7XGszl-rqSQ6s5MSpia3OEzLOLv9jg5Nglarn8izkvUaAm8fEKqQXQ_ZsfVFJ4_Qgl2hmGVCsAfjKKW7Egf89uObvDtY0maIqVga73NU5DA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwu1TvlMtDQOso5mopYGDyQQ10JBQXrkyi8c5x54GCNrWu-iIkzIpUWEjMrIG7Ym8jd0S8jznGH9SFfiMF0o-mctB_baNYhSA9_ujLw2SwJfqB-MqVuzbdTvRIWw9tFlL4nUoN6qQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzZFoHsHiDz1BhSfne9P54pbLsyPF1RvEtLf6YtRkHMKpDe-2Nc1EIYeACgaHJKWWqUorO1BChPjLTKSA8TEZVYLbHWaMC2Bpu2KYk3tIAt3ZpCdVv4WLhkDu_yEgliCouV2Fpf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwk_S3pl1lhFgB2D9T8oukT9qHaKJmfYnExsL3B9AgK7pnonBLvp1-sbpauqmegX2ogLJi088Y5xDo5HJI9v5j-uWRI5tDm4-8Hiu1iZBApeeV3FdTXSl_M3IrfsrOsb1rXorzeng=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxDJUbOnxrA-KAZwuUEigkl6NFlB9lX0XMI_RTuGHoiaf33uTWDSLEFHMzNJkmavwFHKQ_IOQXzUkelWF4QY0IPefxQU5GQhfcnWkIYNVsLKFtynK0ZUB8GKEDdull07LnJswsi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNeZeizR167h_AbxHeBMfcSPf-YXhxMoue5s6wB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy-P-2qeZTBsHQyrOTmkm6XwKd5TjfLv_Pe9TBcUXu6oC_MH9Fxja6u9xLLUWrZwIidpsdzjybBSibdQ2W1AsGCZQvY0nlZB_XcBSJubU_9UmK0oJkqpB3rK736EF0fk0BlpKcWgV6TpU0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSweTczM0ENai3gYHxNgevf4nGQXV75MyS8zroeHKi_E-zAD54PS0Qjio4Ac2PnKVmOm3Y0fnOqig5IvkXgzM4L7irnpiFdcY_UMnpH8F1jwMezsrbIf1ctu6q13uZZEFDVAjtdmuQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzAzBgSMex4wlARqBeEK_ni_QlRD4BDMWj7GdC9KEix69ZUtP5TCozQXwcwREHV8L2IFA_wD6LdCwXokIDAc1rp1alIhc_ihdpKD9oyAr9BjM8AhsQU4WOPHsPAWwjAgVa3WnM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPQGqPAIK8QxNoZ0kJrbaT3hCo-yCr-TwvJCNOG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxiagHw-uZEVw2xUphSc5xMJ_1SVS_pr_s6vco-L0TuPXllviXF-fXsSftPSMes8ofSryT_NDkp0L3FmzcxWI-ZJiFVmyTkVgVptHgnf2EA-sofjIeFgknNDWOaJkhREgfVvBhc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSymmhddJgnRs_N-SsM-VJUXmdzoU4ZDBURJWmVhlTQBgr_xqhBrlLbu9Pe6AgmNZ52Mn0cKWQXRGdz-ai9uwpa8GzBq_xrTejRuDHRlwdU967B75W32xmzvOjxaoNj4OX1314fg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPewAkJblqqsiZAw_-beZOdlEXKDh73baPuJwg0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSygFbVjC36fWUm9TDAiaOyIpSqNdCxzBHs7BtsIWNhs5WbcP_ZQHEjQbXvPIV8uFtMAiRR0stmv5eB3pU6Op70oPrjV7z1nwQFxXm0-Fpn-E4hLOmXdF6GPTtAhP5lzAmZrO7GI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzMUS1qroQlQMaBohdrNxuCHZLFw0Y351JEHhx3OxdA9rYqod6gH08xGJohLRfLr4SH0HC_YPcgYvMgA9b4juHVYUBJl9T-ExvshVLpDR0Pya1zQfJq6kkmSlfLLnjzjQKz1zs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNz95pFSjB9mpXGPIhTC-FNtDRq23viJmTls6xi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy1Acm6meWlqCuzNXTVzPRXXMuXh1XIOZdwZmzk88_oMUbGTaLYAwfqT41qBGDUUXCmcNWaiW_jX5poIuH09J_Qsilqpu6ilPCkLiWcPGUiQrjBZ_64ErlUE3L9a93wdQG0l7dHjg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxX024FsdMTPDLV7R5UTMojuSQCPnRGfWyIO-CVG0qqFwu2INT2DPMyKcQZANMNOMi4CjYp0KJNl3kpo9AJajPYoimfHhem2z60SwyagL3GrwKmM_I97RVTV_fTcWBSeMvdA09oAA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyDdxzn5xRhNNwelAI5EtcUpnNoUjaap8gPABLWnNomTimtIOFttnsZuJlKAijYImmlC53ycnfup5hRsHp4kvhR6fd90z3z3dqf3yO5kNodGTVuGnTjOJuGkhksUifim6_Ckbfr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzhWva_XqywG7aS0YXcyM-Hy9gESIy-gR7Pq6MDWHyigjZj1f0CjU4PuslHuDnLSnDzHFU_iniJpwHLbpsQKtjAz4WntkduTjVm0eGCYVAE3UAXE0LBgCeO-WwfKWKXEWUFdwQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz-_O7qIKEWPWrSnYVwQh5SMsQp3N1PpgAdY-_Qok5TR0KtK0S4yifdfJ2F5VjFBdAFH6eCKqd2Se0OZTOfwRwho1ac6M2f0Bt456_bHtU9DIxR52baSf7k0gmw5m3jKJAy_OgB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyu8W2o6YvpKwpGZjmQiDr4jEk97-VzUkAZ0M43AtR57oHu8xX3VXoD8RVUEbqMZRQJwv_IdvTQ4SYu5ZmFX4ohWiRD3EwKXW8PhmKOiPhuepDqpqxxs-tW00_Y2lbiiq0OxH3KgOKjpkoj=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Thanh Điệp Nguyễn",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Cả nhà mình 5 ng làm răng tại nha khoa, rất thích thái độ phục vụ của các bạn hỗ trợ và lễ tân, bác sĩ nha khoa tư vấn nhiệt tình, làm kỹ, ko vẽ bệnh. Đã giới thiệu cho gia đình và bạn bè đến trải nghiệm"
+    },
+    {
+      "author": "Hoang Nguyen",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Nha khoa lam viec chuyen nghiep, dung gio dung hen, bac si chuyen mon cao. Răng minh rat đẹp. C chủ có gu thẩm mỹ về răng cực cao. Nếu nói nha khoa nay k đẹp thì di khắp sg chac ko còn cai nao đẹp."
+    },
+    {
+      "author": "Thu Le",
+      "rating": 1,
+      "time": "2 months ago"
+    },
+    {
+      "author": "NCTINBLACK ONBLACK",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Không gian phòng khám sạch sẽ và hiện đại. Các anh chị ở đây rất tận tình và chuyên nghiệp."
+    },
+    {
+      "author": "Thúy an Nguyen",
+      "rating": 1,
+      "time": "4 months ago"
+    },
+    {
+      "author": "Do Sam",
+      "rating": 1,
+      "time": "4 months ago",
+      "text": "Tiết lộ hình ảnh khách hàng một cách vô đạo đức, xâm phạm quyền riêng tư là không thể chấp nhận được. Cách làm việc thiếu chuyên nghiệp như vậy đáng bị tẩy chay! Không xứng đáng được tin tưởng của khách hàng. Chủ không có chuyên môn, bác sĩ đểu! Cẩn thận!"
+    },
+    {
+      "author": "tuan dinh",
+      "rating": 1,
+      "time": "4 months ago",
+      "text": "tiết lộ thông tin hình ảnh của khách hàng một cách vô đạo đức , đáng bị tẩy chay"
+    },
+    {
+      "author": "Nhu Tran",
+      "rating": 2,
+      "time": "7 months ago",
+      "text": "Làm ăn lâu lắc. Đợi mòn mỏi mới tới lượt mình. Sẽ không quay lại. Cảm giác không chuyên nghiệp như nha khoa khác"
+    },
+    {
+      "author": "Nguyễn Trần",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "8 năm được Unident chăm sóc răng miệng thật xứng đáng. Mấy chị nha sĩ vừa thân thiện, vui vẻ và luôn biết cách xoa dịu sự căng thẳng lúc nhổ răng khôn. Dịch vụ chuyên nghiệp 10 điểm, còn yếu tố con người thì 10+10 luôn. Tuyệt vời."
+    },
+    {
+      "author": "Mio Naval",
+      "rating": 1,
+      "time": "a year ago"
+    }
+  ]
+}

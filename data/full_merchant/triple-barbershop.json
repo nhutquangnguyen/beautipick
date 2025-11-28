@@ -1,0 +1,99 @@
+{
+  "url": "https://www.google.com/maps/place/Triple+BarberShop/data=!4m7!3m6!1s0x31752f83903fc8e7:0xcefab9020851e3a9!8m2!3d10.7677874!4d106.6805296!16s%2Fg%2F11s2j7b25x!19sChIJ58g_kIMvdTERqeNRCAK5-s4?authuser=0&hl=en&rclk=1",
+  "name": "Triple BarberShop",
+  "address": "108/5 Đ. Nguyễn Thiện Thuật, Phường 2, Quận 3, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 104,
+  "phone": "+84 949 029 369",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7677874,
+    "longitude": 106.6805296
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlx7zBQAaezoppHd1yWtlZSaouYOFvDXb5Hxp-ppgSnsK-EezG6FXSIU6CE5O7pyw3PIdecqw1cpSB0FCMMCTtKMPPIZwB9fj0yQJ7U4WurTDZNqTTRhSmOkBzl4xZdqlabN_O=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8FB-cQ3aoQj5er_5H0kV-plEFWPqpLppf9O54_nbob7h4RiR9n7zbGVLWjhu-UGy8JkShDG0OzoA59EZ7Ip-A5Lfr--4SQhPMzHGh5Mtnku7vgy0zux2huVEjS1JlcfO2paev4g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxQC0DNTl0kJ_135_tOiDmajqiVn-zqMO7h0I-VBUubN6jmiwH5KZsBo3XJ8DlaS5gXtWd3ygEhrnDihy04CilzQ5p9ipcxCk6puf_hfhGF7r1N6uU-qbxbtf5K72ninVFTPEvf0w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyF454IfXxsEvmuXYAVFjVnI67POLawzmbgWv1-N6IMnEVC-yl5-GPzjfA6ygpTry7BywPgFLKhMychka-p0JANMbWzFeOvNMuy2k0Q9ZIh0nj3raRunv14l5Rie3Q3R4NZw_2S6Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMiDZTP-A8EDklj-P4rX_edZib7OqTO33GJnx2mgRKzlS3amxAq-unQ7v1Ov23Vr4C82gXd1jqEZfODRzL1dXa2zK1Zz7mtNH4xfX1QWkt107Jzx3M937SRS_ZXXqxZMF54Jw8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw38JHuPT5CG34E27RnIxTnk-1dONi5iMwwVI0wttqLvyJK74p9M2vbc1yamHhprJFG9hhlUUo7jjUBajLpt4XLeTz6U-bJjZF2nrt-laheOwV66Zxwmr73IuXGZN2w0kYuEog8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxPEp9JoacMNuUuOML96X_0mA4aL4nx4GkKRzb-I4Wou5u8qgW-h3-qNYTZ5osGb9XheK87TmooF0Zc0V3mMX_XfpBG0PFwHoLYlAi3sPfwulpqsYarDjUyy_mWSbTRQ5BfO3Rw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZysrltWdidosrypUYPpu3kXeB7YBgrQQjtXmoWqIuSQA6zqvR0Ec_o_LDYfJgHZYPFbl833bvK3wks9rbnjyxBfzQ-lw5IUANiYTsq8Ih0BnnUQxxAhE7mUWafDTuiRjfWrk9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz67Z3ACHcMwRbxe-gKHG5x3Y6VOicSGtFUDLPI6do9cnmK1ovkVyzgh_EKXOcxGPSrmMElorCkLSCjlnb1RlcFk8eva1aF85rHAYIhzOZu7kMM6qMpgcp_K0KNWICqKhTMBqkqfg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwBGoa2r9RUPos3xxGFWnWNMU18GP6De8DiZK4Odo8aAhirmOgkbKFpZYjGWptRNwX3KixGix0yl963RSuBefIPo5v6Og6YP3FBSKGHJeymuEEwkgfSG4Bu4E4wviLbTfWdF26H7A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSlp6PyJk2cRQgICc1VXtHqtNRVcrYK4HSkceG2-l71PD16Jmom0yvUY000rx1AOf8zpHN6G8jPTRiYsWFetC83BoenlmFyB8o6Hmc02WCvX8NWY2Z2Xy2dqt3Rn3SbIsnUpOZfHPeghw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz1NO1f6qAZhY9zNs8O7St1fkP6gBKATPh4CjTEeiaXTECsx-j0JI_VFOXJT9FpXX6npwp-EyiBbvXeJdYs_seQoLmEwiGiamnQR3wJfYPYABtWqPXdwpN9-hwk5ElFqRw0iElu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwB797uPrRGmQ2Q4xiuryRfXOKmLMEfbV6DCZmKxS8GCBVPIj54p9NHe37rcZ8-0D0G7Mhx_t8KZvuFwKqA2FbiVkBjnqF_eqJSwnif9ZwWpk79_Hg4ad3TiaGjFkMHY5uPYUnR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwg8UG9U4QfIRdEhnBEb0sCghQFK9oXOn2Hry87Z03-AV1jCkj6z7feIQXWu2gDMirboIW7IwCqUENYLnFVLWM9vLCV7i_0MetoUoI1uHArrmeupcA7NXFMIBV1WT-zRwWC7L4Z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw8BCOC7Ci1x0hy0fmDOVLm1JTUs0dAXHORsXAuU-ar0IWy9b1KLPtZEtirqRtDeYxCkyjpmqZ3l6-r_uegeJBYCvj3OGCCzKQpwB4v6kQv4pCWal7bzVnbjeNrX4dyuK_WOLH_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzTdt3kQ6o5rEntdnpDbhrPqBjqJbQCLZfEWnq-QdBTr9rkueD8FDlCWDUAES4Oe5IQO7rBGiB0VUN8xbR_OjlOUHAeZgoDVVDlYXnZF2h_-jE0cxhqmaYMgz373R0-xZnK86TeQCTeaMwm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSztyTd4mzxJModFkSxcUi0CCvtEk5Em0FA-28l0grKDGdyACJrorpKc8HoYlpfYQVrAqolWLspZc88qGatvGlfp0LRixXVq3b2DXbA98rL7om6wg7yzE7D6pPttx99HWXCWT1fiPQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy8QzhaeGcTAkv4uGMogjE86NhmDEwzd9af6qrP1yEmxJ6qkJ418E8dW9BbYgse831MkSH2VGojadcwNYKrP2xPN9dBJFOL0izHPnHjv8yR_mTvSmeKOnT800N_ZnDGbZBVBcw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxh0jDue8_borLC3QVfTRp4-Y4oRiA-RMVjNyzC718wqI1wgIoXp1JSLS4rcOGqxTghbyvgkauFS4mwTHvPYKfDCuv5DEifRWv3hTg7ksdTLSPcH5TWP-lMZ_iyg6Lw8pQDp6g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxBMBPGSfiLlR2S5SG94hsETRM34wuBjsa9PozEDYFQZrbip4lYsGA1Hv6YHXwY3KMVi42sivSPXR3cI1h-uKT7PC9Gqw8dk-2o_FFDMpXRgWRgRuw__vY3SR5ZzZnInpju8we3Uw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyb-uPV452F9dfKw8lf2WjqcKmB5N83m0rkhHLxROAYKCEe9S838y-WH0f8gudiIOzfNVjuFdSJsUWBLRaUlay-H-LKsuX9DOLbo6B_fYVT_rbgJPT5cw8gNOSowatbxLIRFPCL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxuHFqIPkmEVnzTnBJ_vFlKZ0XLG_e9xJ7zgQL7rICmWyY3ZAt1kdH6gvOrLR7GqoXaDCLf4_IHU3jJ8TBgRXEtMc4GQpLqybjtmeSGJ3NmebwXGtrKVbZLF8vL9cwsfbdmXZ4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxgxlp4BNcsAm0QiBeLT64K5TgDUUKaZePuuqvCsKfQ9yO8qg0kbxe4jBeEZKsIF9GmMtAjtWvAmDKgNTZA-LfhJfVhIs5Mch7C3ry8TnpoF-BlFRNXMc7RgHO1HCsdRMhY4fn5TA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwpI6q7jssBv7sZVYldebgsmoDhSDl9afUWntt_-VdbNANOEcx3lR1w_yTX8pszJWgfkqLUkpAKMRxu8ODDK6j7bwwFrMmH-gZP6WtBvdQiEnIRN1NyGhjwXeXrIK_1ygDTblkG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyDYY6o7i4h9jfL4yP3ZFr1k-U1fLANuLk_fRnyYJphV6WjxUPqF_TaDbrIJZvUtGNLqR67oe-J0eYL9ouDbRNGI789zm9UMUKr_TZ7UD2-zhENAq0ZI8X5v631O22QnGjR11-i=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxdmKASoAujolwShz1G7D4Bz9bksPTQQA6Pn2PEL6exg-mlSTBI1lQQn-U2LwoKAlNgv54W9IIF1NXj9xMqYN_EltssHoFgv_Am2_3B8aQ4yhqJQtBV3GzaGNszD9Y7l9r1uTZx7w=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "MOHAMMED",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "The best trust me"
+    },
+    {
+      "author": "Faisal",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Best barber in HCM by far the top 👍🏻 all stuff are great we had the best experience.. …"
+    },
+    {
+      "author": "Trung Tín Trương",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "26.Hà Phước Nguyên",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Tran Danh",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "5 sao, 10 điểm cho dịch vụ và chất lượng 🔥 …"
+    },
+    {
+      "author": "Bảo Lê Gia",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Tan khanh lac",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Hu Mi",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Vương Quách",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "God Knows",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "dreadlock siêu đẹp, chất lượng phục vụ tuyệt vời"
+    }
+  ]
+}

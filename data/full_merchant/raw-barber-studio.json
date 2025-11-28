@@ -1,0 +1,90 @@
+{
+  "url": "https://www.google.com/maps/place/RAW+Barber+Studio/data=!4m7!3m6!1s0x317529f2d3d52f05:0xccf033d19795be68!8m2!3d10.7898457!4d106.6915857!16s%2Fg%2F11mkm6qwyy!19sChIJBS_V0_IpdTERaL6Vl9Ez8Mw?authuser=0&hl=en&rclk=1",
+  "name": "RAW Barber Studio",
+  "address": "38/1b Đinh Công Tráng, Phường Tân Định, Quận 1, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 50,
+  "phone": "+84 934 885 905",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7898457,
+    "longitude": 106.6915857
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSximwIGT6veq1ZkWEUuLYz4XarVvzbxpN69in40XTwcgVm_ODKkQ-pF0S8LfAfI0nq_oH9HPTkee00LKJzD1KsAD1wrUnBvdY1Sch2kY7aw46r-HiSwFJ03rzGk0_Y9jCa-1kX8o2rVguqt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx0l4T0WaGU7YgfS76ApUU5vrGpcgr2Zzl1XQEK2vS7LBC0t3jtwqDxa9tml8Jk8Hx8UGwSRZLSi4xt86XjcESQf7v294pAMuTwYul0HGHzpmYcO8Krp0xamDeIp7DldcwP6hvMoW_lR5m0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxo8gV1dSJvAAhjEiFFlEwl0stEoXvYbkCzJvZlroyDbv43cExPT9adkgCIaWKQm0XpRrd6LoU0ovlX8LCX7gR0e4LoOATZI-0hS30vH-ZyLM17vKCmod4L5Or3SJwPgNtlvLwZIFJ9XQwM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMPSCsSLNdP7meIuXGAE-FuMcfWsHZiL0RWP5hBlA57FEv1Ke1mFQMRM2njsbAM9re71t4yqpidwXtufkPNcRaAxha26JNMNX2IZ7W4ovP4cAGHjHW5es4pfIIvrqfFZ4d_v74JzMFCTYp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxtnCsnr0vAlwFP5LiCPY5ffQ4zzg6pPqr7NG37MjaurFgZ8wwa9Uynm96HxJaFeazRFuRqOCjqA1e0_uuwqWhlHdo9I4F_VnhErywfqJVcS9D36wxifTn28VpYhO3ip0IvVGQNFUvQYq9S=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyhmmo-qYfEQd5nvoCbIaX1Pk-ZuhT75JvfUVrkUX8Xv190kcbdqzgMB4V3DTGBUpBeZSkwtkPEVe1p6m4Eo_0EpCZIMSeGobsh6WGVYpznu1ZRI9h78GmxgdqmY8N89rGT2iPT2ycU_z0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxqSAS8m7pFXVaQqkRWdUVw801esSFTf0YjJl-DzmnBaEkZ7u21TBcnT9cCFmns5PSVwmWz53Z_XV8pMZrv1J63VLAtqLNgmotJFcKfboHipoA_u99i530izkcJPSkD9ANgEL82Ux4ugynL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxTeEZDBwmfTxDVvULe-yZZ40LeUqdakMbMg8pmNAi237eN0dm5L9PN3TgweJ484ZnkM2aCEAMKZ-vbvUo78Mag5z7kPyQxaFjnYiqyO6phC9h_Artv0p1LoQ-FYTzCvdZvDOoPah-KC0ko=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5dhLRwTIHs1xuG95gnku5MPPph_06hyim21Yln6P9qrBYN5uHUewyTxLfGxQHOmILaWZejzSo6s2Dx9Ckt4WfW_i7aF4mABVIGuHGZyQyTm7rJETlxKkMIxzjba1yzQRPK93-KB0zf9o_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxO89nnGICkRWz_oOEgDyL73ustXksRCnT-uGu9XwiO2J6kPmn9S5Us3FEFRj4RO38SPVoW502O9iRzewM52J2cI3rI6cAxdY0Hbg3-Opee3dVFr0K6DCxZ_7VUiMRAPcdD1SocGk5H9uCE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZzIw7RuG3xTDRFkdp9hTW2bTKMGf0rCT1TTlxKrDOcDkkuvP3ncuBDO7L9ra3OeyiDqfxOi5Bzns4qKMFmgivrbhoJV-teqwJMTfMXf3uciLL7bDN9gKSz5FWmtjPpXce1_kzC_uHPlL5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyXTZOpU6uCEzpkmMJ--Mq4tlBG_F-nYNibUWgoSOabUOWJb3iA_TI6OjGI9CfZ_UwmNGNW5RQBqNN3GsemcZbZ1AO4kTu8gmiNSKPe9LTvbEZT4X08sIp1jOPnAlyqzXo0jQJKzzIgpXME=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSygI46A9AJvnLsQXtsdWsaWIPEJ1JQExQqNrEON1SKzR4o6TqUh4XR3fUZeD2cuJjCt2Vtg1dpNVqs-lmxMW84hf6hUxspkv2Iw6b0AsqjGDqA8rJm54vbSOGmv7YbmEpXsvM0UhHGZJV0G=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwBIGORIbBXKpPBi8xFrIBrhExp91_kTN-lJZzKhdfJxbV6HgvhJhvUoxpa55btB3advwtksWpep3FZw3QqnXVdzUotGt8937OXkU49NGdoOkMoWG6U3flAcVjr-CqdezmyjcJB51MK59ja=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwIX4dDfF4RZrKY8SGepnmruUzahKNuhepAjfgpquk4D9aFJ2bbPvWLpAweZ8jIOkL8JfIPrr0THyhi4SSGQvfU2bH9VjJHWT677NR8890ruD43UgHdExzwzYwczW2l-ONE6rEbKDsaj4-l=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Tấn Phát Cao Nguyễn Trần",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Tiệm cắt tóc đẹp 10đ"
+    },
+    {
+      "author": "Tu Nguyen",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Tìm được tiệm cắt tóc gần công ty ok phết, cắt đẹp, barber khá có gu"
+    },
+    {
+      "author": "Hieu Le - USA",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "The owner is a former Liêm’s barbershop stylist with 10 years of experience, very attentive and attention to detail. Best lineups and fades I’ve had in a while. Good job"
+    },
+    {
+      "author": "Khoa Trần",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Cắt tóc rất xịn nha"
+    },
+    {
+      "author": "Dũng Huỳnh",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Cắt kỹ, đẹp nhân viên nhiệt tình, nói chung là 10 điểm không có nhưng"
+    },
+    {
+      "author": "Huy",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Huy Lê",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "23. Phan Văn Phúc",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Ha Le",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Công Phạm Minh",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "♥️"
+    }
+  ]
+}

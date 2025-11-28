@@ -1,0 +1,102 @@
+{
+  "url": "https://www.google.com/maps/place/Dental+Hoang+Yen/data=!4m7!3m6!1s0x31752f02b96ec9f7:0xe01e1757b234136d!8m2!3d10.7657957!4d106.6880007!16s%2Fg%2F1v6p1s3l!19sChIJ98luuQIvdTERbRM0slcXHuA?authuser=0&hl=en&rclk=1",
+  "name": "Dental Hoang Yen",
+  "address": "207 Nguyễn Trãi, Phường Nguyễn Cư Trinh, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 73,
+  "phone": "+84 913 918 296",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7657957,
+    "longitude": 106.6880007
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMld0hLr-lL90J6QhYI7TC99KBkK26bZ5zPclMl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz4GQAMu_xreyH7tuLc0wvVO4o3TI4rN1ECKpJIsYDiwa0WRPb_JEcmclynBfPk99t8HXfWposWd3wL_2Pzk6_lY2IetG8xQfiF8hT21romMy3k2Ug-4EIZIQktxoGF6p26u8iO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz09sew1NwSwrc5qsPcBZZuYtMIyPyGpucInqpUBmwxBHBdDPUGlk3__wElJYcG49ojft72xozkKuRqaEAWTR821sCnBZ6EAWeEUwWVyRMlUyMunAOC6ClFmz_KYyECwtmH9WE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyym-dGg0hNRqeFjB6mA_PITq_bMmg_c3uAo1_OJnP6RvV9eguIm0Z13r3etZm14bDVkTEIpI0y2TleAfsnvqsyXVpO5_K2CGkJJVgst_EcdtLJ6v2rblMI_RKpd6UUOYRqbLEogw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyWPT1tTHbYKamRsg0FDQTucV08r2uNE5Nn8i-opqi50ecv1fNlhWYHR7Cd2lCDvbo4W0zLF__1PwlZfx_BgiTsdL0851IoXD8oYbiwin5fFDv3r_KFX_bC4QsMrC8E0d807m4j=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxQc6SAMUsEO3fex8DIia6PxCY76507Mi0PnWLhhRnNggYUqzJKpD4zkxO6IZAFVBLhjKSrpCGNhXX2VOdyu37ApHA6bSXjVC1cG2K1hGyGM4gPFtfigyZojF1PloUr_ZMIdaVezQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyG8O2toKM2zlSjNf5PrzGXB9mruL9lD9S1vyIEK1uVZLN2mZidRDqIZeVu0sCwlk4fNx6UnZpbnuT652uumIisjRfwe0MDS1L-6pP3cpYI6FQz9nO-1jyeGblsqXh6vUvJrkS6OA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzl_-c8KwOoP-Rdi8t6HgJxsUot-aXXQcF0sK7IVXoGH44oYVEfsahryg3eLdTxvzR9QnVnydj0snB207Ztn_L7dnhfgyoMhU0H2bqCM7OT_hA_AdEL7rWI7swNC5BapZgkWTSC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz4stqrIeh25mJInu--WUse8xR4xg0EPs-B1OEjyTPflApvXuL-uxmpgdnOToxbG7qfGWJqgu0KSx0z4oiU0361ZVjbMWNCBLHMuMLDRbT3ESYj8dPIZWtkuznTQZw1DU0V6rQq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwTajWWVWLDmD3WoF3R8qA8k3WJC626wSbSh7JejuejDUJnw6pl0Di5E5hYYGV4A3a5MzOyIH4zJUfAFfjHbt630rbXHeBqZc0VDhg2-jyyR7AWjBOTsAcj83WRmyhD5MsndDs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVr_zodXynoMayULbO6-14cw0TknoxNKpm6r9SivgeDHDvTJYOYXRtFhdnXjsXHZ9Ph6kfv0Zw9joJyT1v7KALYKyc_U5HL7fTOcwTZDa73Bl4AboA99zJ1Y2Pcv7kM82roClecg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzPaD9jr5zdQrIIKBpD1vNn2YaPZ6p9YUr4fbv8J6OR1xFB8bqGNAoobcm-eMf2AhPpSe7UBkOrcQ2Nliui2kZeDphdf4uidUSbCwR4ywvRhMQEzBQIr4npDKXoh0-TXKjDldhREw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyJDq42PrfQM9FMoICw8vkN87Q3DEIq3B5_k3B61ggEWvOp818Vnrs5Seu2H5f16w-hFBTVI6O3yqeWh1v5ZiBkHHSSGb3d6EOxx4aqdONxIeB9TDLVZAQ5n_oBGfRCjBVzchGq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPZX-43AnTz6G1xAh0fBl9OJgW2oUmXvDPUdC-u=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwuQzXg15Jfv6rdukx7fyiItbkd7DAFF3EQDv_v690kKK6k5gqQXuzo-ETs7e5OytNo9p71HcGKA8OESpwuNaOzLkEZ9DbJYZyJ-YtT7925CkmrGjtnYZRpRElmd-IjnAQJygjL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPoBye6UJQf-TI4zp3sMDUMRDa2KPDjuzRzBagmt4Nl2fdRFG5NIUboSWa02jL4Lc1HnSA9-J4CWOxVnAVvRZkSaTiBN413u1nl9AWV2PLvnJn4UdAJcsGpEH2YWiTL7nt-Pso=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwnECPJv2yx9FVe_daze0KYu2VyUGoKzleGG1agSNETldTV3nQ5sNUsn947ov_t_UYKqV9TpZGMN1E_LA9e8n9rfVHITj4H-8ZHnpAmi72ZSm89dgz5HqzLZW-4Yki1z0R3fRU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwnO3pZGo4Dv3li05KO1tgcNAHOR60J6pT7ZHR7sHePSn091bnfGIPv6hSgXprDBru5-Nh0MJHhVzhuWeshxH7TvSuug2jS5Yt6UEM8d1Y5rMUEGy7I-6HxSOPKYRkVbjnIqhXZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwytrudh2unJsmLfUTuM7iC6gjOqlaa03ZXpfaQCy1k3C_qlZ_v7fFkd8PO1vfxGtAPIfLom0cYtnVNqJ4HpireZQiVTG4XcI8CTcfzAUh8tyo8wwx8daviHsGLM_T7CmOPj1kL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy5lyJw0fMkuj1p_u8trWhkM1ujvjMGrHwCA_dJrLQioAgnCsDBU-NYeN7S1d57d2mjnWEXYhFZN4WinIGRpzSFDJeBaJBkMX1HzCdmMJh51eiZrcvUC0PZxGCwdw3qYokAvgPY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMjcyqLAEc6sfgboC6R8liCoBN5y9pCp5TtwMD4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyTm_c0_MzGmeP9mqpJJZFW8c9jhfq5U80mTzOH4b-XoRNj_hlQ42b7rWtVhnB7Y7w6pjhPnNxmyNuxARp7sODIEyvv7_9xWyBwyKnL6q8RSb_PJY3e3BgKq8rjtSXnMalZvvvt6Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwEG0mEc-tCD4nrKqfLmwmGlEYAGLiwRVRylJTyeTxZV3LilLSilH_F49ZV7DpXwIjicM6ajqZhUTiigTGP6QqBym9LCWLojBG-HQcs9rmcOlhgzmuw93OU2U6j4-TjvS6VV5E=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Colin Le",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Tôi được giới thiệu đến đây, tôi thật sự bất ngờ và ấn tượng về nơi này, dịch vụ rất tốt và đặc biệt là bs Ngọc làm tôi rất hài lòng và cũng là người đầu tiên làm vệ sinh răng rất kỹ, chăm chút từng chút một chứ không như những nơi khác tôi từng làm, nơi đây chuyên về tất tần tật liên quan đến bà con dòng họ nhà răng. Ai muốn trãi nghiệm, muốn đặt niềm tin đúng chỗ, muốn an tâm, chuyên nghiệp thì cứ mạnh dạng bước chân vào đây."
+    },
+    {
+      "author": "Viên Chính",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Không gian sử dụng tông màu rất dễ chịu."
+    },
+    {
+      "author": "Dungpro Trần",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "Phòng Nha Tốt của Bs dễ mến giỏi giang"
+    },
+    {
+      "author": "Ilja Robenkov",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Amazing"
+    },
+    {
+      "author": "Phương Nam Nguyễn",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Mng rất dễ thương"
+    },
+    {
+      "author": "Thúy Vy Tấn Thành",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Trước giờ mình rất sợ đau. 5 sao cho chị Chưởng rất dễ thương và rất nhẹ nhàng. Mình nhổ răng khôn và chữa tủy không đau như mình tưởng. Cảm ơn chị"
+    },
+    {
+      "author": "Gemmyn Huynh",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Nhổ răng khôn số 8 hàm trên không đau, bs lấy cái răng ra lúc nào ko hay trong khi tui sợ ơi sợ cái bs nói xong rồi, tui ngẩn ngơ lun. Cám ơn bác sĩ Ngọc ạ!"
+    },
+    {
+      "author": "Anh Bảo",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Em iu Bác Cường 🤣\nNhổ 4c răng khôn ko đau, ko sưng mặt, chích tê ko đau luônnnn\nGthieu 3 người qua nhổ rồi á :))"
+    },
+    {
+      "author": "Victor Saigon",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Mình nhổ răng số 8, hàm trên tháng trước.\nKhông đau gì hết nha mọi người. Lúc ngồi lên ghế sợ lắm mà lấy răng ra không hay luôn.\n\nNhổ răng 800k + chụp hình 200 chẵn tròn 1 chẹo"
+    },
+    {
+      "author": "Phạm Thanh Tuấn Lương",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "The doctor is cute, everyone is enthusiastic, and the price is reasonable. Everyone should come to the clinic. There is no seeding or chicken herding."
+    }
+  ]
+}

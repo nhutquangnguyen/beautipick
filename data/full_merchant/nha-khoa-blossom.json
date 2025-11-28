@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/Nha+Khoa+Blossom/data=!4m7!3m6!1s0x31752f9f5ad4aae7:0x520bb9b87a1b4fce!8m2!3d10.7759758!4d106.6898134!16s%2Fg%2F11lllmfh43!19sChIJ56rUWp8vdTERzk8beri5C1I?authuser=0&hl=en&rclk=1",
+  "name": "Nha Khoa Blossom",
+  "address": "119 Võ Văn Tần, Phường 6, Quận 3, Thành phố Hồ Chí Minh 72117, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 81,
+  "phone": "+84 28 2210 3280",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7759758,
+    "longitude": 106.6898134
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipOhBvxCUkxKK_QqC9F9UMJibYGmwO3i0QkEDMW9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNdOIAfOxDU5MtbdIVAnruPq_3njkPfsF7-lk87=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8TuVTKCYzxHYoPzIXNIlvzYu7DmASt5Wj-1cTE0mNpHQl5U6Hof1mUMRH4zOBOaixzjW1TPcC9EifajOOdhMd6N_FLsrKDbMaLLwhpWcWuzVmvogxEOsH6KMO42-Dl92SbeVH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMSfRofIdp9yHvBjKh6ryR4r1I9NnViQgEcTmtW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZTxLBtiHjZZjeiw7HyKoIc94zbGCY2hgCdVfwKFjolthhOnKinm8TX1YLpJytxH98JWmBgQ9Bu1i0hJHhy-Y2jhEGtFT4lXRp6PTPinOZsIPATJkw0maMiv9hVTd93LdSXrxX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyI6Uj2K2QsHQVznU0rha5Wn8xxFe5wt1Iarseq0eSySQfZ93HYnSofhMZRLTvRaUoPo5LxRlHIP_8n8hFfv5WqNWtTq0S-m2PNP-Gwtst5q2lcZEAcgqXARgkONhpumYr6lDzzbPwcB1Ap=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyoYXg4cV6xWuSZ2Wrhj0SbQhk061EkQrqpWTN4TQe0ZUHCNH73--v3gs5CXT820XtuX4FTykCcdjAyV58w2woID1HVJ4ZmEoGiYZ2-b5WVrBdbKvq7WyyZF70adBT94DhnXylVhw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwY3Rkx0yYI5yNmjDfiI5GPpGy_2IckqZyjyp0-fAE_P1h9Bto2FyyvHdhe5a40Ke_PgGmnVfyRrIsn3s_UNpeP5AH4O2qDNg74zQwf3VZkbx4O-ykAeRC_Ucj7Y_8r0PLrWXr-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz-8M7XQCtZ1tGI_30Znurj8_B6Se7Sijs1d9Z9fQP0XML5uMLObuMa_PX2zyxMnVHQVOZiQW6hDswwV4s88SCV6XtuhNwUkPJ0Zmw82n9v7AGGi-Tbucuk85vbsRFS2pEZELw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw78dpLyiAFg0PQoPXzyYcOftRAQwoe5Xk1ba8jkugfREfVRqVdgw7M8D28SwwCrsLCiAYIoK2igSa9VRbUwDwSPaW8uIm9BBzBD1D-onnUz0fPvTmNLDwkHGhItNvOYnESuJ4Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMYAhr2SZIORWDLiDtU4O45o4_dpXyhR4gdsEj8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwEZtMBvF8jsxjKGiq1XlJFG7qn4sREvQbTfhsRRbYtnK3bMBmQoCJj4MUxtKC7NpOiWle5G7pPxOBsYGGK4m-2d2PaIouEeKYOXmFrnJgoNapYRA68aWIaPtF2sa9tVJGoHQps=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPjL-TZqZE2tTclmfjddm4PJajxa_pUpqphExOe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSycpC3uSjQwe8I_EKuS0WYYoRqJrdCYBXdt5sUqmHTFHUfj9toxTQuGYjaYM426OCBzOs4JgJGz1cHmduURGJ-AaNMUkCzBx2YoN69afpx6Ueuwk06750NYZJNoji__Al__Wfy6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUMjC_Hw6zYSVjJOMhrW6J2wAHjCaPuu_-Gh4Qg8CnmOeOrLr7fkHZcS7KrkTratvNXvBhV3v6yhPfnTyVgz3-pW5YBnGVymQtbkGEWu3MK5CGs2jmZo4qBLheoOr2-AAeLKoj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPl3pzub2yi-XxwN2DYwxBQGdnd1okpr_qij1ee=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZigGI7xUTjDkCri2htjmwKykxJQcTeDWnCZhi7eZnr9EasV0yb3iPEPX-lZseX2SQs4pJ2xOa2c-6Oly13DMBxePx50rwTBWthI7_bNfpTVFjrADCpKsf8oUlsiszp10y2Gn-DQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzpABS_l2H0_3yt7UJFlO0FpvR5ibKHxAZ7k0liISlJhRgfavo73m9ZCBIPGIDAAIObavk18adpN-UWSoqka7hjc6TbuOHCA0DPZheu5b4-lLkdAH6mGJ2lvfjxh2bHvvVr0akH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNT7tGhdZiWKOAsRZ69AAQ8cKQgDVxddREYcLXX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOZgO3GKU2EGlQDJtGj86jTvpCvCQAqyA4WAWsa=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOop_h_z5Yjw8t_NdqDB3NaiZD3pCSL4oMvSCGL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOmslN-FwyltPqOZr4q-Ov43SL6_JnqdFx0II6A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwpjxCJ9CDLBCgXA5lzoGMvYBQbEVMuF66RxMRK6ikKcy5WZTQSvBygnw__MlSCIwp1cAPNNyWPkszPCHHKPfSgHIAY1WS2uOiqzEqt-Th1Y9razBSXnMzM6f41wUezIjs_ntwVKA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxdqSI2MoGLyAvi6uIIFwVHoRR4oYcjLl7UVpzY860wzbEAkrzm2y22i0SP7CJCWmex21hqXbI0PXhfF1b0X30rTHlUL1znazetAnrgi6YGnav_LggX6pctWM4Bu52BOg6naDY_EQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw9ro_kqFRraGsxlqG_71_BwJ4Fv8iX-nb-yYIlOS5-Wvs4sjfePJR-vuNY2iAAXnSqKXGWk6dftT6Sg50ZBTrCHku_bqOV3eWQ2XR8l9GkNRFR91rR5caH4ClfWHN564B5lU1y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNIDVN761Qxl084uySBRw32n8QMb5vXm7V_Vbvl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNnsVAwRW-TPdblvaV-iZhQZ1xSR7CP_4pztjEI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNXODf1YopzHzxkzqnJSaF7J0EiXf3H1a-ZWXjJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMcitzQKNXNP8zUH40btjY3J8XiJsGI4WsuQoZ5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMZgjw17TosVcaWlY8PXdEioDwqbcOkZNEoApTH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPnqJHI-1bC27T7PpV-Hzy6vwu6EtAsKPWND0Wl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzA1ZjWrErPPfUp4yNyXmKSU-96emSOHN9kJYjIp6b3JX4C-z-slW1GTQm_8MBYYfWt0HJI3V4IPsKDbZG6eP5PRbm-q-412ogtcRcbxL2gjIV77lcS3PxK-I-7JynkJQUUAeY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzh28kd4YTvrwOEmViTBA4TyL0lxzf57wOPTYowN3n1kt59-VhHWbqnqbhtONBeqV9LT0pvcurHWcMyeqi693yFi_mNTX7F7eohf0VQx3iP3_MxoZoisQo4Y5DWVArtUG9c-OpB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOT_rjuyXzSijFBcsCQgAA6DfU3GoM9ACvCjh8f=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM-xnnzl6FeCKCUnFqdIMHTNMhFztGCeGJbXTCh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPdnlk8QYXu2r_X70N9YVhOefz4bHY36XpeftZU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNd9w0COCV-sLzwPePD8D_EbAy8fR_prMvg8sEc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMTAIkwEqMauZTf6G0Kku_-YPlskz0hNv77ow-E=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzhR6xQjLWIztMVGkobhwe9EcDS_en0mtsPa2JudLcjI4WSRqBgRlCbzCd_ploCZEfGK1DJ2ymd9M1HvMghg3mMWGICwpBUgNIqpcqzMBdaJu6c-hr586XDB5QTiKFj3b5Wh2IMDw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyrjndeLnk3sLJNLJO4uQ6sK94sUwIu06CleFEBsLkOFZORqtLhGyJjiiPyPsgEplIug1NMpJh7T5X3Z6v6Y04OFMb6XEy5yiFqSSMtkwZ7hjjXaVXv93vSXi1_t0AeoHkBBKUzuw=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Phat Vo",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Nha khoa xịn xò, điều dưỡng lẫn bác sĩ đều nhiệt tình và làm rất kỹ. Cảm thấy hài lòng về dịch vụ"
+    },
+    {
+      "author": "Anh Huy Lê",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Đã làm răng ở đây 2 năm, 2 cái Implant làm đẹp như răng Zin được chính tay bác Kim làm và chăm sóc trong 2 năm không hề đau hay nhức gì  , CS cực dễ thương nhất là chị Kim Chi."
+    },
+    {
+      "author": "Thuy An",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Mất răng hàm mấy năm liền, ăn uống lúc nào cũng khó. Quyết định tới Blossom trồng Implant, ai dè nhẹ nhàng hơn mình tưởng. Sau vài hôm đã ăn uống bình thường rồi, nói chung dịch vụ tốt."
+    },
+    {
+      "author": "Tung Bui",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Chi phí điều trị tại Blossom rất minh bạch, được báo giá cụ thể từng hạng mục trước khi thực hiện."
+    },
+    {
+      "author": "Nguyễn văn Hưng",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Nhân viên lễ tân luôn niềm nở và hỗ trợ nhiệt tình mọi thủ tục cần thiết"
+    },
+    {
+      "author": "Nguyen Nhat",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Great service! Highly recommended!"
+    },
+    {
+      "author": "Kelvin Tran",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Phòng khám hiện đại sạch sẽ giá cũng ok"
+    },
+    {
+      "author": "NGUYỄN THUỲ KIM TRANG CĐHD14N0223",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Nhân viên thân thiện\nThiết bị hiện đại"
+    },
+    {
+      "author": "Bill Le",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Nha khoa sạch sẽ nhất mình từng đi.\nMình đã đến đây 2 lần để sử dụng dịch vụ cạo vôi răng. Nha sĩ kiểm tra và tư vấn răng rất có tâm, cạo vôi nhẹ nhàng không gây đau buốt.\nCác bạn lễ tân thân thiện, nhiệt tình hỗ trợ khách trước và sau khi dùng dịch vụ.\nPhòng khám sạch, ngăn nắp, có mùi hương  dễ chịu. Dụng cụ nha khoa mới và được vệ sinh sạch sẽ.\n\nThis is the cleanest dental clinic I’ve ever visited.\nI’ve been here twice for tartar removal, and each time the dentist carefully examined and gave thoughtful advice about my teeth. The procedure was gentle and caused no pain or sensitivity.\nThe receptionists are friendly and always ready to assist before and after the service.\nThe clinic itself is spotless, well-organized, and has a pleasant scent. The dental instruments are new and thoroughly sanitized."
+    },
+    {
+      "author": "Ny Phan",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Mình làm 8 răng sứ Lamifilm ở đây. Quá trình làm nhanh, không đau, răng nhìn trắng vừa phải, tự nhiên như răng thật. Chất lượng 10 điểm nhé!"
+    }
+  ]
+}

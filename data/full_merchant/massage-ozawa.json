@@ -1,0 +1,81 @@
+{
+  "url": "https://www.google.com/maps/place/Massage+Ozawa/data=!4m7!3m6!1s0x31752f4f83f5c1a5:0x8690c9663824ebae!8m2!3d10.7786611!4d106.6794851!16s%2Fg%2F11gxwtlns4!19sChIJpcH1g08vdTERruskOGbJkIY?authuser=0&hl=en&rclk=1",
+  "name": "Massage Ozawa",
+  "address": "285/1 Cách Mạng Tháng Tám, Phường 12, Quận 10, Thành phố Hồ Chí Minh 018982, Vietnam",
+  "rating": 3.8,
+  "total_reviews": 42,
+  "phone": "+84 902 501 235",
+  "website": null,
+  "category": "Massage therapist",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7786611,
+    "longitude": 106.6794851
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipOgk5g4KYTBoNBWDsv_3XhGfIGa4JOEUhZEBC8k=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP8_zyrB9Gwq0LTSDtAQSAoyrZg4tMIFTheNnak=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwjjNFHZqJzRD_qrZXyroca0c2gbqE_2K75aOX1xrC-AXlXFrHmqcAcPV2R1I3LHJhVVP-9i0svCEkGZ_R0Nvoj48vdZwflgWkRtFE6qk2tJ6tJ3dPzl7ecfgl62TqjLY5q6Aaf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP-Vq4yzKkrbR8go_XY8kgMHnomlw3CZ0d5SRr-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNJJaGi84wybGiKGdnF1I8g5s6CIhn3nC3fa1kz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwvC2_WhnWGFp9VVFMff9A3sG_khk0HOnI8tt0gSr8lOFXD-8uB7ibsvBYZqfg5sYJbzxR2oxNI02Yx0lOvwIDg9vXhEK8lODjqLIyA0P9WcKfUUp9tZ1swTNs3JHcaSolRjNbw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPh-193SpiJYP5bjc_zcn2FfrAb7oXvs4zb6Kvm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPqCYWhEYZmTwK4Beosm4xUf2vGV2JjIPSfJTzb=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Long Nguyễn Thành",
+      "rating": 3,
+      "time": "a month ago",
+      "text": "Nhân viên làm không nhiệt tình"
+    },
+    {
+      "author": "Hoàng Anh -",
+      "rating": 5,
+      "time": "3 months ago"
+    },
+    {
+      "author": "Quốc Bảo Trần",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Quá tuyệt vời"
+    },
+    {
+      "author": "Thieugja hoquach",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "268 tuyệt vời"
+    },
+    {
+      "author": "hiro",
+      "rating": 4,
+      "time": "7 months ago"
+    },
+    {
+      "author": "Jim Array",
+      "rating": 5,
+      "time": "8 months ago"
+    },
+    {
+      "author": "George Stavar",
+      "rating": 5,
+      "time": "9 months ago"
+    },
+    {
+      "author": "noroit mat",
+      "rating": 5,
+      "time": "10 months ago"
+    },
+    {
+      "author": "magid Bahloul",
+      "rating": 4,
+      "time": "a year ago",
+      "text": "Formidable"
+    },
+    {
+      "author": "Nguyentronghoc Nguyen Trong Hoc",
+      "rating": 5,
+      "time": "a year ago"
+    }
+  ]
+}

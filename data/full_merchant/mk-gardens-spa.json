@@ -1,0 +1,106 @@
+{
+  "url": "https://www.google.com/maps/place/MK+Gardens+Spa/data=!4m7!3m6!1s0x31752f00127915d5:0x1882fa9cc6c98ef6!8m2!3d10.7729609!4d106.6951053!16s%2Fg%2F11vm7j04n4!19sChIJ1RV5EgAvdTER9o7Jxpz6ghg?authuser=0&hl=en&rclk=1",
+  "name": "MK Gardens Spa",
+  "address": "57 Trương Định, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 58,
+  "phone": "+84 933 038 863",
+  "website": null,
+  "category": "Massage spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7729609,
+    "longitude": 106.6951053
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxxtaTXO4Q4_4-6fhXkcAD2KHW57lVZIBzKbkMp4NHvvLdje5pLMgoOcDdXB_g1Y7fguSUuNtyAbCoT7kGQohjX9-mZWQYExXOkBWwpomANCLnSks0mQR9vAGiYyAfX8ioHJ8uK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPoXpeJTEZY3RjLRnZqIT4I_H_TJ2t6FgMJtxcr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZyfI3QHsuruQLBUoGzORD3yHqz6q4S_SKliIULmrAEQ4T58ad6r5Xmml9MHl5kZJPi2keZIUHIwffmZFO3Wc6eSk8tDpZtzaIMhoyS0z55sJzH_lCkvBDMO9F11pt0oR5ycj7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxQe6PdEzIqWXtT230Ip2nGyniFFGHhQ9JITfpSvz31q1hpWhBAFxRI7qzpPw9-CN21gOBoHwPv1RvsxlnTjerwBOC41Xv3SRpYg0psZzGTPvDKIMtA5asNWhGp1koN90twKLI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN7kPybdVv2ZfnLNDrg-jRyQLcMGgkkOOvGRGfV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6cPPai7DvC9wTn_JOgqZpVx-TgWHEQ8_F_1HBdhq7_KfTMmoMKA2u7WehxmTPrbfKOu4bd1ioO7I8cZy-dY32fOvrCSzw9Y4NfTlDhrvTXCJ5TZhONlIce-W_ArosdMITVfwvKA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUdZ9sm6r55dP5Ntdh0CBhLO_hwDjHdGv8Z0kUXVX2PJt2uHTUHHJhktBJf6ui2cgCoqRvUdFhS7aknSafhZ9EtunhvniPYDX57nTilP6XPF-JLciPvUpPa52nxMOXe-8IDFi_Gw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPd7xDOgLpGsiFZBpWbNolOrE0xNGdH-ZzmDqwD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwApI89SHYcf1mZ1TDTevqZhlB9heLdtYbyjIDnGJaqqXdS5wyNRFA2UxS3pryG17nTjoKmfaLxCMbWXFes7GwWgDdffciWa67syeQxNScFsV7PHROukHvS3aAMizTLLKnHILSQfw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzdwTl4qZItVR_x4h2wzJ9HYk612JJ784yAHoSzgxvwfQUtPi6FrvaM_6Ix-skJ8RzNZwbCzOVcRnzJBA122-BqbNLSPXqMe5FI0ayEKgROf-IwdDJEChoK-05SVcd1Ta6yr9DP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzErQW7GpN36jD0DZQQmAonLFvsCJyaAkL-CkoK1mQcD5LCWb-5kV9sNtkTZHyEWbpgLQ4VFOJHhknq6oCGE226Xxpr_jr5C8Fp2CWkiSrFZQ0LzNXf_WquFtJWdxrlUF2r1OVL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5Q9GrTfESXOJ6_AH18yT77Kh-ScUdJJKbV2GHEv5dYgIHN--wznZYp9ICfT__pF9edmLS2H1A5dAAUCMxQrwyHvI9ktPouED3R40ALtEuERLuGUX60hlAJs2LrbR6gdC0uQYD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyLw6BYfGi1o3xxvw2I1d16lzT-XDQurtR6drX70SmiDD_gP-0AfSKUCqUrtzNKS95-WYKObLJemKhvOYSbFCWrzYc39BVbGu6o4W5pyK-eATTIyp2P_JtBOmw9wJjusMwAUp_z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPZHk-1kS99eylWsuEI-Cu1_c62Qeexm5LRaX3v=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy8Vz7Hgagifb1bDuWb2X1zqZ65t-gbZg5KWs7HEGwdU1gRgJyZpbxFzepzAO4Va2RCabAd3ZkscdDIVEAiUDpNEyuLWd2SA46Y4Tp4rrnpUR2EkrqAkMRZQKs23MZS9wF6dBo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOmmb5kXsvTNaQjm-O4Nlf2ZFvFZN8L0eNykqOw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzSBMGm6w8iGlCHgM24sTn7LpO1uW3LUKG3flzXMwjY90OLaBQYquoBZ2SAcOwSlyQFPMx7n7_6J3mgeWLAOp0UxI8ffFhmBTSJ3fxNxU0G42cEwPf9kj96DpHeq7H7KWaEc2t3ng=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy1AzAZdNkjki6N4jut6kJiuZaF6yC_6Jd7_Fe9-GAHJnBMjB4aaNmdClMOEfkHSEg9YlG-GpORxtG8-x1LWIneWpGm3-s_no_Q-xsoAZIPpJf1BgagEttSFhnaF1EsoYPRYhcK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw4anq3FQvTFHgWWzERWBtYkEgwofMi8NjBi2xZGsmrE99wDTdOOS9VCD2vrtk-NRiRsrf9qNQFYbsMFcG8sLW6NM_QJuyQ5KAbXuzX0ztbR6XIV48lcxin7zXT_gffQsBuJmnn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOZ64AcqTxTgyvSfvu8J5ALhxUDKxaZVTOuV3u2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyghdksS_gbP6WURa5D6JqQOXKjh8uLnQszuq3P1mDDDjiDSON45F4C3M5IlmjFlEPzjskcgSwwm-YfqLef7_Q-TDHG9EqAnynyNbxOWuon1b9OPyqgur8ZR7n-EcsZXUOwJCoGDg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPrZRFkzL-fNfxmrgEkRpID9cGrGqOKhrLrTAWl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwpjJzp685fvOplAziMMEBJrL9sduyONBBzItY1bScPxSfn4mAmjWAdXrPK1QPLafMeOMqZHrfKeG3bcj7G6G5XdXuQMwz-E3GacPcNfboTX8UVuPf3yn8W17of04b_-ivAbAyY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPIBSAwvyc5fjknB3EkIn_uTT3n2VIcl2V02Ol1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYZeZ-v1eXMnyiBP24LFt0lpTu9Q5STl0wR9WO9GWmrdo-mOiEjfSpS4-nkb_ssHov4C7QwyfWcviS0175xvJfUdKL33PrxKbJgcNngap-Zo-AjQgysJ4HdPodGS4xOd4UPzJCow=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwS1_1OMxw_-KQpknGoe9yBLAudjLf0iZYHdtGRTJVnqhzmj1VZdWLzsSaia0oVn6YRli1jQbFNn9wR4tWyZYUSRmE-xY3VBBNNMvsBz7GYivFyu5uoPp52cQUtpI0L6mIn0fYRDw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPtAXpL5KXwtSTs0ot-WkAlN45zP_JGg7S__XuF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwbLPIfEDEidJfKaC2EobvNygRSMY_DOXDPKDz_wlmLRlX2yd0XPfZxZR6HxMi0JWVGZuuTZaT76Xm-YhW7mj4KPQ9ns2dlvtqS8Q0f2BoBwqoZ2KEaQq2hYwLTr7Lb6tZEvs1P=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxsPSArTcoyz2RtS8Y6SOVKD5A9XwKqrTcAmm_v64-etGWoNbSCQbbVMVW-a8CHTg0Qc8RHEoMlP7buh6iZ38Zi15gBM2nSuXZ9c6MwLbLzgJ6KjcmRfw6Uktw3F_shYIHQhXyUJCsZ-GPy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzwTUMsH3Pjd1Yz5sMF9NUoQwrGcmu1_CfmXCif0_U402loYAUcsONeN7m17Mf-SLuI9aGm_jQ1IzYK3Xu-kAimRvki0XSXMo5TR2A54B-7L29RCEk9LUe2E0n8ajN-pJF9zXJl=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "THS POS",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "This is a very professional Massage place. The ladies are very attentive. First 2 visits Van Alice gave massage it was amazing she is perfect. She also does a great shampoo. She maybe small small petite lady but very strong. The strong lady Mai can work out and knots on back and shoulders. Su is the last one and she is very nice and understands pain management. Many many shops but this one tops the list."
+    },
+    {
+      "author": "Kayden Nguyen",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I went to MK Gardens Spa today for a foot massage and hair wash, and everything was perfect! The place is cozy and relaxing, and everyone here is super nice and welcoming. Prices are very reasonable too. Definitely a great spot to unwind. I’ll be coming back for sure!"
+    },
+    {
+      "author": "Axel Lance",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "During my recent trip to Ho Chi Minh City, I visited this Spa, and it was exactly what my body needed. The ambiance was serene—dim lighting, soft music, and a calming herbal aroma. My therapist was incredibly skilled and checked in regularly to adjust pressure. I left feeling rejuvenated and pain-free. The staff were warm and professional, and the herbal tea afterward was a lovely touch. Highly recommend for anyone needing serious muscle relief in a peaceful setting. This spa is a gem."
+    },
+    {
+      "author": "Trân Nguyễn",
+      "rating": 5,
+      "time": "4 months ago"
+    },
+    {
+      "author": "Fabio Würz",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "10/10 recommendation for skill, price, kindness, cleanliness etc etc etc.\n\nFound this amazing hidden gem on a evening walk in the area by coincidence.\n\nNoone standing on the street trying to talk you into a massage, grabbing you or anything. Just a sign and a price list. That's it and those places are in my experience with massages in asia the best places, because they know that they are good and customers come in.\n\nI went in for a 30min foot massage to test the skills and decided pretty fast to extend to a 90min foot and body massage.\n\nFree hot stone treatment included.\n\nSung did a really good job, definitely one of the the best massages i had in vietnam so far.\n\nI'll definitely come back for another visit during my time in hcmc."
+    },
+    {
+      "author": "Vassil Rachkov",
+      "rating": 5,
+      "time": "7 months ago"
+    },
+    {
+      "author": "陳珮慈",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "按摩很舒服，老闆娘非常親切，可以來嘗試看看。"
+    },
+    {
+      "author": "Lukas Smyku",
+      "rating": 5,
+      "time": "8 months ago"
+    },
+    {
+      "author": "Heniek Pomidor",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Awesome 🤩 best massage I had in Vietnam 🇻🇳 …"
+    },
+    {
+      "author": "lance O",
+      "rating": 5,
+      "time": "9 months ago",
+      "text": "A small but cosy massage place. Lady boss is friendly and speaks some English. Great hospitality. The therapists are good and had a relaxing massage here.\n\nHighly recommended ."
+    }
+  ]
+}

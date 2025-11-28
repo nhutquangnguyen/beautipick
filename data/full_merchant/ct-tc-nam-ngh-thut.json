@@ -1,0 +1,78 @@
+{
+  "url": "https://www.google.com/maps/place/C%E1%BA%AFt+T%C3%B3c+Nam+Ngh%E1%BB%87+Thu%E1%BA%ADt/data=!4m7!3m6!1s0x31752f4a7114352f:0xf6957386819d3c7f!8m2!3d10.7855974!4d106.7002479!16s%2Fg%2F11dxbw4786!19sChIJLzUUcUovdTERfzydgYZzlfY?authuser=0&hl=en&rclk=1",
+  "name": "Cắt Tóc Nam Nghệ Thuật",
+  "address": "18B Nguyễn Thị Minh Khai, Đa Kao, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.4,
+  "total_reviews": 83,
+  "phone": null,
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7855974,
+    "longitude": 106.7002479
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3meMpQI-1TRJIdzmuOWqMNwNaMHFtkeUvhy_HT_vTC2-nuqS7vzac_P8Buhoe0LUw89MzK4iXLgxep6IzkQEzZjf-80Mifk4A93G7BmWuUFWRwyFUAYCb3AK_0yxZuauBCFA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxoS4mnYbYQqFjt27-tZyNCi2qRr2H0AU-kGa7T6KNeou-zjbfpb1V68nPJBjpebcQyHjBW1IZhLO6NkL_L-kh1CWPLcLtNiTtDqJYRWOUNn4rec_V0Naxt7yAnzB11rcmE6aTr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwp9y6ciQYc2bdmT5kdSL_J3af-_ggxrNNMVs5s2V0-U7acnVxf3SE7zMq-4jCea12sY2CiXbSG6_P4EtOq6CES7iGHUFAJnsFWkpOqqAwl3nSwJxYWODKhR-phM0sFSaBzqa-g=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Hi OMT",
+      "rating": 2,
+      "time": "Edited a month ago",
+      "text": "日本で言う1,000円カットです。\n10分たたずに切ってくれます。バリカンメインですが、ハサミで切る時、ハサミを研いであるようで切るたびに髪の毛が引っ張られるということはないです。\nカミソリを使わないので最後に生え際を整えるのはないですが、カットのみ5万ドンなのでありです。\n追記: 切る人が変わってハサミもくしも頭にガツガツと当たりました。早く終わらせてスマホを見たいようです。前が良かっただけに残念です。"
+    },
+    {
+      "author": "Duy Huynh Nhat",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "J P.",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "great place, great attention. Affordable, they can't speak English but are friendly and very nice, Google is enough, they really take care of your style"
+    },
+    {
+      "author": "Nga Cao ngoc nga",
+      "rating": 5,
+      "time": "5 months ago"
+    },
+    {
+      "author": "Dito Hunter",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Excellent place, haircut for boys starting 50k and more... They are very nice.... Good barbers 👍🏼. Open Monday to Saturday open at 8am to 6:30. Great service. Địa điểm tuyệt vời, cắt tóc cho nam giá từ 50k trở lên... Họ rất tuyệt.... Thợ cắt tóc giỏi 👍🏼. Mở cửa từ Thứ Hai đến Thứ Bảy, từ 8 giờ sáng đến 6 giờ 30 chiều. Dịch vụ tuyệt vời"
+    },
+    {
+      "author": "Chí hoành Hồ",
+      "rating": 5,
+      "time": "8 months ago"
+    },
+    {
+      "author": "PHÚ MỸ GIÀU ĐẸP",
+      "rating": 5,
+      "time": "10 months ago"
+    },
+    {
+      "author": "daiwon kim",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "15,000dong. hair cut"
+    },
+    {
+      "author": "Tuan Anh Nguyen",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Cắt đẹp, rẻ, thợ vui vẻ nhiệt tình, chỉ có 50k"
+    },
+    {
+      "author": "Duy Anh Nguyễn",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "very good service , the barber is friendly and professional👍🏻 …"
+    }
+  ]
+}

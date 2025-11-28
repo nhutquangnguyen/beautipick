@@ -1,0 +1,82 @@
+{
+  "url": "https://www.google.com/maps/place/Victoria+Dental+-+T%E1%BB%8Fa+s%C3%A1ng+n%E1%BB%A5+c%C6%B0%E1%BB%9Di+Vi%E1%BB%87t/data=!4m7!3m6!1s0x31752f58437d7037:0x4413f67e9618f055!8m2!3d10.7785219!4d106.6791377!16s%2Fg%2F11js5t9g9b!19sChIJN3B9Q1gvdTERVfAYln72E0Q?authuser=0&hl=en&rclk=1",
+  "name": "Victoria Dental - Tỏa sáng nụ cười Việt",
+  "address": "45 Hẻm 285 Cách Mạng Tháng Tám, Phường 12, Quận 10, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 11,
+  "phone": "+84 765 233 688",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7785219,
+    "longitude": 106.6791377
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwqonHxH3x_5q3FFjWCB8GWIewzGymt9qQsvSbKHJXY-SLc3Pb3eex66SlhJUWX1hmZ_15Qy5Ei3ukMH89iv0KPhbjPKR2IncZ8yiUHHQjCSYnM-KH_Cdv1ZuD6nlku2Bee9VthXg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwgzHYARrXz7yGXe7ZDe5S0gHzfG343y-0JebQgAgjzvvlW_yKhRvm7G_M7WX5OzHhLXjF0n8928ZEHrD3Fb9vxCZuSlwy-4XjxgYeZ-OKwOwPR2tzs6Io6ZZoN5xTonl6Nwkd6xw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy11407Zn0q_SyBROrGFXhH6HRbxr-a30XIrG2TbUKpEI7jCegbBkMXy_21KYAR0Sn0EER5CfEzNMsMu86fUPOKOzeNyaUnFCf1EXqvI9FGLEpvz0mKLezUqysix9agonhUrqkP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNHfC_G-UW3nEPWppRIDdHdwQiEQ8NfxMkQ2Ab2=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Minh Hương Nguyễn Thị",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Mình đã làm răng sứ ở đây rồi, chất lượng và ok lắm, Bác sỹ và nhân viên rất nhiệt tình.mình cũng giới thiệu bạn bè mình cũng làm ở đây.rât ok.."
+    },
+    {
+      "author": "Celine",
+      "rating": 5,
+      "time": "9 months ago",
+      "text": "Dịch vụ tuyệt vời. Giá cả hợp lý."
+    },
+    {
+      "author": "Hoàng Thị Huyền",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "phòng khám hiện đại, sạch sẽ, thái độ phục vụ tốt, giá cả phù hợp,"
+    },
+    {
+      "author": "Thanh Nguyen hoang",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Phòng khám tư vấn tận tình. Giá cả hợp lý. Chất lượng"
+    },
+    {
+      "author": "JayKing Media",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Dịch vụ tốt"
+    },
+    {
+      "author": "Cơ Điện Lạnh Sài Giang",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Bọc răng sứ No1\nCắm implant tuyệt vời"
+    },
+    {
+      "author": "Hà Thương",
+      "rating": 5,
+      "time": "2 years ago"
+    },
+    {
+      "author": "Duyên Nguyên",
+      "rating": 5,
+      "time": "4 years ago",
+      "text": "Dịch vụ tốt, tư vấn nhiệt tình. Giá cả hợp lí"
+    },
+    {
+      "author": "ngocthang nguyen",
+      "rating": 4,
+      "time": "4 years ago",
+      "text": "Đánh 4* thôi, chỗ gửi xe hơi nhỏ. Còn lại mọi thứ khác đều ok."
+    },
+    {
+      "author": "Thang NguyenNgoc",
+      "rating": 5,
+      "time": "4 years ago",
+      "text": "Không gian sang chảnh, mấy bạn NV nhiệt tình, bs dễ thương lắm luôn. Chất lượng dv khỏi phải chê luôn."
+    }
+  ]
+}

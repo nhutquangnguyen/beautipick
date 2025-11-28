@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/Care+Dental/data=!4m7!3m6!1s0x31752ff992d400b3:0x6209a0ff4f24887b!8m2!3d10.7606173!4d106.6914557!16s%2Fg%2F11vjp2t98h!19sChIJswDUkvkvdTERe4gkT_-gCWI?authuser=0&hl=en&rclk=1",
+  "name": "Care Dental",
+  "address": "64 Trần Đình Xu, Phường Cầu Ông Lãnh, Quận 1, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 87,
+  "phone": "+84 971 126 608",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7606173,
+    "longitude": 106.6914557
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipPnreRSrRB0Kd_TizfEV_qNTS52QRses4b4_E3_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOjHEqYnEegtMaZjWOcVUsWJuHrLE7o1kibf9E_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNu2E1txu1n2uOSZrbufKK9oNgGhno7iD5-2fRN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw67VA2wU26gp8eLHV__cTCggeYEno13TVxA4JdhhuTemMgUb94ICQVZJUHEVugWRoOvXEcTk_YzzuIEFYZOH8wVyokomQFQFjpxnNbJwIgQi116RUyMhO4s7B4PlHJxIadtRQU3TVGmakI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8KAGJ7oUEOjvwn8Y9ovIbRHWVTJWF-Sg_ozLHhOD_5P7zagEDOtndpSioUKrcxyxvkvKuEAcUg1avQHn0X25zBxayN2tmi6oaQX2k3-OubYE4QfA-b76Mvi3VWkYIBBIfLOjMQ_LWuNE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzQ7gC2FVTvV_qigfeNf_ql7Gmuqk6MqHTfDMxs9wn5wPpJdFM5wvX0aqCQjEg8nlU2U59L_ngsL0XhnCrTQDZ_a4mKiY2oc3enWbGycB7_Lc9-fYMXbunOnhEL78dddeHmPX99rOr-d_eb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzEx6i_PrLXyGP_td1VP9i7DHTfg1TL6WHl4mJT4enI7kiDnGNdPC4Iah8UrXNJDGxONg2lhjkL_RnsFW62CxjbIuxGCf2X321xrwIJqxL0z7dk0dDdOgPbFtdxyCStYA8jEwogkwGzduHc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMNhUYv4y0IEhgE_dd8lXpKcB2eADumu0xAH7q7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPzSfcSbRutL7ZTh32y6LHtDSnYT1lCrsrJ5m42=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN2LQ2IGIT1oRNTYwfU9sFlehwAsA6OmVggTNsU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxW1KsnfWmTgcGCbiF3YAugapKR6tIQVHqwO1yk6EFctS6_iEnnVOb1oB3I1ezl4vzOGUP5O4vogY3QHJRJn0ux364VTmFszd3jYJPtohht1oHlLfYkN86WRA8b7rZ93VtF6_VBVtkVd9uL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNERcEllMAMBZsLsvBGmECFWqoyC8ciWp0kxh4x=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO_n9oPpSGfWdgMkvLmJMteOG_Z6YzXlqv0SaJc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSytuUkzY2ol3mamqYZlE25m7QCi-b_NqsasE2uoPW6n-IRsIjh1Bo5J9wzSI4WEK-C9EhGyvyN3NZc9aNhzdZu3b0tht0qWfLbZQ97Btp7v9Udt06biy34d5QzUqa9SvjR8x7xFYQ2LijJt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNxIq6m1vKBJ0mZnA-HU_fmEXkHSVZlnn10nEru=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyWj2gcsz9yb8kA3E590IEey3pMET97l98D0EZSAHm9RT2xpjuWeLhJD0iVcPxwKLADYzoHA0VsnzhS_5T8RQloxVJ2fYEpJV2vHkG7vu_iF9RqZIKYl1pM9uhilqf00DFo7YG7KPPlGxHf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxpRv68hFhW9YBX7sI5huhLDnqoAYRhE8_59qRsb2Go5sCJxkDgAztWQ3LllgGWWK8Nfd3iCqKkeap0DdU18tk1lFdrFMKbLdIJ3yHhEnfqhn2748jXy3rLc9rDK7FAQ2dfLmWE0MfoOv68=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy4hRqzPgd7ALWeRI7j2o2833ZDMTNtCUBlbyTJQul8Vf44nx08y-1QYPQFnKV2bf7u2pvCaW89Nbtdr9jKyRxrcjgbT7a_Jj00CCq02GVWD1GHVEMYL7Tt8oIXobeAA5K1IRjFyA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNhtoaOSaoaDmWCNADZ51YNhs5JeGNGsJ4y_SN3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPCVTmww8MvulgIAgdKR2cd5pmSU4uaUTR7Z8Ij=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwyvamjBzo3T4M1xWKmC3RS8AWhfIqYGqYfmlwR86PwRhgRahzUq56DHyX8b_upmvLJryjjfAVyJl1oQ_p_AUvY9lT-py8QkzPIEZ6tPq9T7zYhXglOcfI6HogJGZGU3d34W2u7fRSiOAo8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMZm7srKaulohFhDh9IzkTVM0I5NHGtj3RRjuG3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPdPkIVv83xqcLbhGjea-KXT06Hm-YiXrW85OW9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO69I8qjSWMjfYVCf8BSZAOBMe7waOOMmInbuVQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOlhTFmzvGDg9XGc7TB1J-9G0ehf4FXYPZTiIWE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN2RbHGgP9knHUfNPdjY2ymmG7Pb_lj0O50O3u4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPDogIclQQCXE7VXGkW5ciZAC55H-XK9pynbEPm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzDs3MBQSY22hkTILg0owaQNpTnXZWRgW96Gamp91Sx6xIRv4oCFaCKExT4zeBckxAh4NBpUZoknUw9q2szmSya6OLyNlg5a3_z2umoD8J1bDtWoPgNs7gVtOJv8OcXZWNc6jK-qZkTl_q-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMhrZwisu9wwKETMFHsmzPw6GUKCd-8aHRLl_gW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNo-AX8tRSBC1djfHkwCV4aBab2QSaoAWQXTpCY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNncG1KrGl0vTHWSMPYSerDozmxlvEjvdhBAbsf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxGq3Louv78Vr9Rps0KYhpxx3KgqkiIil0zld5Us2OkOCGkvss6AfSBBIYMLYZzqA2cLlG5v_nW3HCTvn6GHFcfApULRaagMgdIS-zUtZy7jLkTiikUNVuJeIEyk6fx3A_2e2rxVDuTml4c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzdm86OYZ9f_TORO90jSY3PJv6nOWtP4sO4ftHvmNA_-KO-bJjytjNqdwR-FGp5pGIjBcUfLOXnVfFPlAPQDl-XOWrT8pm2t8xYHb2Q7vlKI8pypuR888oh9MToNOtuDFJ3psTzYaxRGuI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy4N9QtNLZY0Ktx4vMK-XQucsOIXmkTxYJCDIfig4RhY_Pk-tcrPyXaJIXyn6F5e_T-GO7BcI-WZKftJ4G60-ipgVnwMHRMr-JL0O_c7FaKVUq3haIJel8GdOR2au5shdn_qXY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwLilEcK_OO4FB81rPd3Nfv8Ndb2QWeOOtqtmzB4hWihwTzpZxk0OXyPJakbqFMKVZbORykb6oPy8xAXzG6Ubb36ljj7hGrcAuMSUGY1en60ekiUfZrCYe8k10jOIoaMR_UlDo9lA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwoGYjMsuK_1MBlK7vxIgzAbNmi2tKkfuB6-VgWrhO521Hk_GBQzR8TxEsq-tEYymq-qMClKkNaVWe-CHXSaPfn2gK5f_cr_s7MUeCHnm_SYakdMt4DMjkv8RBoR4hZOtPO-dIQCZohLW6Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNjgOWjcIob5OJzQFpLyCyFZHPnZCfI_KSI4yt4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxmdtj0kuAZLV0D7F2cwzPfxZU6Veu97JGGD8BAJOBsWlJfeUU0rFjnJzA6BVoYJJCXV-d2CtyKe4tLx3n93cntWbeIKz-WQ6iFypIMGCTvCrza7oqDtoz-2fS91-0BvKOs-mpaG21NQlIn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxMDl0SXL7lKAsjEHWJHj3CvCA5wyRVkE9wU9GCxDZgyADsyRIhLg_69DY0k4QPi-61QLOPbycD5kgklf3i-udc-ZijfCkki5Q9puobilallfwFeLlY0AMMy-n7r2_7pxzYL1L0A3RZeX62=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Timothy Huynh",
+      "rating": 5,
+      "time": "3 days ago"
+    },
+    {
+      "author": "Raymond C",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Went here for my 2nd implant. Staff were nice, dentist professional. Anna and JJ took good care of me too 👍🙏 …"
+    },
+    {
+      "author": "Mervyn Lee",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Good service!"
+    },
+    {
+      "author": "Costin Costi",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "Very good and very cheep good quality and professional doctor Dr Jj Lee very helpful 👍 …"
+    },
+    {
+      "author": "Avyy Tess",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "Very good experience overall , everything was smooth and very friendly stuff . The owner of the dental clinic so kind and helpful. All stuff great 👍 …"
+    },
+    {
+      "author": "Phuong Nguyen",
+      "rating": 1,
+      "time": "a week ago",
+      "text": "Thái độ kém"
+    },
+    {
+      "author": "Iqra Awan",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "I had to leave quickly and the staff were extremely hospitable and efficient, especially because I had a time crunch! Amazing whitening results also."
+    },
+    {
+      "author": "Chris Smela",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "I just managed to walk by when they were having a grand opening party.  I was greeted on the street and shown the facility and introduced to JJ, Anna, and Tomu. I was immediately blown away by the hospitality of the owners.  I dropped some things off at my apartment and promptly went back for a check-up and a cleaning.  The affordability of dental care is amazing as well as the professional care itself.  English speaking patients...don’t fear. They have you covered!  Not only do I have a new Dentist, I have new friends."
+    },
+    {
+      "author": "Fiona Lim",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Did scaling, polishing and 2 fillings with Dr Huong with no pain and discomfort."
+    },
+    {
+      "author": "Zixin",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "did my teeth whitening + crown + filling here with my friend!\n\nvery affordable or in fact way cheaper as compared to other dental clinics i've enquired. but this affordability also comes with great service! no gimmicks or hidden charges. no foreigner prices whatsoever ~ best thing is can pay by paynow hehe"
+    }
+  ]
+}

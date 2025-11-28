@@ -1,0 +1,115 @@
+{
+  "url": "https://www.google.com/maps/place/Celeb+Beauty/data=!4m7!3m6!1s0x31752f0005e7d80f:0xc75caa675cc0f7f1!8m2!3d10.7729829!4d106.70067!16s%2Fg%2F11xrnc2ssx!19sChIJD9jnBQAvdTER8ffAXGeqXMc?authuser=0&hl=en&rclk=1",
+  "name": "Celeb Beauty",
+  "address": "92 94 Nam Kỳ Khởi Nghĩa, Bến Nghé, Quận 1, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 65,
+  "phone": null,
+  "website": null,
+  "category": "Cosmetics store",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7729829,
+    "longitude": 106.70067
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyIQw3OgqwTPhtugGiM9oglg2pgiDvJ1BnKponhxk6lKgRK3rNGYEJB77Zy44Pd6d-T7Cqowa17Fz5oVJH_akUpyPiZE_ku7zFeVRnLMXjv--_MJAa7ArMZb_hBg7vdmFkTuJ0M4bO8mCw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzVIEBJHXetQuAki1kWvrVT3rXwsFPl6rozxy_OzDIVav41TE8kxymGNFRrst07PiTn3KRe_rGij4VwZ3MNv9Lydsc9G17syvkTmyZ_yScgDVXhzEi3jGaxJ4bHsVwpHgMrRk3La7Xm6fbK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIjihaQN_Szgt58JEpDz4CURTnChnwCkIopHkqEnZcRbrvixQe9MI3HNUZyZXWlTUvg2aN1dUtxG4uhY4qv0ieASFILpr9xg1RoE4mLqX3o8uR8CfQt6njcKp25BIcbTd4b1C3Us0FG0JU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxPdI_ha7X1cIkqZba0L53u9eEIczmVhhtHrGp0cIUGbBPhyZ3bORJbVs6X4OUTQqvBlEENRhioSMFFB0_-JOBarinH1Ker-GCHfNl6FZ63O4tDU-DzX-9wJIPMde-e5bz-UFmJUaq1_xgo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMbyEfGIdJULBKEvdaMhNb5sc1WKDEQRCrrmA0UTd-4lHP3RZmn_r0G7l_53lRYeSZ6A7rU0-MX-bzJqrTdRmgLExIL2Wno2_gL8DO_YFtCDh2D-BhSPsT0gyl45DHrvNzV0cpO1tOjfA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzoEhyVowAVDgLRyAlNiNfwMmSGpB7uuZQMoTaO_5uJOQn-8xE6fFShkM5wSSayCT6eo9orc5s9_-bbKieWikYWbXA2Z5V256Iq6l5A7QErdaE632442sDgKy628gDcbGM5yObfFV7nwhwD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzkN5nICTUStSm7T-_rK9_Pc1Eu3bJpSB3tspHK8WoHv_nDiawrnuatEIiNryxct1hbJP_WYvaQpdn0JxgfdDQCaXnMVqRcFH9AV6_VcVTkJmaQT2n8Hp2sFKl2j32Wia2AH9Nd2gb8b8AP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwo5wepTNwmYGyFFTXRWFxcts4x96tQ6XbldTcfD4xkBANr8PGrTQuqnvy71ln7Os0Im-Q9y7XZuxTVxu2xNNDklsihVkM4fuw4fQvGbq0bOxXHaHpaJwMIuPNIOWuOpvwfJ8kK5vSKWZc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx33T1I5AEaDkICGLfO_PxHN8JyymhnoO4qiyvSFcVukNVH7ycBD3khPxWCbYg-p86-rUNpaZGsB8t8LytgBqy1JJg83iEL00XixV7xgJlwrQouRtsv7vpP2uWM3KlFqGPWWy4U2q0h8VM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy09N7HZMQ5WhJiELHED7318tTz78ue8t1R5rE9JJ9k3Xf3DzCke2vkyco4zgTs-ytiMjjB_4r5_kVoEhsd3FoO9nZqsUnFQNrH6Whw6lJf3mVyA2XsrbUXGuOuemjY9YeKCdNKr20ez7E=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwLfchI--tXTMGL34ispJz8MD6yHZ4IBFgiRRdidv7e3mPsguoniiDcTlA82UCBihdByjvv9DEXzCUMVpd0SKvfjQ8E9Pdspt71UZvxHPuqbYev5nBJeJ1OdmWuD3UT1qp_yaFWYVHioEXU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyh7QBWZI_uJduIhSEOaSYyqBk_zZqZ3e_eAFeZEPz1S8P6_RYRSHFEkNLyJx4xnSDkg94jueqwf6wZxeIinOTsu58sJK8FD2B0_iGnKPnc901ralrcKzvTjqrNn2jIoK5mrfW0-ZyFowwp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySESvBT_kMZ78tq48Bseq4t8AKT_gSdikdIPvrJ3gwcQtpxSo2ld99IOhEUKvOndvfEWEi80G8-EDHaN5iRPxiAohCWgZTYYZB11Cyd0MURj071mYKTDi-FEuFPOd45r-kbbgGRUlVwapL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxsZWxwm1IX0tE8zDoftz8tI0z_CkKlXWcC6yrWCUXxuNUhm2X-JIRNtrdhlqFhKJdp-QIY7Rjf6aczvt94O9oFxWETn3S702N3hgZDgSMwUfTkPQoDW133IDqIrL23hhOjsRbpUeRTAJsw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx3bgAA45qv5FrCF4YYsKaBOLaU6fYmUqJfhCeEP0BKEo_PUI7txHamsd7FjsiYvbv6CdPqvdYBTUTr10ZWt6XAsZLeScZNLawWImQ4iRNJUiEtewxqMraZPPF6QYE3hnXiu2ZWIk89WH4W=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxw9wvwSNCc6dpxPWhnlqI5nRATWKoKeUmmTppoSU8G2rE6HWBEWxU_shy8i0XLjVxpxMVp4CLDwns7BFPa0PsidaOTkaDu5H1up8U-SzHk7wIocVDtDuhATPRVJsdxf_JIspU8IFtCReQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz7oVuvdb9qSdRpAhBLjdYHt5MKWX1vSCTqQaAXcpbl_cjXoy2PtjMj97LkBLK0qduwjbSSmwzq6bpIiTrFv3OLmIVCcnHyVallom60oxF1I1Mw6qwuOkR35RU5HPCI3RZu3oZP3BmfVzU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyR124X_sxH87rLKhx0naipYcg-plEFKUiejHVkOLbtQ0lANdBld8vUncImWhzPsophO45NAYR0Ang99XF4QntFnXFXCJinC0t0A6FSPK-HlEPonIkE_Nmp7UXC8ZOQ4kYxr1Th1NT0JRPZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwJmQLb021M1kXHWLcbG9Nzf3K6jKx3DH4CW27Y2Xq8-Mi51h3W16zIE-y-xG0uNcE-OnAj-peiG1N5Cb8uSOj10Sxxyi57iIA-E6a0ZoRCejtV3HiNKQ61VjYNhn7peoI_dw3BnRMndIrD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGtXr5gxOKCkwFegJQH5Z0gbyAXqQMRFbhsE8UrvLf-ve1TGhgg8evrsXwG2DF3jqDol4l_zU2g47u0SmamyDJe3fz7P0qi3keKXUqCqWrPF4wVeARJjH9hm44kSDZz3FErhGSbiWWTZdI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxgZnBA-D6FlOKaWVjW3SQjFYZzhSIa4_pdevxnGZm8n-oZTpVWhzboO6Z1NWDfsqthJ9GYxA4kw0KWjpxgi7tdVeg8c77Psy9O3f8cce8Rsa2kFwe_qiwKgkxX4tx61xLk2AMhsWX3mQxR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyvraiFyyn9Zh8ECOtW3Dm64cC-oMZZZcNyNJWePBQAa_WbTsbCfld7LjUfavNyQNTZDKL6AAOPzL0kuiU7BISWcylA3xcE3rnDZmaoN14KnRb4RNR4R5hI2S-4wmiVqxJOtwqszVMp2sJS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwsJjoplGJ3fTjx5bHkzboaeHpRVkg5QHxsLrDH-iQugVCzRMzBZMyLnVLQxR47KbzDglEeTh75bQuciTmyqzBZgZ0NPxh4aZMuhVN2WL-sgfUiqejQChxk-z4tHhX95-GEBCKBYZgd6K8d=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwku02AbaQLNiGSumPVvvuMgnmTPp5l9CWa8X9daRBCkZp8ltSO-m2Es57DfoZSgwoeKN3H1ObNAuxgFF43HeAx6wUctWmbWOMvpTh-zRbuKimkKdfD2HNOxM7BnbFh2Uz43Mm6SeGjJSte=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZNocJ5vrTbNDevQl4DVnnf2MKE_BNgl0OLRapM1Ee6PytH5BjV2THbeWHhjwX7tMLqVK4-hrsdXYXrW5NlmzqBFR5EdPAvbZrHSa8jNQSmfrHqo5EM9kpI6_rJ22TIJ5J7Vg47BXnCU2l=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxmWBopFOWOn-Mn6rxV64SDi_UIUzRkX66Igt-JHL12GVVO3Bldy_r2LmN2iUdzQ7AXnJaUQZwj7jYMtUI_-BwNfE_GtKcy7kgHK6J-v6u-k-FxtIq6KOZXQY6IYJaURwkLRENi39TRnCxQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzSYNx0lzDMZVPWl00tZXE4Gd2wo1RFqI6Lw-R6Wf62IsxxNUY0tNploRFkIsKhtomgffKMZyj71IYSnHYPmosC4RjfQdFd8u01Y3GBd0T6JJ1Z6OfYOBrui9psDHW1OmCLbdNN2w2MDW_6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyepyyQ2YyiNzd35odC71xzDCVxOsc_hONdRH-gGMI8wUXIktG4aPq0HmslqROGSadQUJe5kUnBcFr9qA1iUFtpazaWxdPL4bPnE7sYzWCv13UZDRAX5lkHRkEIwjMcdJ0DTjI3RdJYzWQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx7RUIDGKvr9DlIwa08rW1FI2qUE-GywzEIsHA4yPP_YI5PKmTYQP3S0xeaxgCI06DKevmCcD1I7GhXCvTE_EB8_QgrnqBdFUZFGx1Rx-FDyn7UB3bgU59XMJczYGFhhua_xyRg7WMHF2M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzN9EQR-49Ur0EdiB6SdTdINcWE1X4XjK8QYi6cetK3IsprpZMlMI382DwYB0g3r6kgFvCkDx5KwDa_3lwgLkbvyTix-iVYJjpHFxwrs4s283K2gktiX-acp4D0YuLv7647ZCQeG4zK8gk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw1vdHQ4-tB7SDqoBCFl92VnwCsnJ3GkOkNtaZlHmzylGjafvtrsBnnZGi9YfZY5HmJW1y67iAHWZASvzG_tKOHifiJW33m0BNWP5WZbabfmmuLZLerZZE2SHQPcZ_eMo9E0UXaWiO1-f4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxk24budE0nFkPzB7JYCyAOP7xkJzpRzEGPfKGGdLEVG2oX3bEG1yBO4g47ZoxHCXBgLlHIUz5VHz7hxdUrUWMDgPnU3lI-EpqFRov19EegBIIFtSkqPVUNvvRGXXakpR5Z4e-sOu5LkC7K=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5vDFr-OHbccGYKOu7HMmY7Fx76EmwtBvNXTHdx951KFz5aOyGz5gLJ2G1qpnZQMl6bgTIuzv4wJ9lUCyvwuVkv92G78sGU8tWu-uOClUjpbn6H15PZETtzjmJS6u_gh-sd6tB6zFbIkY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzw5V7KIu8mlHbouUVD7DG1MvLFmkItTIAnxWaBywOEGLs6q2GG8IbPKEXWt9tN-lXz-VwivyoHpyIN1JG8DLsQ5adPu08UmJpxbeKdHXqCRfaJp4v1cEoxE0sIw4BzR_eB0BAV36Qa9RGP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzO8s7PNUS-pqihfls6E4pPWcMExCvuQOLbh60V8u5cabLkkSeDMCzpUrVaK0UzWN5l_6Y1I2gO4apxYFpLz-NKHjRNYopjRu6vmvYXDhH48YR1WautL1vf6KDAN1d5UFnpVExB-mI-pOSo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSweXZ3jcWiT3SNSgCiw0gPUBZWMKSC4aO5O2IzYjbbuMDmxcPk5OM1jMtHlZ_7xHV_gdXle0B_Ts6cW4sIjM7D35aBcK4NFLL8e4bisDSZUaYqmnxuUL59EMuyUJROG9A1F4mOyQszNXZ6N=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSziBfXhVnZnzDPvBSw51qOFy8C0_LNynQX8o4D1m2YSJG2Ko9amsPrveq978SRQaphX66580oI_09SfZ52j6QaKlMm8U7bm0FLy4WHxnnDRKLb_5IgYaWe1iWA1OXGvO_5ozSyy61onzksz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwb7hyXoI4xzNzkXo0tcPILHh5DgD4idfMtHYlobhPH4KjsFRlLSLihXRF32_ZTNx57WK0wqeHa-58BpqluMwAT2p2tYAdqkHwrAkJTsKhF_iW8aqsRSqyRyZHg8ReMCE8edDY-8doSYmZu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwSPQugBLp85-Ks15atY51rJdAYf7E73l-bAxmZ3aHXiKdAzM5gLJ9YidrUZbRRpc2baRck9YbLMqZJnqmfnvyYwFgxoWsKGnyqfGvRcv2jxPfDgpjjgGXzH2sz_Fxj0Q64g0uKWXZqyAjM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzrE8h3OSg9fm9cODmjXMKmnNfYRo6BcMjBqCE7FHEuitNPsP8B53fqrRSnz_Mr-PRj2DmrpyMpeJPtgAHg9vj3oVzKw4CDkXAfoLUFgbUCBfEgQIyQfpVMU4reCXFgyQoDcnMG55KtIhY=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Tân Võ",
+      "rating": 5,
+      "time": "Edited a month ago"
+    },
+    {
+      "author": "Duyên Nguyễn",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Tiệm đẹp, nhân viên nhiệt tình"
+    },
+    {
+      "author": "Quốc Tân Võ",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "lucifer 22",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Nam Hoàng",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Wonderful"
+    },
+    {
+      "author": "Sunnie Chau",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Trải nghiệm sản phẩm ok, nhân viên nhiệt tình"
+    },
+    {
+      "author": "Cao Trang",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Cửa hàng đẹp lắm luôn nè"
+    },
+    {
+      "author": "Lan Truc",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Hiền Nguyễn Thanh",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Sản phẩm mỹ phẩm hàn quốc đồ tốt, chất lượng, xài lên da yên tâm hơn mọi loại khác nha"
+    },
+    {
+      "author": "HỒ CHÍ MINH - GÒ VẤP NGUYỄN PHẠM THANH NGỌC",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Sản phẩm rất là okeee với mình nhaaa\nCác bạn thử dùng điii nhaaaa"
+    }
+  ]
+}

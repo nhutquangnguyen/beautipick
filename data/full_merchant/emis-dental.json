@@ -1,0 +1,102 @@
+{
+  "url": "https://www.google.com/maps/place/Emis+Dental/data=!4m7!3m6!1s0x31752fa7462efccb:0xb79ba7e69cbb02b3!8m2!3d10.7862303!4d106.6921666!16s%2Fg%2F11xgb96hpt!19sChIJy_wuRqcvdTERswK7nOanm7c?authuser=0&hl=en&rclk=1",
+  "name": "Emis Dental",
+  "address": "62B Phạm Ngọc Thạch, phường Xuân Hoà, Quận 3, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 32,
+  "phone": "+84 919 100 021",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7862303,
+    "longitude": 106.6921666
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMpOMcjA26GgjJBqse04Rr7C1_aWetTSJMkYV-l=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNub20xGQ9MFKQBKS0g1D6gQK_0CzMBfxudKi9M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO2vgNfOlBP3z5GpJ6XIinJgdxxRC8I578oSfYk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMwhe22oBEj84MkuCaNkOa9updGcDCJEZ3AQ97-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlQaKnZqO3-axXE7EtY2evSH0gJUtGMv7R_E_Gu6BW8MK02Jz_cZXXP3RVNgv0_81xzAUVx-6GNO2xzDezuWUyWcz-vWHtDtg0Szd8Zb1y7n-4iqKRyNjvJ3o4gwimdHuwT1HNZ_jcBZNG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzEJdTJmgwOCgtnOjCzqDG1kiQHtsGST1bbR8lscGXY8PePdRMjmG_v732R8j8SrokAemgR_Tgv0g7PZVUSBsCfoj6S_Zq6GCD6uXEoUh4s648f5xi9J4Dqcc_I1Rxi41es1jEoQbamhDUc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNfXeINenHJf7txTo5yKNNlklbtBm9a0qk8PQhP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO2no78OuxgdlXh-sbl-_pI7kGWGo-AH8sMWzyX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNeKQ3z8jZFhx4f4nCPGEiHXtV5noKNAiRIOkip=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNwx39K5IlNoMVeEI5c-uW5xmTyRhds0WDgiuib=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOfig0ZD71tQ4sawIoNADqcoD40UHA3ga93bI5E=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyWWnRRzWYyZoiDBoPd8ZevHGDNwcWB-whsi1Ul9mQm-BPVEeaDIL9L_QEBz4E65Evm_kw10l-mrUaHS4XxNyyAWOFWRN8HkQ-HvsYN9y1k9a14fwEQ-GgheJJSuUZCV4-ANTk8qgCqbLl2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOdqPyKu2HmDmotAK4kQanYD0o9kc6Tc-AUW8eF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPSlOfJWNAj6BeP5D-UrcAYX_6LMU_bYQz5C6G3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO2qNRefz2dFE0XrgNk-F9DDPn8ZfM_V5ruJCkX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPzYpldkYXEM5wRY0GF6agX2kCP-WkH5bqsEQsy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz-jBYxhDPIRlmn6_xCWAAhwKw-quJbx6oGe4B48s1vbarXg10b3RUvPRgHzRFpBURXGTnK3JqRDGQBYEZqDzIkMj2Ta7wKAa5fO9d_CKE8LokKsxi5zTm8VLoQO52yyU5qioNh_oWIC9Ug=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPG-600H1vXvew3AtYUMBuKDwxA-SafjWIBQPKV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwEmAAZLX25fIPzVaFNo1Mz4UCxHYl1Su6Lih5Ggxo41KqTjlRVG5YYXDuImEcKpW99WBO9LDztWHx5JMAtRZ5tExZslP70md4Gxok1-O2mJuvnHY13dGgI76aEVNKg5Vpri9Ni6CDYR9m2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNOHuDEdJnyO5dQVv3ar-duf0xYvESabdmOvm-D=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwXUYOY7gVqJQeiUolTAVXy-FeVqQhbz_APwngBFZNEiOGDfmRJamZDUPKCie9aKnSmQ432TL-6zz0DB8M05Au5zu9vktzHyTYzcohlC71S3T9AIZHEuOnAm3auBuWOImwtHwN4TMJqjBvs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNYPHFDDCYe9L4k6nEPzyQFGtuPtaFwJymE9_GK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHJyFm5xjKwB4ont6Jl1tFEf1kOg9T2GR6ttZQSDjQQmJEzQ9ZaEr7X7wpctPiVpBlXR21dc02hQb8mUQ9xT-wJRfx_jPqROhEEIW2alXrmD0thy6mC2RZO726JUpZZynAP3ITWnxufUw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyHG22dVq2qVtxguy7CGjgVXQjyBeGHuimu_LYxGqD9rtciWPnOjStZAnWH7zsD3ZvcmNh4cPSE6nHr6AHCDXDnyFeOHrleuwo0pAy5-Db9tq24avLuq3_alSBts9_0OakXajjFuY4gYbgn=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Huynh Tran",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Dịch vụ khám chữa bệnh, tư vấn chu đáo, tận tình"
+    },
+    {
+      "author": "Neakiry Kivi",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Excellent cleaning service, highly recommended"
+    },
+    {
+      "author": "Wawawawa",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Good for foreigners"
+    },
+    {
+      "author": "Nguyen Thanh Trà",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Mình vừa đi vệ sinh răng ở đây. Vào nha khoa mà ngỡ như đang ở Spa, nhạc nhẹ nhàng, hệ thống phòng và máy mới tinh, bác sĩ rất nhẹ nhàng, tư vấn và khám rất kỹ. Đặc biệt còn hướng dẫn cách vệ sinh răng, chăm sóc răng sau khi vệ sinh nữa... Nói chung mình rất rất hài lòng."
+    },
+    {
+      "author": "Nguyễn Quang",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Dịch vụ tốt, bác sĩ làm nhẹ nhàng"
+    },
+    {
+      "author": "Spencer Donegan",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "My father and I visited for cleaning and whitening. They also handled some fillings for us. The staff is extremely FRIENDLY and professional. The doctor was so caring and you can tell she is very good. It was the best experience I've had at a dentist. Plus the pricing is very fair. Thank you Emis Dental"
+    },
+    {
+      "author": "Yến Châu Shiney",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Dịch vụ tốt ạ"
+    },
+    {
+      "author": "Hoàng Nguyễn",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Dịch vụ rất tốt, giá hợp lý"
+    },
+    {
+      "author": "Hiếu Lê",
+      "rating": 5,
+      "time": "3 weeks ago"
+    },
+    {
+      "author": "Travel With Kong",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "I just typed in Google a Dentist Nearby, Emis Dental popped up with just 22 reviews you would be skeptical.\n\nThe website had no price list, but after I just went in without an appointment (they may ask you to come back when it is busy or schedule an appointment), I was surprised how professional everything was.\n\nFrom receptionist to the Dentist, the pricing was directly clear once asked about the prices.\n\nScaling options was for the full mouth upper and lower teeth, while the receptionist had limited english the Dentist speaks fluent english.\n\nScaling was done with a lot of care and clear instructions if you feel any discomfort or pain, you can easily raise your left hand (which I did not need to do).\n\nAs I go to the Dentist periodically in the Netherlands, the scaling was not only similar but a lot better with Emis Dental actually taking the time to do a proper full upper and lower teeth scaling and behind the gum lines.\n\nIt will sting occasionally but nothing I was not used to from my own dentist in the Netherlands. A proper scaling and cleaning, and no unwanted procedures everything was clearly explained, and if there was a cavity she would clearly tell you about it, and if you want to get it filled on the spot for an additional fee that was clearly stated upfront which I agreed too.\n\nOverall a pleasant experience a Dentist that actually takes the proper time to scale the entire mouth with proper polishing afterwards.\n\nAnd filling the cavity was also done at the most care, with proper polishing and making sure you won't notice any filling with multiple adjustments until you are satisfied and do not feel it at all when biting down since she will adjust it to your teeth natural contours.\n\nAnd not only that! I went back due to a concern the next day and asked about it, she checked my teeth again free of charge and clearly told me the reasoning behind it, as it was an early cavity sign but still preventable for creating a full cavity with proper oral care. Filling it now will simply waste the good enamel that is around and behind it and therefore not needed to be filled. She recommended a regular 6 months check up over filling it now.\n\nI don't know if this is normal but both check-up was free of charge. And the price is cheaper than 1 regular check-up here in the Netherlands (with a max 10min scaling or you need a new appointment, same for a cavity fill you need to make a new appointment here in The Netherlands).\n\nAnd that for both full upper and lower scaling and 1 cavity filled!   I highly recommend Emis Dental for English speakers but also to the locals to get their teeth checked at Emis Dental, not sure if there are more dentist as both times I had the same dentist to check my teeth. (would have included a picture with me and the dentist and receptionist but Google only allows Google Photos to be uploaded).\n\nSo far I would say my overall experience with Emis Dental is by far a lot better than my own Dentist in the Netherlands so the locals and travelers should definitely consider Emis, I actually forgot to ask for the Dentist name that treated me, but you will be in good hands if she does the scaling and cavity filling along with her assistant. 5/5 stars!"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "url": "https://www.google.com/maps/place/HER+Skincare+%26+Spa/data=!4m7!3m6!1s0x3175296d34690a37:0x9e1b9b681aa39109!8m2!3d10.8018574!4d106.7158952!16s%2Fg%2F11wxtd13by!19sChIJNwppNG0pdTERCZGjGmibG54?authuser=0&hl=en&rclk=1",
+  "name": "HER Skincare & Spa",
+  "address": "36/10 Nguyễn Gia Trí, Phường 25, Bình Thạnh, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 51,
+  "phone": null,
+  "website": null,
+  "category": "Beauty salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8018574,
+    "longitude": 106.7158952
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5ayl06N-QO9ragX3m5dpLSm1E1KR7Zqy_nfdB78Q0ykfP4LokCZmwV_lRcNxhSh5c9Z1mvoq74obWl58WJNVFCblirF9Ydl3uW_poH8QuzzACHibDhP7SAap3ex_OTnQ5TYgaf3cgZASK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPwn8hi2G8ZFir_b1ibXKmjGrUEBODQ3lvuSejy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP_Uj9xUZfynAjnfUN9RAEHgWNIF31DuIR4Ueu0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzCMmKfOVmo4aFFZq3j6NrEEY1wBvbcdbb1UJSCWCAKTOxuXpKV0ozRCagF7oWayVRkqkrdAeqJ4usyqMQ9e_MqYTcRQdQeG69bi6mAdectrqvvpT6b999wl8HlG3qKy1wePwdPerRYr_k=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOs17hbgY8lQ3VqP_HO6QBZrHsQ2Zjn-qmPQYnl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN8-MtQrDw7wtWNCuKDhGarI5HwDw72KA0VTJjF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOLhIL58OPhzQ6SiJJ5yQF233nGhPkKO6fXIjoI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNm_uVBKtCIVd2soKcUUPjo4ko30CVyEdR6J0Q6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMmAF3sp3UB86hmSX-X_CzIzqj5lcLEqeZeQ_8x=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOMsL7tTpAuW9RC9zh2ezQLT9BjdYqry8P_q_Vn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNq6RUf-_DgXYm0_skLohjdO998B9W6fk6PngPb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPUN24yuBtGB1zu3lyIXFoRCPvc9sb9n2JjFDWK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyGl3TEb5hpzd5s7XWhud6GxD3jMoLeQwcl299Txy7kFOdFhCCnPWLpnqZIr0IC8VQFw0EhPTNfn59jvUmwHqOJK71lef7Na3GevuHF_y_uah8BQvnyLF40REj91WOOlUSOids_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwFU4HpwUArzZxmN3Qk_MLipvha4wWNG9xqAVfw9mop3MwfZKsLfCu9bskF2NaJh8qdTsQL9FpXLiuFR2GUEgG-9s5vj1cFbknQDruGTPFwUiemzdy2slGOrOUPuUoR6OEhxSMY-Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyUwNnwWKGcYEovKEbIauWG79HlwXGE0CdOsAVrJ0HvesAbeu8RVfsXVqyWjcMoKbsF3OK8el-Qfg8nUAAf6-ZvJgL7V16oi7Ii4rkdrY6pw6m3_in6ArlvlOJbe7xibjJQk2ZGMA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzfPjls4c8c1GJHYLo8emEm-DZ4sbwoCwf8GoSKG2PH1Pe8GKSxCM1R4Amyxia6ljdJlnZ_qsQkZ2dOdbCewjBG9R0_-qv1ZjWwkYdbkvVwmv8WyUX7bEMIsQfdBikXVjbwJKMm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwALurRHY_DMThBoDIfx_vnAMBPl12ULFFA0lkW2wmmdIeZ83zTNmJbxATH1ujp37xKBpggogrk518R2il_UtGPp9MDGHgnr6xs4-MMWA594n0Nv8msbHH1ECMe49GuG8K3G7wm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyDqaSctQ7oweidKy4c9ULFGQbvJzDUeFA1brpqTQAFxXQIbKcPMAjzdgqO3qB6qfVPBeWtgFolJHsYanQUmtUPZjqo7NiB0uCgcNcA5KHD1btM1GXTS_g6-bAW81mQWKhV0y2B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzr-dW9Ve7idWVBgvmp-1lR-IBaX4mcnrGyOeHS92oRCQFxQKuqfz4PvsEuLA-BgsZKNQgrYGzLsIt1NgbUqYXa11MITFy0RhUuTBVDdko6DxDCRBVKhe6orG0OADAf9C_Kke0uHg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx0oNVuxqgJZQuTSefce-f7pzqrp1QSqr-mqURHTkB1rWoLNnuTlRFSKj0a3M_s0xTu9TOkWR22hNLtsDbNo6qobc3Ex-DwRMHZWImQiol22l9ex9yczpira3kh1Zs26pyj-ol6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmRt8F02YDOe0HOydSzQh-LjpX4SYgrXR7iVUSWE-9h4A5z63qSi36sURkTvkUwzehW7U0IhTf1XeyBLn-7o96Z3h6zWiXH23B8zdlXBSXt8ogoBq7iJh0bHrUBRzytBPpF-ge=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxTCX6D311IoaOwIuWf3Nhccprxcy9dXdkBHT_W0DHJ-dnzHSMCs0YXe1V48n7LKGXk87gbsfn-MF-2pAzkrwDofeLiic36op3LPkT5MnqNpiQsPO0DStZ1w1NkB-PysEr8nM5yuXRapq-M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOwVD0bqo20xdO7mhR0UgruiB-WEIZL0loFH3z_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOMCP766vopfK0JeP6mfDhpsjXycnacq71TPD3t=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNRh-8fPyUKOs2fBmc7g4kUZTjZ0AqNZt_NCbHZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNttzsaJpT5bvaVeRv9ZAQIGescS6vqXCxvd7XH=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Chau Pham",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Bác sĩ soi da và tư vấn rất là chu đáo và thân thiện. Mình tới 2 lần mà thấy hiệu quả đã ok rồi. Chị Kim nặn mụn cho mình thấy nhẹ nhàng lắm lun ❤️❤️ công nghệ bên này mới với xịn hơn mấy spa khác nữa"
+    },
+    {
+      "author": "XUÂN TRÚC HUỲNH",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Tư vấn nhiệt tình nhưng không chèo kéo khách phải mua. Được bác sĩ thăm khám da và tư vấn rất kỹ. KTV nhẹ nhàng lấy nhân mụn sạch không đau.  😍"
+    },
+    {
+      "author": "Thuy Nhien Nguyen Hoang",
+      "rating": 1,
+      "time": "4 months ago",
+      "text": "Tệ"
+    },
+    {
+      "author": "Hiếu Kim",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Clinic máy móc xịn, to. Bác sĩ soi da và giải đáp tình trạng cho mình rất kĩ, bạn tư vấn nhiệt tình và không chèo kéo nên làm cho mình rất thoải mái. Hôm đó mình làm Recovery giảm mao mạch và tiêm Meso cực êm và rất ưng. Sẽ quay lại Clinic tháng sau tiếp"
+    },
+    {
+      "author": "Nhu Tran",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Bác sĩ và các chị nhân viên nhiệt tình. Dịch vụ đa dạng."
+    },
+    {
+      "author": "Trần Khuyên",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Dịch vụ tốt, giá ưu đãi, hỗ trợ khách hết mình."
+    },
+    {
+      "author": "Thảo Lê",
+      "rating": 5,
+      "time": "5 months ago"
+    },
+    {
+      "author": "Giang Linh NT",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "I stopped by on the opening day to try out the service. The doctor gave enthusiastic advice. The space is beautiful. The staff were gentle and didn't push sales."
+    },
+    {
+      "author": "Tâm Nguyễn",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Everything is great and gentle, attentive and skilled, perfect, at Her it's relaxing"
+    },
+    {
+      "author": "Nga Nguyễn",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "The shop space is beautiful, the staff is enthusiastic and friendly, the doctor is a dedicated skin consultant. I experienced the hair removal service here and found it gentle and painless."
+    }
+  ]
+}

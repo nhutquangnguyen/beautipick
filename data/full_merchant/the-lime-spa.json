@@ -1,0 +1,116 @@
+{
+  "url": "https://www.google.com/maps/place/The+Lime+Spa+49/data=!4m7!3m6!1s0x31752fe84cd6d4bf:0x353906868dd8921e!8m2!3d10.7725509!4d106.6955372!16s%2Fg%2F11vbpsr6kn!19sChIJv9TWTOgvdTERHpLYjYYGOTU?authuser=0&hl=en&rclk=1",
+  "name": "The Lime Spa 49",
+  "address": "49 Trương Định, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 705,
+  "phone": "+84 902 912 395",
+  "website": null,
+  "category": "Spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7725509,
+    "longitude": 106.6955372
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipNP4C96_uU3MdCwSCGLquTSO-fiEDrIaiobt5LQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxWwTooTlVdpQ_Bojcmx0WoUKCXbUck53uO3vLH60Gv0w25JGpf5i-7KLefJ4fPF1P-CATsPkqie65MpO5bMqN2E-ZPovu8DU0GbgAn_TWf7ly2RLDbMMkIpdysIx0_EszT9Fsv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwcnNPwwvDLDx2DEDy0RajDx2c6D2-ttSwPITkmXqKV6jFAMYubU9hCZ-1dOr7VWXPPRJfqmPt28cdDQRjUDPDWSW46GwhZ42S24_FAOF0L9byabbsijyo-6wyWVgI2u6GRldwD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxTyWm0fLV1OApoBPE4ohF7gsHqenKxQuP0W9tVAPAEehgGJ2sRYP7IV4fKROk3MAK3UlQCAbe5N12iXoOCtRnFGuXzLKNk60EM7bNrtKcTnOWm2eaKKWt_SkP2fgQUgJDwUgKkow=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxMzDvQgDhqLGIh8x61z4jeoHu8BxjKiQAJSoSHJGUm2PH3fU7CXTvfPp0MQ6R-8CFcekQqnqOlxqs6hPyTrnn4x6Jgpj3esOqbMR4c-mvdyDaD2ggM0WX5WFYCRWFks1LSZjs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMYLFcuIWnHcnFkpnTQTC1czZNH1SX9KjiOYcHWb6mFFrTtZV0qWFEODwNOBsNTx-XNdiGkuCBKe8tdm9bvxexmx0NlEqWRFH4riO86Xj34uyaPIoWhEyG8EBQtO5sffn2oG39=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSQxfDnzQzIajejziuBwLfUdQEKAZC4k-d9JXoKups-FglvvXrgora6r8GCNTGWywcVHxNqozhwRIrvWXTtTPUylnItFgB6RFlohL6VOs2m0DrouWECC0Sa5ovGR7E6j2f-VZwVQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz00vZBIkIc3UsSwyFqprOWb-Wd6jG1eEH_6_L6U3_BmG2oAjhduD_hvL5MFyvPdXHKG_Sskh_SE_LDuAGG3f4htQzbc-XjgDPFLvm23mSN2I_6PZoOQZkGMiSS9DOnPB3PcY-_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwnnyUdvTtuxdFBDf_3TNQFWOhMNdaIS_RjK3zei1U2Wy4lbYMvtR1VoS5Q9iMALnwJCG3tRsiHHN3F1VmRA6Lr1eCUewUHozac7xUpXSmhe25vmqWUSQ7Bm2cSoWN8Eu3xjCdK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwjuLzNr2XE4r1p3xRZEICyDPh7GuPDF3RBc4xgTSc0OZAbQ-l-3dLRvUYVwziNC4myjWYrA3WpquH7S8yXQ2wXfo9s_JN_BXQXb4GE7gVHrsxIxRyYh4ZtxoDs5yuhwZNidHa7jg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxj-z74jjvEMshNa4eXVeRqCba-w_OUxU6aVo5yLZa3HLf_6ewu-qGJjd_uwcQMms0EMsy3MLKaBB-SG3cOKxKs6Zm8HVh0KGlzVIePKiJBHbNQVkDrUMCc1gUrO3lLfW9_axb_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyY6NMzR_BGwlvbz6gQs8EF_kXYT4yS4SNAHJNpoBA8B8Vm5SIwdrbTd-ayjZZM-UZ2GQUOIp3SicjKTxc6AOPBjCHQ594DDp2-XC-lXoYKl44BEm4uT-r7HGJGSVRyPNrzVFIu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyKCzHMSZeuMHqvbtfzI1OJnLULMEXm2OLivtgClJ-495xUYeQ6_DF4UMDTXzEs3WP8ITAK08PYk4j7XGK06sD_EAkuZMVX_f07eVIZ7yPpSlQEemRvkWhaHE17dbnk97xJnrTxQw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzyYhMXmAKhBUyGZMSCR1ie8yYZnWMkvvSA3NXDVSVlR3xMxpwZ3WF-ojyhm-n7B73r6rE1vIuw_IKZDfJNHgktYC9wpcHjyk7dOi1wNmHS5MRda8Su08bHniXCGyRPoRg3Rlg6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUpg8ZWCz7fo1HaNyWTng1IqAeyKUyT0Z5zMjFX7be5ZSB5UJiQmfHvYytrVtp5YMhQv-OsrgxhvVDC6XkH8p0ufi8JDuqi_BoTsbetyhyqaf639eCC7zlu4P-oAYII384r_cQnw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzdD20Hh5T3LtY26jdaIjcOYQJ55acQtfVpkHH9JoMfiVYMjB0PiAu5C4cNQPV58ZSaLdn8HOKgP2oLveEyVeGf8Ld0F_UEHtp56E8by-kprOIfAteC5BNZdKY0cC22Eat_353J=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz7oTdS1OzoiLQN8pF_6jFj8At2TVDmZcecPU6-JEO3sKdthjAG0FcX97q44ov43rV9OonuERbd5MXC17CrRDE-47FRL_3MI6vPFNeo-59uFmAyCUZ8uJoZP-BpKEoqu-ThoV_P=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxeFiPPCI59wFn_HUMOjFKJwstBvjOI7dtF6-Y9xlZl2DCNcMQlhIoafqx9yDY8jAZT-6DKfeu2AZaLSZgKDZYIEV8qJ3qaGdWweZenKw5MaR3JKSOULa-hVh2zXHLNa0__gfdR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOCO_0ZAcq4rb_un8jU8dIgQDqvhgsAcxe7ihqg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM_Iuembzjc_auIxYRrwgSd5LT9VSvf4jLf-8Cy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy94oYuOxeRMANR1045nT1r2n49-EyAd0Eid63mFLqDC1upjejzr895_Keu6T8cUURCwMW-Q8KOK8AEwiVNgfbsxec-V4_Vcs-S40DV3VCpWmHqPOiTb9vZ_gNZAjRK5h7HaKED=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxKwzCQmBLa6bkGgqkZedqibyqojeiC4iWPv67GszcmP1dEpCv_izn-nit_SC81VGHP9-2u9Gwr8OVlJhasnE-vmxnNsYGAs6xRepvmBlkbheJTPp2aMUUvdGYnxfBcfBMoluS0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPY4-p5xhwBYQ-ie02vSlVYsLweCLzIHTRk0tqn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYsJ4oo8rb9ZHPSkFUS7gfhasgtzgJ7aT0QN1qtNRuiOco3_30Q7jzHjFzwfvxLYBDvEBHULIwNV3y91JI5ULMfgWz2iOu3udONku1hy-ApVITirmlYgzlTIPbXJ_td4mQgBb3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz46vL0PF1EbZZAxejvSvand--2tYCTDWYoKpo0o_NZWY7FteffNIRz7RIQpuDZdMhSbqItc92yJw_70C7z0dPxPkfoPCelnbtXOk1Z_xDx39VSLBC6blc0RZJjb5Ut5y2HQGY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy1NxkY0BzxB48i3pLCUy8mUsbRo7PQT4KIyV5iXlzfMB11fZwa7qA3CGQJhbuleYldD8l9FSC6aWiVE1jH9u1spXfIoTpfM2pHy733J74PM6lJSYmdMTd9vu3ax0o7e329cLax=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy3gT9lbWDqdQKtVsvey4HZbkRzKLvHVEQaZBycY2UE3GOebAjeFwur4JF--Becf_EIxKHalmHTIw1vPXC-DSh_hhaCFm4TautIK33Y3EkhtT2vJ7rf5RFbEnDyD6veRwzXPZ4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwV8RwSEkqItFDmFHOz_FBYkzDZik7keGlfLa7dW47g5OIXKfX7lPEXt86K8xrXGuWj-FdWcIM7ZfkOv-S3DtnPFyAsh7x5KQ5hhgEsaub7l1B2Suf7H53-3gKZCYLZBfZ4HkS-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwKkFsaykqtCrVR2fbHkuIBiH-CElfc7UZFhxj5tYG3PqDxCNM-Rt6BLE_R_3J1wcQBbsLoBcRToBnP0_pq_okqYH1oL6fjtJeteDXUxV6zTk09HAw1YitvMFo-Aid5gmX3Pyzc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzpcbqD-oGd1FpWyDqLNhyfyTJYvCeVqR4aC08YEgxS9OEXdnOKk5j3IWaG2qOdzY07ICBCUBbO6LcS3Cmhc-IopcdFayhx7WtnGfXhJgTp3xPZnwoWzQz8Kvsbla3iztDiIYCt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzwTLMdiuTZ-fSvnmL1C-nVl4wrHXKlFdY7drSC5TRCiPIjNiae1M94-ZD6Wa0_c4YTqFaCKoErKEhI8SY4ZiQpe5S3_yNj1wCA_sA_MQSWmKA04i-emsy-m3bP3b_VKDC27xQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzjE-61-t70ZHiJzrQsrNH9eY4lBtDCuvKSneN935oL8QzOnrKT0I2_VIaSK6JmUEhVBwAkCaORrkTMeT7XQ9FzHdqXu8M3j_eoTgpzzR8CHAp704-jEHOOTYiCFrx9iFKRUCHw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwF9w5N5i59IayFnLBOOMC8kmlbVJeok6GJlWNpY04GfehQ0k5Bw0HaP3dmiJE8tAvoXGnd8Sg7Wahwa89t2X2uJ1LJXHFxgu0AVGSd3CW9af6t2rmdN1yVOKsHrazBGrpN6iGlXg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwutTtntpALhH1WJj6JP118sMokgdmxOZ_7W7WTH8Ak1vJwXA0jbX5s9_wwaXwmFacc1HksYfKehTtekYU5jzPkgBiFd02Ae4teLHUl1YNEoHixImUswwnIJhIwe2IwPvo-wtO31w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyZ4mhtpA2lEitFA9WwRxc7iUEJ4V1wXUFNaHEZcKkcHFuHS9VVvgfe5zjI40urkiiR2SfUBJ0nOjq0qxGnvqO818PwORxoApncUs-J9PC1HgN5U2KpWOhmgQWXDn1b29tGQa8M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyKXD9JQEGyEhXdnlaPpzkcWwzxCUXJOeDy1GdCg0TVC-Z-0EKmtwqcTmFlATqeAW7pdc2tc0lHMH35Bc3tKGvwmvtEChZr4PsxA6Hc8KuuJ2cJTRtcb6lOCndWvwMsbQaKHXA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUZhAlOflFuQaOVv6cWlgRaMNOOQ9_OtfmlN8A5d3A74RVTXnRhq1-060FAkkjPA-Mqks8NCH14DWLsjSooNy03TlIpnXbwsds-ZlGZa-W-ZMub_L3XcX0t5zvRkhQ3tvfu0AK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy5qIU58cFIZ_tNxpAVZXPka5a0Mob0oQgpcLDhl1jYvhDcBS3sWalEE0F8DxIboPsh1fLDsJEHslg_J9L8NL16gteCec9InL9NauzbjsZvS1McGpWR0hqyinmzAEhEoaw-NPhy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxQoLJ2fTj3ZSKTxa3HGWc1xtPV_EtLX8h1oEqnVwVrVqSOYn_Bc4u_YB7bq3om7OAxZSe7Q2NCFmNFKJmi0Ubanp7IvUL2L_jaSUR29d8ZXw8m2ezvIWEh1oqv3XN_Bl5KIcdg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxw6xi8LJxN50KgJeFwvUSkXzSOZgSfdGqFRyJB2M-wmTd5u8e7-uxV7Iol1QJh7x69OwXaLzj_R0tu_0WHFPtGHBcmfTtatL989TPWZDWztPSfw3K2kOD1SAX4cte8tGpOdnn3=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "ellie pang",
+      "rating": 5,
+      "time": "6 days ago"
+    },
+    {
+      "author": "Edward Kee",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "Best service the lady at counter is super informative and helpful will definitely recommend their services"
+    },
+    {
+      "author": "Maya",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "the most amazing spa experience! we booked package 5 which included a 60 minute head spa and a 60 minute full body massage. the staff were so lovely and well experienced, and the massage and head spa were incredible. we were also given a complimentary lime soda after our treatment as well as a body wash bar. couldn’t recommend this place more! although it is on the more expensive side compared to other spas, it was definitely worth the price. will definitely be coming back! another added plus was that they had a hair diffuser for my curly hair, which is not something i was expecting but added a nice touch."
+    },
+    {
+      "author": "sherry cheng",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Very comfortable experience!"
+    },
+    {
+      "author": "Laura Prandner",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "amazing head spa experience! so relaxing and my hair feels so fresh and soft!"
+    },
+    {
+      "author": "Hanna Claerbout",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Emily Chan",
+      "rating": 1,
+      "time": "2 weeks ago",
+      "text": "I paid $100cad for a kids mani/pedi plus shellac pedi and a full set acrylic for myself. Spa is clean so that was the only good thing. My nails took 2 hour 40 mins as she was hand painting my ombré which took so long. In the end I told them to not even do any more designs because I was so tired of sitting. Today (2 days after my service) I notice my nail is already lifting (see photo). I believe the worker was not experienced at all."
+    },
+    {
+      "author": "Lan Nguyễn",
+      "rating": 4,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Anne Xx",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "I had a wonderful pedicure at Lime Spa. The staff were incredibly friendly, the spa was spotless, and they even gave me a free bottle of water. A truly relaxing and enjoyable experience—I’ll definitely be coming back!"
+    },
+    {
+      "author": "Antonette Domingo",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Very clean and relaxing spa! The staff are friendly, the massage was amazing (I even fell asleep 😅), and they give lime juice after  such a cute touch match to their name 🍋‍🟩Thank you also for the soap and the advice for my nails 💚 Highly recommend! …"
+    }
+  ]
+}

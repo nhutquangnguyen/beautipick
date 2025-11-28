@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/HT+Active+Fitness+-+261+Nguy%E1%BB%85n+Tr%E1%BB%8Dng+Tuy%E1%BB%83n/data=!4m7!3m6!1s0x3175293c275f1a09:0xea52541037521e70!8m2!3d10.7979402!4d106.6709306!16s%2Fg%2F11xfdcx553!19sChIJCRpfJzwpdTERcB5SNxBUUuo?authuser=0&hl=en&rclk=1",
+  "name": "HT Active Fitness - 261 Nguyễn Trọng Tuyển",
+  "address": "261 Nguyễn Trọng Tuyển, Phường 10, Phú Nhuận, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 143,
+  "phone": "+84 941 181 805",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7979402,
+    "longitude": 106.6709306
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzYTa0cK-UtKGtBk3I2GiC0H8WrLCMKH3Efj2OfAB9s4TV5uhrSQFNAuZ7rXAPiDQvAoJINhCG4bEdZuBBBV-jnbEYIfTFQTZkU8Hy1d4rFfMZyQufiJkfgYEVaiRitNMyj_SHwzIZQ3Dhj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx0P-ovO-sLb4i-MAj6c96D757ivHkEMrwVDIJV6pcONvS67AYNn6AF9hpVMgaayrc2eK824cRGmevgHfpFHTKh_vMiGxWY22nfQah12blJBecevs6prjmsdYK5B6nymzIalbYS1LNVtRM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzOYVthyDG5LIzMaZBcW2tksheJGc0K-Qc5KZDnvXxLqDc5AUWRuhVATGUBJ49JzgsXLZPk93Z6K8qH2Vo_C8WTEzihhraTAaMFrnhIO_yM8Jo0Avu0t1mfxrLHfcSjd28UXTXD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwmo8L3CqDtVWqubqZ6oUYxTJxuopT3qgW1oXPT3W4n73X8RXC8aZtt3yBcvC0DtX2qlHmI3JEyPs0O-0e_rhy7f-HOQjzHD7hYgq5rh3vDAxciOAn5QjH-tuDPNDCKbm-TdYs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx_228_9PnwBjTo6umSx0LHP6lBLBLVUE3WPdvJ1Y89uBaQqrP7bvbw7vSc9Ve54zjsl-jZOmGKl-JsFk1Drs_CAfIZ0-w1SIX3YMG0Ch4_u83NjPlqF9lLQ3h6H9bax5MPjDqmhQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxXXjY8cbJLfiJO-F27zI6fCNRh47mWi6eEnJjT3L0XmfuyDMQaTLiYkzCBe6frsqW4OCz5Pf04wRqH04PbqoGHBAt7F4l3urvEvLrwuc8EeDyKxT9Hyl4WyZ8S7F71IgVpA-C9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwW905nUNjKObcYJggW7AAx6rzrGWQHNtHNaQvfM_Vy42aVf4EmRaqOJ3KUp42QihaoPEK8TKxl-NT-AYQ49zo-alRP_9xHZPRHhomW_II7ZACJLOM9jIwZYi71d8vyQcQ_OOaqSg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkfAnBnJCcQloINGLm47zZOL6tNYt4ecIaYk1l29sx8AYg1sowRXzetCn5tbiibxcmFdnN6Ns9q_nPYMUIztR1xFXK7BufbPfjUJlPkFKsaoaqo0bDmOKsEECNKktqDnLZ04Tb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7pocuCWjTid3ByuRlVs4optgYI68az_wv5SZBMiy0MkY6oqKH1wPcktBN1qLRHoWeVF1WfLcnmAs1MwR5tn3RDLCFgkcHMhQe1SyETr9dqnxfda9uCpnALmoUrWhTL4hYqXjF94irmjj3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSybL8KfxW7XGcbHiBHZReQlRpMyUjCobSRaEKc737edlmoZZD3hr8K-gwmDkzIT3YmScvlndKJBaAqu2zYHWV6Q1v43v9962BCgkAK7zGq5VnpEasVVuq2aqW2NHQANOzqi8aMLGMYMUDie=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzVz3S08PZXfsy1YzEGVwMEEGzdiljUXekU6bp1KOlgRRfS9gfxqVUWkDLnl8Sy3ZCjOkjRKCADzC38FMjFy7DVzjnai2m6m-YnrYuQfUHoSabnOEqfBj-EFVVJcv7eFxq3aArD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzVhT70K2hDMEHIGcXnl2n9Jg4pzok2DHdz46wkF856bQhECLxEdh_2aH03NsceFTbgArC-BtVWiFS4WGP-JwgU_GSED2xMN5oalIicInq9mI-8B_IDPgGaLpu-WMIJODTgxiU49LtdbEQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyZwipo9MFAbxHGuah3qQB78PHQKx2EH6lOyWG72sukEfKRBcahJDp05ET2Jqjc1v7___P2PiBgNNiKRfZ7i-JxbbvVBByr5DO577aZ8jiWa_YgcvUeiV40sEFbnGIusOERkS51__wvmA41=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSywHZbQ7fz_-vbCFdWish0pndj_XznvfwxoXynmCQAesQHJn-ZDeGdk5JK9Du_S76GgEHpFNv60iFCOUTQlKfXGiG8822e33laiP8MyGqGrgMLTR4TLAxGHQy-t5lvG2_jK8gS_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyHnHVGEkS73v5cKSNqKRDtnLmmeWzWc1C1m2V49xkBIuoHnqV0LTpk6BTQrQyS7BMeIoewRAw2maSJqlRZOHzr-ihu7XXkMLHS9uc1JJDeVcZQ7VNJFHfRCbKvE3xYXywKdA4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyGRBmJDDfcCBUtB2APC6EYzG3385aEXv1wJFjA9LIKdQ-99uLSAUiH7otzrv6M6iDF6K3S55V42IQpHorGo4tZRj125S388xGQCRz8MHSCFxiaa04H4OLvU4yyiBnKQNzKLrRn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyIj-WodmTej0f-ttcEKLrO__2VNdUdrGxX3zwMJt_cG0o1ts0KqmK4w0zJjNBdFIagDnXtr80VWyGnxW680sLn5bsYLmY4Dm0GOG9aorZRh7iebd7pa0fIUcYjQ4tZsBRfGKJV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxGi8xXXup7lNZ8A-oEwCSVmPfST-CYK3vxn88uUVImYS2cd6wMZhiuoOG0_irLP_4GGfWhVWVSpuc8pOxrNKOVDtVHlVrak9QdDjN3jogi2ovglN3SESVQEqNSKYRlkaJ4uISl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8bhRf4VxEfjpoO3ooYgLH9Wl1IP8Q-4pJBH0xbu1xqiuvOICXvnz5_TKITly686DYv7AXu_d6bYgc4Fiz0JsE09MvudmEVdOgq4T46v7DaAsvlCuANxsETkFhDEevuJLASi0b=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyw6bybqrh1XK-AlbFVATICfWmqSYcAqrMUVVfcuZfV4FKD_3GzycL6nj3atVs49pQfokXrBKg5VxkL9kna8b2qBXLgvZRGyzyrkd1ISVV5cNCTIdq659mydweF7amClM-8O7_7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyiw77gKI3zSz1J_3A-2TO3oXcxLY9b5izX8BR36l8VsB7yc2EZpzis9zTlSBZRK9Bgd0c99yQgktAKhpBT4ZWr2ho0T_vHoyXjl8rM33DGo0RgBH1t9XxL2Qm0haMZE0UoqoWvT5Hedo52=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwhWZVuSdZWUOJG_SsMCaPdvBM9GhpFg5r_rMd4IZozsue4Ikd1OsBfeQRx-uxxbfTN3AUyy9Cg6EaCgFSraqAgMvsErLmJoGW2LIrujfR7pM1ZDp6qJPNcOBIGst1SZbiwgD3AzrbtiaDH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxjDrv_HmLbrCQqvi1g6mvc2kxASO0ppovyterZxqFbOK1KL8CiTOi66mSVxxSNZOPzut9_yeaBzmf-FRHTQ6BqJTI3SNxbw52rMdD0Ge7JSqIk1E8bBh5gqfOKuRwv2Xi_g4t75w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzw7WrLOcj4QmYuRIdFIfL5FbFrujBwC42Kt2Rx5ZfyYH8TB_uC_Arb_T4bpWm0-Km0ZWZGY3FM6FrPd47iwQsnCYMWs4f2Kkwt1tMl3cWxhD3WVpGwU0HGWHhfGpalln0T1RTB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzxan6eEKSxTX9vfWYNaQCwUJ3blQannPa0AMG7OYrwV7gsFQldN8MezMt406_BbDjej5JxndpAvRGCJdYZaNp1a6kd7mgvFEaMbaoorDmFUHjUvJeqbnHgq_SuFDmHjRIJNGn8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw845DodZRuaLs7KqIOQmKX23CMD_uyIrG3fwLOARHEFACh5xepkF3LubX_QGEdX-W8I_SrAQoDNz1haMqFv2e_1x9mRUY4ExXHejeumZ0ocJoGpcfZCxCkWPNfqw02l8dx5_rAR7CsqUMV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx_IKb7S0V10ZYzCgJ4ECp6dGuQ2ozVi9850QOm_8S-lNL5ULN_KlILXFLROVAqfBpWS59mzh4XiXOCQrR99leGuL1W-HtNife4OpwNBBOjHIaXzwrtvPYdnz5yOOkLIp1F9QNk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwleC4rMI9p1YrsDn9V-qZobJdUvUuYSXI2sLSq6il8Pn8R7kbuCShVGOrZJFfvO2tWl_ni5ffW-dX6FDMph7L5SqSSIBVmoHh_xJxalNRr2SXMreQ08ed5ImuEgYGv_JG80YBf94Az7mCB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwF-RpNKKh4seBmagF1NYmF1AN-MMMgSyl1oXqCj1FztsPaNCBfsNmhgilgk6ZSqn1KzczUvnnaxYacrCUJLDr7bpUTOYNjj8hsVQNW4bjS1OkyDxl3j7k07YRy9IM0DKxtwdxTLg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzPS6T0g9juAQXrbS2Gp6mFYmKFUOha-kZD2tqJRAk2iUb9FDykxipj9I2j9wSDkcoQf6ctqarfKfkcn6eAIdHCVRLaYJsYh22hEx4yf9ttCWV_5D3e6VxRzjcDfZBcAIXx-rVVpV_uvuR8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxq5Qw2W_am5yzTwXd818YU3pvV2F2IlRGZjMnlHc7A-m479nw4Qfxvw9ewbT2ne0BRDqAS6-ogDjXtj0ZSA_tRVF-evA6rsEjDvrq6LDEBE32hPBOt5Wd-6HYm-cO8H1qKn-Eq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzk8Jf9NXU-GWA27I8P5coP7UXyFSt81RbAfAxsFkC2a6lgYt-aouu_QjIMoYZmDNiKM2QJPo7zymmFehYXJiLBwICAsQ1wy-n45Lc72T64bNmTjd6CVjQ-Z0jnit9t6nvp4dwPvg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw0HvArgImcGTtijQszviLwO9ZgIXtLqS94jKoSQrkUIAni8E0jNGJT-Ry4DhBO4s7b2AIPoKsLqt9HcDrI1u9s4-2t7-rTkwmb-n2Q2feoqPlrzk1UQupLFm0tk523mdWaHQ0A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSybqhwWmXUVV1C9PDoE8pHkXtk2zTmD6mlU0ZEGm3GXSInfblukrXcu8Kyt0PVlciH0Ml10VocE877ZCeMWvvMbI7ZC-JcGY_mHxaEXsxG6GncQKC9Mgf85ylGRF0DzqvRE62_7Ypjq55kr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyhgFSjt3PlqdfE1FnbB6wysSG5hpr3JQiOiozDLRHBVEDVsQnNCIPWBD4FBviqnYdsQAgHyPA8fHy1iie7JXqHM1Uujl5k39TVRtzMeTnd5hJVfjgoi0Xjr2Ku-CFdGKQU7QE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyVCpYyoJiFwVP4JJcxE9fn8qyrUuXcXrLYkmfHPIo3x95O8ShRvnp8gneGkEr2cMhOCSlKqOuwCtXJfx48JWZRflzMC0cNVQXPAsOTGyMyBGKIQph11zkI_QpT1xFmccBas4s4z-Rsz4or=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzYH8_iH3aWiebJyuGZ3HRARm3T8LeoeTgs2Y_31oBvOyQzRGE7RQyUItva7i0iAu5H3kQSm4IwxHUyPOYS5_HZkyS3jmNZAkCg18z1NgtWN7lmGtfMCvq1b9Bm_eJJSlgbzBXw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxxAArWbA5wRt85WKtMc_A05LRiQC-5mtpy72seb42R4RV5iIa_CphlROEqAmxRIRz_uQXlFqlie-mjc9ZjBD8p9JubotSRKKIdNEmarugrjiNdfjG5_13ESBdF6iwEaVSxUlP0ZXBY3b0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzjrm3fyzRXZOIVmF2szV8h22HhMRScE65B_wsCV_38NgL-p-FrwJ692eTgqONufHkRxi9XlGmpAYm6Pr9ULs-UVzuIcqkkgqtUHgebKzPrNolZwPkEinyezvFwyHV7t32JBAIhRskgqyir=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlQrSrU_T9df9sRPFPtnhqgcrq7utaq7G_MlaKStB3Uz-i4zsabDCcskkoDSMaANBZ7it5bICu8W975WcJM4PlRugS975mpKUmkfliZ_t8Z3xNPRfCzEASt54Dc0JA9GHHQzzK1oumMEo=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Nghĩa PD",
+      "rating": 5,
+      "time": "11 hours ago"
+    },
+    {
+      "author": "Thành Long",
+      "rating": 5,
+      "time": "Edited a day ago",
+      "text": "Phòng tâp ok khá ổn, huấn luyện viên chuyên nghiệp"
+    },
+    {
+      "author": "Đăng Quang Nguyễn",
+      "rating": 5,
+      "time": "4 days ago"
+    },
+    {
+      "author": "Ngọc Hân",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "Nhân viên nhiệt tình, thân thiện, good job"
+    },
+    {
+      "author": "Sang Trần",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "Phòng tập sạch sẽ, máy móc hiện đại, nhân viên thân thiện. Huấn luyện viên hỗ trợ nhiệt tình,gửi xe free"
+    },
+    {
+      "author": "Thanh Thanh",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Trải nghiệm Tốt Minh là hội viên NF nhưng đợt này chuyển đồi mình được bù lại những gì trước đó của NF nên cũng yên tâm tập luyện"
+    },
+    {
+      "author": "Ng Nguyen",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Phòng tập ok. Nhân viên nhiệt tình."
+    },
+    {
+      "author": "ANH BẢO VỆ quý tộc",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "✅ phòng tập rộng rãi - nhân viên chuyên nghiệp.\n👉 Bãi xe ở đây bao la của bạn yên tâm, nhân viên bảo vệ rất niềm nở vui vẻ - không thường xuyên nằm ngủ như lúc trước. …"
+    },
+    {
+      "author": "nhat minh Thai",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Phòng tập hiện đại, các bạn nhân viên nhiệt tình"
+    },
+    {
+      "author": "jin_ inomelas",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "PT mình tên T nhưng mà bạn Đ dễ thương quá nên mình quyết định đóng gói 6 tháng luôn để mỗi ngày tập với ông T được gặp bạn Đ hẹ hẹ\n\nLocation: 10 điểm"
+    }
+  ]
+}

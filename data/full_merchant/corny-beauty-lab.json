@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Corny+Beauty+Lab/data=!4m7!3m6!1s0x31752fe1c8451f55:0x4e087c23144232b6!8m2!3d10.7866935!4d106.6931857!16s%2Fg%2F11lcc81skm!19sChIJVR9FyOEvdTERtjJCFCN8CE4?authuser=0&hl=en&rclk=1",
+  "name": "Corny Beauty Lab",
+  "address": "219 Hai Bà Trưng, Street, Quận 3, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 669,
+  "phone": "+84 387 463 607",
+  "website": null,
+  "category": "Nail salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7866935,
+    "longitude": 106.6931857
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMUK0EoWCTaU09Fyn_bEvqmtwV7hhLuTlYPxQCa=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyB1o6Kjigt09wpRl7bFR4mV-6CYR1aXz566KYQmikk2giwaJSr7oRd6_K7eMi-eru3JttB_tFxJyBVu8iGC3F2b7LNXQoRsWqrFIN1zWHxm2QvZrBeqKMKCPbQipyHR4GtaBqTWk-PbbeU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxmnIfDlpeXtdQI47K21AnDnUfKFdHx0wx8yu7E6B8vAQA5FPzm1orGh4QLMmxnfsOjRc4XkOxlFR-TysxInAigBNXCiiVutzpLwkMqcyYxFtpczZfgpa0j3zHvJG9U5Ha8TvHa=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy73ZX1--ttg4KpE7K6XjHySIbHh3xfA37K8XpQOuflsqyB3PvnF4gHP62-FHX7RxrBxRTOgjm_W0SK8z49lqK9OxQi-dyDjGjmOVCTMtf1e00xrkT_ec7JJ28zWPbKz34pSdyGZJl95Fw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyFL2DdjclgvrRgmZ4j8za0oy1hec3_7oeUSUrzct6ypAQSPxtcquLInE49HCuRFR9_9IliaysgeLoN2fpDEWWG7ofWVcr8SYrLAayuJ_-Y4HJNOhcnIGk9fhrSq5Gt4sUvh3tL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSytlSlldjqZB_XX2elry9O-zh715eT-gJ240qG29A8i0jLYHkdGzOIiBWSSH2zdVnmi7FURdRQzOC4DrcsA8g0M67ckGNlicT-uAlWayNCPkDmgNjnhGsbzM_UasOoqsP9bvnNH2BASMI5B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxFqlJfUdlFlQEKSEH78AzPtEZG_aEvBSZ1A-1ZZGRlK5c-vTN5x4BlGKvykM2x_Hm4q0MY0VSOFdGaGRqD7hzem4_7GzLuoNNxdq13IO0l5Al0AKaqB-_1VlYGeTOk3xrFVtM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwStwWTraah4r1fjD6UsdtrtBUDLBXpvY3tPztaBaB_C-vIIPzj2dhXQspJ79bovMKvOCcd_Pt8Jkw8nngGyaoYIXCgkofZMkRo1ZNz2wiTtC4civ56CbYA9cIC2_Gc7PcLmntg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3Re2FDpXqlrgjd5Xfe8oAUsuBgelluw8JVeFlo64JvU1bu3HiuOVlS37njllTgJYjPjZMtpXmzxojMlu91aG2CsaN8rPG8ErW47jyOwx69H9_n2mCEK5oXT0niLmOm8-Ordz81w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzwphOC5wJIXFqd_i5tdN0wzCtGiIPvt4neBnLBCW39CmgTKKdh1XAsneRyrdVgkJyN7topGdKJ4pI45Gr9ypVB5qVlk4Vg1xyXlGNPdFLSZsD_e7RgRZ__hJJu0A7gKubJ7fgD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy-CTvAhSJLSn-5HvX7Ceekw-AAB_VtpDJKACgtHJOB4G_hOyFhBdDB8ttfZ4DbBK272MalpeyACFaDdYrY2Q4HMm0i8VgfzROWytpdCLZhUNP-ft4SoXH4h3C8CLsXUGWpX0c5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwl8z9cY5cMIiP6EWQOpof113Y-CoY0Umv2bc5wwxXxWgO96nV1aVtGt6SUaWG8ZVfUvOaF5abSxAHG_ufWu3UtAlSfeZKYNh1sPK-YJYMqA9pzcDO7yQP33hcivB1DLsy4yr-jGw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxRhxQW0z_nY_4LYG60vHcg38L5tP-xm65Fuwu9i-tjGfKrhbEIdhNjSAvihYKHmP-FtPj_a8Ur0E93hHNleHy4yCBWv0f5Z7zJ-_vjX-gchDfwTk3_I-7SgYI8HSSC823WVQnp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxI7mmExkaBU31q9-WX20FO8SrD5OO5PJSaPaGr2rRGa33fqygU8dYMsfX4HD8-BHJXmpsCuNWXtZO0XV8hQshkrvUjzL0NrfQGrkvqUlFHuAS0fp6du5DSUQuy_J6x_iYLGJ2769gi7HQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxKcGBTc5e1Icpt_j3qYUoElvnM5hhmloeCQxAiMqWtURw8vMjRaD0bUffTJM74j7n7UykZrSjmKwqHAnD_dPQcA7uMbuZYHadHdl6vHEgRQLh9KnL4XTR3VhOHxa8h-snGu76RXkp9W8Bw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM4VQFshLSbPkrM9YpKHkFFu3KxchPGPv1adR9s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMIxBk7kkpHCHYoOoNDezRQ7k9-iTeSh7q9-6sB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx1-Qp2Sr9WUAodO7v8nvP1l9ubTvxmDVS5g1SDuHs4wa05qV4v95ck60vXWVilL_fMNvmN74wQHOD3mZIcnA4pepdTNFyW21slV7y23F-2b17WthDWhiQpOv4fsrrEJPIs2W-Rug=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzzC88rEvfSobIDkFAU6H0X7FZSpel9KE9M_xZms2cVIKc6ApzgYQ5_K1678QYn_f3ozuyn-aXUAh8ObI8jLIBXr2RG2_6UsIqUICMYZQ3OVC1TUjbPrVxep-SVbRzafERiROGTmyWBbEk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy-5wgPoOIuhSml7pB_bnQ2Yzn0G0Fo2MRus2ZCA0CS_wpwaenS5uxp6nDC33wPxfXaHcFrEqB2i4878rbYwBdDwDe3O172XErTkpKEqbIrMcks7CtLK-TjVssQ9AS4p8o3_BEn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSyyqIt0WYeYv7-9vXIzywG3BpZZYOsufgdYvls5Ps0MxMjwi0-dv6E_vcVipVfZY0GOcioNivo6eBBttcZB1GGesIvjvkOtyoLluvn9XSq3tKGfSvKmlkQtdQYkxKPsPCC5PoskNiBFBH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz91VFTnxAvhN5bgSKwLWjtRycONmXEOQcjEp5OhePZjUtg48MMJOHsQSeKbwdW2YgHUzYpqekZVCdj8To44tQjjXjObr8zczwXHyNhMMTjilefZyriJNiTSV1xn43paQvVYAnLmMLOs2WP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVb8ZC-j39hJ5oY1juUuSeaotvS3eg1_MFqUPCQUki0hOCcZFawKd5JtnT-a00RqIUoPZXeQ_z4WCg-xaKfWzFgfE0ZJtepVaApSAlPPJnRknJj1NWtRJQu23TFGyC-IQyMczH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw0jNY6sVtzFBiYTikgtIertFu6R_Sb2CD8NA1Pds7kQYeISk2ujrOJGVCuTpcScP3he1yLO1T7hlVtNWcuHKgF5mqzrE6JcJ-dTVM0EI3NA8CCRFf6dXUsG5VbvVD8gCuOTVybPQyHRIsd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw0FTCErcA3hYmXZaEtpEUBSnbI5TV1Iody4ZKAl0ASL4r-vJOKloO-uuY4yO9jn_fg6HoPlbSNihrwKqwz2k_2VWLxmmwoH6Ykil6G3e-N4SunZHJ_rn7p2efQGQzAGwJunaxX6A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxTlbl3UeKG03cJ2YO7ovFH84YaFw9CRoiXPnGbZyyEoMCtbnCsSSnrTN9ztlnIEgRwt4vPL9A817Ax-RmCNCvt_c2yXAnO69Z5pe7GWzEiKHF9nSSC1XDgcn09St1qE4GD9Nc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYyTT-J7eT4vTGhAyLr57YD9euWeZWQ5zTDXlsSl8v-yUxZ60jxPzvLCCzffQNjgKyxIqIMyJEeolGQTRgvJB0WPg5n4rqZa5dNxdJr2LNnrENQp0ePO6nCRpih0ZXrznnERSA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxN2hvf1gzXNsZMA036f8rq7p_Q1kPBpwJW-ZyskHWDgNFKXR1idx3P7a6cHSds3bxddzl-OktA0jwBgbfnBC9jlvXgOboHlWOn_vvIkAh7efxCY7IHo7JnbhZrC4l66Wwtq6kWmi55dx0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw9zbDCnUADsa9xibvyqFUqNkodeo1WIpHXl8GrogU7meXeLyN05TUi93Gagm7o1P2OoZb4ANW-uPboFSoMIWp6IuKJyQGMuQTNRbqHgen-P7EbUtF4bIcFL3BciCT6JYDA89vaTg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO9UZo1l9BH0TwvoWRJ2yJXu24M6HfpsJr3jC9T=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwIuP4NeYTka34yF1M2RP3ul371oZ6RFGVTune-1tm133W1PxhaLWhc5xmuzOMzxCpnNH4Qth_KpwWL5j9jrVa-Enye0P-UuG7WlybcsbIkovIkt4NYqdL8Rw1fiuqksaqmBXI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMbn_JyYic2Wx1IACfyJqpALVJR8NX93asjuOBJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwZ5AKmaMSZjMvLKmSvRdjA3-Wsz_uhrhdVAYr6W1oz3cSAKyfDt9wnxVqy3h1LEVg1Eq4oPdm0XyXjnZ6JImy4uUebyTEenDSc3A64FP1c-bIhbe1Ea6LOQpqOvkLuqOtrLbM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3_JDGo4eQWuNc2lWe93QwTsrkSDjlZcicUy6lNnJR2153693qWHUGV7GGrYfnhHfScvV12dk3qbx6cqHSd_J43_g-A5R0IYdT0ooQhKJhHkuG69KUc7pd6k1d0FIQ8ZRKzhyDx2jqKCBR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2rSX1o4IG8HmBRTJjht3lHk5HF77lTFKhgMah0UyEFUeCAwSfKuBipRPI8k8yIknRwecAyfjUpKRY9jXztmWaw4EoFSdfjQ9X5sEDF4KfXxsdnha3hgTIstSql39GW322WLclBg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw0bhgw-sAw2RMH3GKy5eTAxMyvCWJvoh3G6r1Gz-IRVMs-6lfxiqrZzF9t69UEI89QuOJaeA8qnTr9flnt93YTe2oM76AxHwZRQI9LSAZR3QMAl7X7RMTqgvHyCGUtLPcN53c-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwwSMm4Wz89El9iI27RwWEmQTFU3sVqGYAdQ4gFMiiR1KgehBHBNFIJuTRVsxT9vUDAcJx871X8VwtOS0Od08i0C6FCkCEXKq9F4AB6zjEnQaO7htESJ6KzQBD4l7iDnU62q20XjQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzA30Dc2loi4xsEBxMd5DAnQDlMrShN18mKU09Wz1e3HAXBRRTbzIboUsCIpD8gEPZAnGcvUsxM4tAywheuz_KmMcVd1K7f4CpdOv-VDEtwKPv-voYyW8F5rrvFZXadaaGIcxCjGQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyXDLYctsmDpyvTDbPWB1Zm2yz9EmEYv7naRXT3mzzhFsfTjhCQVUl9YqEx04AscOb38rgJzEXURj1NE5Z1EybFg4rvQAGVFqDA7m-gfZxC039i_0vtCwCE2ASGUstvmLrAZPAR_A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwsDdEZk1yUtQ7Fwbbx2hPHy143vPuf7Y6uvnAjsNKjymC-VXFxrMOXf2fCd4w7mybmHVCZnvUNCTw3Yx6pEoBAcxqNm1AMJ9aB63mF0cY8HthBXZinoQYLC1XgSqsFqfD2hjnxLg=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "金蓓蓓",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Found this place through TikTok, and the results turned out just like my reference photos.\nThey did a good job and I’m happy with the outcome.\nThe staff weren’t very friendly, but it was still fine overall."
+    },
+    {
+      "author": "Cookiee Eclair",
+      "rating": 1,
+      "time": "a week ago"
+    },
+    {
+      "author": "Emmily Ch",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Good"
+    },
+    {
+      "author": "Mai Quỳnh",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Dịch vụ tuyệt vời lắm ạ"
+    },
+    {
+      "author": "Araya Ch",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "ทำเล็บ และต่อขนตาสวยมาก ชอบการแนะนำของที่นี่"
+    },
+    {
+      "author": "P S",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "So good"
+    },
+    {
+      "author": "ch s",
+      "rating": 5,
+      "time": "Edited 3 weeks ago",
+      "text": "Cute salon with great location I got my lash extension and it was done under 30mins!"
+    },
+    {
+      "author": "Phan Phương Anh",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Tiệm dễ thương"
+    },
+    {
+      "author": "monrada p",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "ต่อสวยมากค่ะ แนะนำมากๆ"
+    },
+    {
+      "author": "Nattarika Baengsuan",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "The pretty & cheap nail!!!!!! Recommend here if you come to hcm"
+    }
+  ]
+}

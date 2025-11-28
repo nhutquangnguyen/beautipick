@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/The+Elo+Spa/data=!4m7!3m6!1s0x31752f870476b755:0x492a33574b8778c4!8m2!3d10.7855478!4d106.6996084!16s%2Fg%2F11y3nrg31k!19sChIJVbd2BIcvdTERxHiHS1czKkk?authuser=0&hl=en&rclk=1",
+  "name": "The Elo Spa",
+  "address": "18Bis Hẻm 12 Nguyễn Thị Minh Khai, P, Quận 1, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 760,
+  "phone": "+84 902 232 382",
+  "website": null,
+  "category": "Massage therapist",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7855478,
+    "longitude": 106.6996084
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipN1v1YuqgAOxivKqI-i0bU7JsA95dVTJaAddS4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNy7GegomrlQd1kA1PEA_O4xsXlGPxI--FxwEY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9POA-BE0gvbgnWrnT_SSmUquyzliut07tAsmZTmuv4aG1s7sbF76jME2MZAIQQrx1wWURfTMd6qYX4I2Fc2oY_eziEQVSRmoCN2MDUq6ck6UWNvP3RTwA9AU_DCcfobcwRYNo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxxwB4Nnqsq9QjF6wPuelNfnZqbWBXWscqeoZNPWqsGWGGqvMr1iR8An4TFQG5v7tysJJ-8cpfEbSP6ij0So0cW5crh8Hf2Z9uuUGUnkhorBraslZEqGVC7_dhi9zTXkYf0PuMVyQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwfpNHfS4uHISbHQS2y11iEJrpqgSiQdZ8CdgVPgptxjqP0-iydg6ls22-99WYG7BC2T3QPrtPmMsW6RA5bFluXTsLDTTXyBUAaK1330mEwU7w736YOxyHifApOPes1rqafooNm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzgvXR4aRGuY8XmzdI350W0MvsX0D0KwnkXBu9jbKSC_6CAep1qtMPoldnlbqhKvNVVjBAyEIpwO_1Vae5xeZbwCItPl2pKxaIxcqvFeNoVlJzZ2SSAqyQ5CA3lTE71jpwz1gF1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwq6ACJVl-WLchwXVR80nIZtCjJyTE8tTWvTAyTi10wwfjcT3j6Sf_vZ-uV1BC8_k5KIAT_DEaPwje1CrNTUQI4iHmdJT51beAIqNBQG0LiDxPs-mptGXEh7ozTRLQ52sBxNywNm34yzM4A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNulNY1eCywVJYauUWWUwlNbfhLAV93XFx0AtY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2zZ48O2LNtopxqrMcEZAd9nHnyAIhydp-NypDRlkN0OS6JE9XOjM6b0nWN7kGY8ysVsivULCucWU0xPlZyUDuJBsPJucm4hkCEZgHdhNOK6pd69elHqxnW7suGGMzx4uHB-56=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSydUUGkiySg7RparXcujKyGQ4Uv27q1db8x4Fuh9HewhOAiEf8mzfvVEmhdtqBf_XGFy3nJwyDmYw06p16ItWyUzKzUomvMzKEzFTms60va1EwaBLrLoZ1rXZJrpWRrDaPWwYdM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwwHPJv-5F1NgRjbgE_qCaaHVLrZE136rJNGY_NdEH6tCosbH1x1euGCL0DFDMvUe1PQVIR11XQAPvhaBvvGFAaWzmeG3FJGxbDHJepl9SiNRxKDbGuIwzgKt7CGXAZYk5UIN4aV8OgLtM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxjEGDSW4yKJWmTBxK04X319lwvJ_jmxeAQmh1tMpEqRA89R1axk5aHuean9Hj9tjyP0GVXDBxqYfWKUp5MzU54LbbxWtPNR5JlR2r7Qo_79GTpn7KD58NxqZePBW1XJFgsWqGtUgNp9QRk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx80EkSIZH3ktfz7U0TxTe9MHwIYly2MSPm5cOa1UinFjgxeUYcqOXcgs4_KaNpPB4xqk_o985fpG5PgiMlD0z_DfCZFIG1C0FMiuCmONR-GiYWsYPJVHfLUhzcjI-zMHMeLThKi2YXiU-Z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPUP8fGi8I2ms2lhaEnRUWncv4UxWhimpJVd9w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVoOrcL0_3oe1hogVzzm-JszUOc2xljGVmdAMWGpmW0ihHtWrjA90lwQWeFMLxQDqJFt0UY4k6nletHNkyItwqJ5FE029OBbva10h-7nPZilwzq4a2Ga7oiBr2VL_IRlY2qL2L7Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy3D8aYOG8rtxtbpX9pcB2eOzM8iQuArkQXls28GhkGZyPc2zlL4HzMO_cIkBOHXvIYBvjPJ9vRrIxAwd8Fs0Vy_rbucNvQ-ZZGcUW2A9VWxjKD1Ytk8eGJY_7C5bkDsCj8Jyj8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO7WkJERwfHh1XHJE5iOvpzzJTF2X1ape2dmRg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzq9zE7Z6XwlCFFeznJhispkNQfe_JOooOCb9NLJynwbyJuzoPgr9UZ6h1AVdvpvPzk0JDqM9BDzHB-c_RJvt1-II6ACTrcuWQFv8aTkQFpVGAoYiQXGY3dZcLoz5qA5NXv0a-O=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzCLGG8nMP-b9xuKvPiINmVx1gspTkZ8MxLeVnDKDyuFe7m-MKE0EXAcV01jj9SIQui9Wd4vGiMDnqxEMqSjbJWkJtQvqOVrCxsYIgRIY-hrRC9gF3Ya1fSssCerrCW667e9QucGA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP8BZpkiaiwnAEqq1ITBvNV0MxKu_G1v5-cRBA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxrR2IDClT1GBKC0UE11td08LEVQEzbYsRvYYUD513mwsc84hnJE-zQZkZvDhrHLdnbZgNwrP3LPQUukj69XqQ8dgB8meClETSrqm9pldN5mmI-mLlY3mLzmCKnpXNQQMu-B156Gg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyEzLnYlTf8zSYtjxzl6rDVRq48b9_SbBC4gDULuusmXApX99t8WTCtp_W6l-Jblnkkl6lEFzb0Q95IzpcxqNVx0vBVuuy5FK2kBiYmQ6VGWgaUtur2OfkVf1IxVRo6qalLGuYA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwz6mlJTglif2pKdhzGTlUBk_9FyfG5cle6E_S9QWsEw11S9r0u14uR7y4OWsuNA8DOnKa2maPYZRu-zwDW8OYoa_EHJHmnyje7a5Od06vagNG_k2Iq9R5rKqVlx6IZtrTXMQMx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP2gumBgHYId3wwyODkm8k60hhJlOqU8xwnHDk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw2Sfj865lY8vw19H7OAX8nDwyjU7vjnyf8CfA1jpOZa7i5GHLtIZHKhxUop53TrNGfhjh1AKzywfY0UwyS2OIYQhCjmRHggeDh4Q5gHkAT82oo8sX8ar0iyJwEywuiU1aAXfUA9w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzvkHu2g0NbVShFZ3oFBlDfyxsVp5b37Tapva3GMe8SgcciORXQ5AuZS7xNtiWNV6vUNtUjhDiqyjIUANTRii6HCX0bwZdptEgs53o1O2IEMNWGMQhWWXDINrzonjxdz7wMUw5dAw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwqMxCQhiC5JSbLBsR5qzNlK2hCFI_c5H6FY8sSmfPN41sI8uDXO0HCaSy57FptL5cC1xDWWZLxQfySceEINCIYRNl_eo5SGEYQr83krUMoYQFo9OvUCEwcdX5peCkVzGvZUc7T=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzT6MfzvjnCMGG5dbIX4drqUdqlVMSVEUoqJ4qIalg6wt-d_MS79XY36T5TgJY4BwxhCJY495WHRTAeIqfq_SZIYUkBKlplZrtr2FLCHQjEKpUqC_9AOm4ApZL5lYOe4XRiJy-VSA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySTarO01EC2oUVUJuJMa_iSG89KBmqCWddBxtOk6papti72-mTtV0JXiXau36mJHJbR2tU6EXJLaOVesaLDnD9st7Tabf_LI79LXrdwOStbsixexqcJLi4st_WqQxGg7cRiCM4F--Sz3w0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmARL9JxYEHoqcL8aj7a0msDtCeR6x1LKuaxwYlxNlSET0XaRyT2Sb8uvWLGHgthftFsN03Z5qFIa1NHuq9_zwwevEcJD9iaHpl7k73cHlrV8zwZZwoJaRgOXtu8w4PQP_MG3jAg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyiWkHIQzcB0QHhH0Rl7qEyDjVLQW0SPRaX4WL1QjvFXcSonUQRF9KzpK2F5_tU_ESDMsFIS3ikLoiqOtfEzNZ5Kntd1Bor97egVjMqs9paKvz1cHFfg2NHZv0TeCqXpZtzV4di=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzyTaylPlrQs5NvO7DcN3kNz8MBi-N5vEqk0uKNMM540slUyqVR9NK0w1vMSPbvcf2lxsGbPJ2gI9khX5yZyrynrawuVWgrc18Ae-xVHZFHokwi2mU5vzIU0dV3OH1wfWhEkaad=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWwu4jg52arvzyfVh4aUO8PitzcC2jRYfkStkA0oBcahZrNuWO_u43gxuOOhXBeJ4bJX1lPoewVjdf9I2GwJEFAP_DKCvP1AvX6-Za8-mXOBdibrzNc7DsZOpaD-NOr4Zs1_ti=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSztko4ZED7Kcl_USyGYq16F0LZqmanfUgHg_HFEC897NRC8Y66CkxxWuHLQdy78O37xkQsIecgW-vpDcV0ca7Jhyg_FlRC579TADSoU2Gm9anHalU2sWtQOd4i-TxlM55UdtzU8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwlnjqqITMM1DCEOBACvb4lppXxIAeSxLS0-wYxWhSA4Q0dirX98b0sS49sbsWa9oB3q5kmbmtxctR0DRfjR8ivtUNbysuIcFpDS4-MHIOqrFc-1EJK5ZjZerU64BU34Xpc1-HQxsIeiGoB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxpfcprb1dSxcHRnZakyxvFE8dyW8NHbMAEb9R9htfelzUaEAC1DB3CRkvPW4JReIqhPoO8noDCZZurZDYlTV_PpaWV06dSxY2hC3IbTwcG-C7cRE3LS1Y5JYqsOZB-CWJ2yqEE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwtjIpCBp_Cpq31WcnTp1u-KXYLix_dVK2ayBuWpwnSsayJFUkaskf6UsnVJ4tGQ_32LOy1pDrtKox4dOuIotpR7c3tUzeZ7jb2ftgX9RlaQdTU6paTqlXC_qUDF1dJMPDVI9KGzkTsZQrK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxdoqsCSjyyMWNo4Q3TiqcQAx9A8mgnMyn2uytGKDIl_xWjjs6tmr4Yd7oBC9B-Y51i_pYTkKppEUk8vZ820XtXwlOKZd3N0tD5RHCejjtxOWenGWpJyPqOlUMbUoOG5CjYS2Wz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzw3z8q5oqtUdwJZvEn0SnsIHYRKghy_rft6vFrI19PlvxNGqNrT1eAAM3DPabMFvsVD9cAuiYVlkk1smpQWGBdRIGUsRPPBf70E0--b7HWON4gMuy9CrJMzOjNfmz7pXSrTUi1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzykbLWk8yOx1PEvPerNest67Irbn5nwmxIIppRSezsHRLOe9jkqn9T3JqGDGuB_sNAQPLaknmqGKaDebvNqkqKGdVH7UG7ciJIbkksFeM7hKTxINqUnkHIN3t0E0f1nR27et3LFA=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Naomi Foale",
+      "rating": 5,
+      "time": "58 minutes ago",
+      "text": "Elo fit me in for a walk in foot massage before they closed, it was fab - really nice salon, coconut water on arrival and the massage itself was so relaxing. There was hot stones and it was the most comprehensive foot massage I’ve had! Thank you :)"
+    },
+    {
+      "author": "Seunghee Park",
+      "rating": 5,
+      "time": "2 hours ago",
+      "text": "시원하고 깔끔해요. 너무 좋아요"
+    },
+    {
+      "author": "상식",
+      "rating": 5,
+      "time": "2 hours ago",
+      "text": "시원합니다. 시설도 좋고 깨끗하여 여행동안 매일 왔네요~"
+    },
+    {
+      "author": "김수야",
+      "rating": 5,
+      "time": "2 hours ago",
+      "text": "시설도 좋고, 서비스도 좋고, 한국어되고, 마사지는 마사지사 마다 다르긴 하지만 선택하시면 실패 없습니다."
+    },
+    {
+      "author": "민세환",
+      "rating": 5,
+      "time": "3 hours ago",
+      "text": "호치민에서 마사지중에 가장 좋았어요. 허리아파서 집중적으로 요청드렸는데 너무 시원했습니다. 다음에 또 방문할예정입니다."
+    },
+    {
+      "author": "닷지",
+      "rating": 5,
+      "time": "3 hours ago",
+      "text": "오일,핫스톤,스팀타월 등 종합마사지네요 ! 마사지사 압도 좋고 만족스러웠습니다 !"
+    },
+    {
+      "author": "Denise Callaghan",
+      "rating": 5,
+      "time": "3 days ago",
+      "text": "Visited the best foot massage spa ever. I can’t wait to come back for the body massage. This was a an incredible treat and well worth every penny."
+    },
+    {
+      "author": "물고기",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "It was really great!! It was so refreshing that it almost hurt. You can choose the massage intensity for each area beforehand, and I said it was strong, so when I got it in Nha Trang before, it was just comfortable, but here, although it …"
+    },
+    {
+      "author": "Sunarto Wang",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Great massage. Clean, good service and i will definitely comeback."
+    },
+    {
+      "author": "박정임",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "I am leaving a review for the kindness of the staff who always wipe me with a new warm towel and give me a sincere massage.^^"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "url": "https://www.google.com/maps/place/Human+Fitness+and+Yoga/data=!4m7!3m6!1s0x31752f58835f1409:0x3f1630cba781fd6a!8m2!3d10.7584535!4d106.6780773!16s%2Fg%2F11v0tddvsj!19sChIJCRRfg1gvdTERav2Bp8swFj8?authuser=0&hl=en&rclk=1",
+  "name": "Human Fitness and Yoga",
+  "address": "162 Lê Hồng Phong, Phường 2, Quận 5, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.7,
+  "total_reviews": 272,
+  "phone": "+84 1900 234516",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7584535,
+    "longitude": 106.6780773
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyAlEgkngF8YVUZDnGE-GQTUrVpsjduu226T2z9eicupygCcayY26tV3WcRd5sGqrKyChxZc6-AoqJXNZNHG19uM8IlcBogUmwXRyoUlCJRVhRO9P0MXB7MHZJJw83lr3kQfH7E=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyi10fYnQ0NOwodGfjVXlQz1msilRRiJPdJIUH2tH-62LxPEEogfrcyzI28JvwoCSr5pDRKtJzRsakiTWOt6op5XPQZH7YkCm0MCtuj_VauP5l8AfY5NGnE6x1-NQYgbdK0qHQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7Do-1uIRXhRhbfwQ3g0jOnuYPIxXLWhIGzB9CslWmDD_ZdDqqqqiEADEJceB-ifplxIqw32jh6VIS4Us7z9ZlwoC5k4FEWRHhMQRVOB3Gf3CISydwpPcWC4gQyJxttmxwWFMC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwmNRf4FP4MSL0TyeLmcU-98C90QcSF8SltLwFVGoi-iKMK7RVZwoLzoNYvInUPEKo2yk8Wv9Jch-OHbWlYYJ9awDo8oZLy7dFnVfAQO0wQbg31JVQ-xHK2ByKmtmvAERus6CBcVw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZhNFyw80GnbS-VuKE9cPxI16022djp36m5BDfzFtGsJO7qPEiHrKGfkIDcHgxjsumdI0m34ZKw4KrToCNQJySYgHzEzYSTQeI0k_MJa91RpAADPMD4FwAvNJISVjYoOM9Se6i=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzxRhk6pzWry4Ak-NANID8nkUYxBUqo_YY7r8RNXlh3VSK4iyv94UsOLU8oWhxkfj2ZlnFirZzumhsTymvZdFFBkCLSW8jRsBSAuTE6Bu3aqfv7XZ9Wwn0SegSR7z2XN0TphVQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw8n--Hlh_Ap6Btu909LwAsOVKEURzOFWoOwE7YTyIokiUBfSLpvC4XoYS0RNuaSKxQXpRC95kFRs3e2zZZMjstNq5nVKn3nqRavO9IVnoyt6t5mO-OTyQh54ca7YdBtAM3Nf0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwRsq93WS3M1OyDIQrYCBFfbpGIY4S47iv-g3GNHK2tqvgOK_waCOHhlfT9YX8KJSyIqHXgE4gZpofKcpnvW4O26V1t7XZGmkfu7PAa34qAfKo8H2GwbJzB-p83du5PZJMawP2gB7m8Sldg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPwQMyLgOjJVs9WhMKZI2bCwSb8AijC-O68VLfu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz42SiWyjgL6CDO2waX2tk6wxkYjJSw8lVgLJK_889K12giOGt99m2aJFuYMhj2KUTQX2QSAHwvafAYf_GISKvaF8_xJyeDwfZeRr4lWO-QAhYskHHg9r4TC9z7E-8aqLBEH1zf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx8QSLYbftF2sXfApf_ACIiOhWFlv5XgT6TRxDlqJdQxmxrXbY0FzHShBU9lNgqq0dbA0VXh0fFXsKE80qabX4OpkxrD-2h_dnHbdwCNpTymyeieB9zbRpx-2QDLUVUsaiWPdJT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwtyJxqRmN0WYoZhRBhUGMksDA3NdaRkIB6Zs_DI4Px1xioc7kw3JRTge81gRu2Rx2nVTlaJpn1i_v1nlNEN5H-Ydj2_o7UQaIyLYuCIFofjdtNDwsDjHGJHzHGRRnhup3vwuZUVQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzBoTlYyT_DluJ94G4zGUBGt0mVzk5K8CI8Mo1utqCDEvb1MucVZOpRJYp2ylMO0TlRbW4cCwfWpCDSoE0oHBhbs4pt_G8tVULcmFHzHiN2c5NqtzfZN8T33YE2fgtdCJDBBNmwwA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx8Vm9V_M8Cbn-_wKiMy5PE8odLx8rwHCoivaKeAqSYPthqDoZGngyT8KeqNRaUvih9Y_lrSiNkI8OZ9E7fB6bMLb3PbJM7Fr_R62EiY-VRQk_JdxVyarljA7qzfZp_fUnEGsd2jw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyEz-GNb9uWMfsr2jTuzZB9wEPbD7wgBxp-b9Y0GnfARtCI77DuT4ylEUKYVlYupuMFmj77UP1ITkh8XkZHfgJVYlKGFmDK3veThO6UoIqVaytpSr6p11FxRywenLB9zSIeUUU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZsd-7GWwSq_pxu6KC3qJiv8VmeIDknbXTissWpt81Q38geYjjXkr3LsxCy_0SwOPMt9k_y_U2pnvzGt3fmZS_Sjh9RvkldgjOOWXDKO4hNdRqihVfsDDq5AWT3Qyq8ARV2gxY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGdplNvl3HI7XLrY72XlxcXf-3KFOQ7n2X8C1IozCEbFUE3RRuZ3VdoCZvo_wcR_to79u2OLtqjwK9-ukrc2dhatx1W3CqjssvEJFWzzk4U--_3Xv6wiXH8AoynaqKkIiY7jQmaA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyf_u_xASnJ5vUz__FPgjxCxAvPL1UmWXV_P5--qVarElzKs82lkPWV9cv8siOm631keKx6I_mJssbmuNAXF1wkzzIU9r4wAwSCv7F-h1iBN75vcsOBlrDzIei5Zc_OJnu-ggL7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwxQDXlGt0DaQRP5vdwEl5srK2NfUGyzqyZx0bv0lRmD0N7-iSkOYwlUIvjlTANLFPzB6NXM7UMdC79jBH5nICtoOn8LE-mARbPjhRrDeiFZfKjHALtpJPtUE7CnONVRWR3UxIA0Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzy06jgOlYKE2wT1bvg2-CDq_ftgje5DbvfHmThS4y5DOtWry8pVgOwYt7F0VGDk1QTgSHpN7gHP_GuXHtugkDiqavsN4kC7hQVJ98NNSxaCj83TIRwrbJfoOJ2LuJxxavXtV3x0g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN3TtcsVgXecJlo_IKqadimvhF1hkZ_3dy73L8d=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlQOcAH-JVdOT9_4M6dfxroARBGhE8Q34VqVibHhh6nrjYXFIYdFIa1MkjJ48jTGkjkEUaNe9k5X_Nyb05M1gB8CEsDJmliGNnmjtJWLMj6FfwN70jN5umBkEPeXN_cvgpz1uVDQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOdC9adEHfnfzs9jXsQOHBTuxTsdv5s61H0wa6l=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyvlxXSbJTHOl3CelV0KatX1G_gwLsShjVa_eMK5IarWdhN15Gl7Nd1-_8zGcpjS2qtoc6_ldJPwhhvBIT-CiB4JlW8cNbqwAPb1PyjRhMGQ0tlu-uILgVYe7jCpy9pG5pj6myO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPd5HE-CgI6n640NBSv08hZIypaYdqMPFDHZEzX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxu5G7j5X5F3zrpX-0SxxzNimPxKdCAy0KnIhv854V0PWi1oIJBGVBLr3h7Sln3P9CxavNcgnoVB42Feriajjqoepp6au4aTJ9w3NgwPlzYq-TB1sJuOLdXoGaN056mHVCI4TK0XQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUlHx0ErNjmIK14e4H_UQfrFxPcJoiU0NTtOxDRBNg01G9GVDxRlPhU8cTjVoldrj4v0sljQ8TkBo74Ce5-hJ4Fmd3Aj5vtYsPn1us88nTq0ewtOG5bkbDRGaCAFmgKWjxggM5FQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzA1XpFSHekjyp12JPVt3GFv-rMxbYtS_A5s8Y4QYX5NbCd8nFyVq7iN8h90qjsq3qMmazk-HnGNvQ_x0SOu7__q2FamecQ3cvjPmegwsq-55hQv8Zz7bq1IfK-QsV2jpdx8AMl0w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw88PIDCM6zpzyywwsUDTQNlL9mDmBR4jI4LtZY_HBqbQTotbY5fCjrh1GHtFgfipCqdDoSs-Ht44xNvbCeQUizSJgKZGl9WaENAcsjzQ-8ENnVeVV6xC27J917wEtR8GVJXE0S=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9t1--EeJTOTX046vnpK-TgNuhB6XKY_2xqxG3mQJ_Uqu7rd4joLZBr-rx8RR3jDTixPslxoozaJqD6HG4P7nDI2lgMGeMt65aaGCDCBBsFLBYYqmvfv0wCLIoecSBCDlUJaHT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxxEeVk2Z7qi3lebuc7IqN0e6mZL4b-BoHVS93U4lQnpYSK79JJiz90WaSN1TZsgQJvnsm3sJv6eYObvJkaJtEcYMraQtAvfxtjv8QuiakLeu5f616RC89AaSVYuDMVAoObBpmH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy4mIGSJFW6B-FfAs2rEp0tsXDIL9UGnsG5yFeJBfvqj75Q5vTvJQN9g162gpSH8D9xQMR10g5tM4wBPkxKb8jeOJZ80xW4YrwLFdEKcxzEpitgxbYNhgs5qczKgxPIP_bXVPI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7NE2UoFsIU1Iz9zcpGcPmOsyrhhRJV-NSYSYOAuCQXIeMOvEt7JQg9li85tDN9ByKdIHN8DTnXdOVnD6_-aRjRyh_gWQEbI_Asa-D_bCPi8lPpZl6_ZFWfzL_cVmGX790AVrs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZl9eJaLg5nk-IwNdNl15CRB9NRUpbah-07mf8MDEOBSh3WY6WyPNimOg3USDm0NYihc1zNCUP3SloJakdWtv-dJ354i41AmZE4bwI0xXcvC-KP8efeOGgZnozy-3O7WMTpiDj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyLjWXeNmYRttbGuqlBiWJyxmCzWRS4XuUVw_pSX7bdYbv8Ukhaz7Kxd9YpZhAq8mw7p1L3nMkMjHgbNNgTvsvexjmdtIGrup6ZT3F8mAqA1Y99DgIltN2kOBGed4y-mHLlG2yFNA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwXffEf6xxk72OhgoArc4jfEEnZYh9GJYIlmujfEYQZy2mW-rbhuFPrRJWY9tBGkOck9nA7ApFSEYF2m8_ewe0cp2BeH5bC28yT0nj-iCWrtCYy8iGB3WJ0-D_40N6tBkftF8XNpw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwWIJqbNBWrkQIQslvEwG1Ql38edeG8hPgIw0Tc5WSvDn3SKLbEJDtfgp9vh1c-1qTCZeALtFWx70RzeGCLXKy3qGccWrso3oxE4msm_2qUAUSJ-b91UuHjLNEa1wk-Fe75FnG0UA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxPUC5Hr92OJFA3MV3H6_SoEuJfDgXA3FW6CRTNUTNXlRNfD_hfQLNT5S8XHg9FpSaPOxYXaCaD6dlzp4DhVq8rEAptgHIvpkj-CfmfYxdyDJzSH2KSre2z5HtXHjhmn2cq0XLo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwd6yqrhq5PdO6ZDFe-3FKnfrrBgnFDFA8ab9kvDaQxaLyxQS4UEA8rEmhls2l21eIndMHO0OKMk3I6aFQV-SFwsN6C8JRhxoL90NiSB3YGD0hwMytWN2H6ii9rpRWiR3-QcviBx0cyuzlg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyLEvoz0D9IwCLcpgflSRgrbYa87DmPxkDeYl-Wr3JzlUKV56ur7nmuV2l47UJmIz6SSnmJslMdEXNMJ0_TkWFsA59FpuiHD5zk7pGMLjfXaHGpUHsT9KkfET8wmFDdSZ6Ea3zS=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "도민느",
+      "rating": 1,
+      "time": "3 days ago",
+      "text": "Đợt trước tôi có tập với RICKY HOÀNG NAM, trải nghiệm vài tháng tôi thấy PT không có kiến thức chuyên môn, thái độ thì không chuyên nghiệp tỏ ra rất thiếu nhiệt tình, thiếu tôn trọng thời gian của khách hàng, hẹn lịch tập rồi tự ý không tới cũng không thông báo trước. Tóm lại lãng phí tiềc bạc khi thuê thằng này, ảnh hưởng tới tập luyện của tôi rất nhiều. Tôi viết dòng này để cảnh báo những người có ý định thuê PT Human thì né thằng đó ra hoặc sang phòng tập khác để tránh mất tiền oan."
+    },
+    {
+      "author": "Ngoc My Tran",
+      "rating": 5,
+      "time": "3 days ago",
+      "text": "Phòng tập đẹp, máy mới, máy lạnh tốt, nv nhiệt tình, nhiều lớp tập."
+    },
+    {
+      "author": "Phuc Duong",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Phòng tập rộng rãi, không gian sạch. Sale tư vấn nhiệt tình và hỗ trợ khách hàng."
+    },
+    {
+      "author": "Hà Thanh Nguyễn",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "Pham Thi Thu Nga",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Phòng tập sạch sẽ\nNhân viên dễ thương\nTôi hài lòng"
+    },
+    {
+      "author": "Ngoc Do",
+      "rating": 1,
+      "time": "a week ago",
+      "text": "Chỗ tập rất đẹp và thoáng nhưng nhân viên tư vấn cực kỳ tệ. Thái độ nhân viên rất chảnh kiểu không cần khách. Không hiểu bạn ấy là chủ hay là sale mà thái độ lại tệ vậy"
+    },
+    {
+      "author": "na Huynh",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "quynh vo",
+      "rating": 1,
+      "time": "2 weeks ago",
+      "text": "con Min gì đó sale điên khùng, canh me khách lấy xe xong chạy theo tới tận ngã tư đèn xanh đèn đỏ chặn xe lại rồi năn nỉ mua gói sale, làm ban đầu cứ tưởng cướp dàn cảnh"
+    },
+    {
+      "author": "Nguyễn Hữu Qúi",
+      "rating": 5,
+      "time": "4 weeks ago"
+    },
+    {
+      "author": "Bao Tran",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Phòng tập sạch ,thoáng, nhiều máy"
+    }
+  ]
+}

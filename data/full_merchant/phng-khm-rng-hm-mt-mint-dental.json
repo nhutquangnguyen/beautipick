@@ -1,0 +1,79 @@
+{
+  "url": "https://www.google.com/maps/place/Ph%C3%B2ng+Kh%C3%A1m+R%C4%83ng+H%C3%A0m+M%E1%BA%B7t+Mint+Dental/data=!4m7!3m6!1s0x317529f2f3d920e3:0x2dc487a529f807c7!8m2!3d10.8060374!4d106.6951102!16s%2Fg%2F11rhpq9904!19sChIJ4yDZ8_IpdTERxwf4KaWHxC0?authuser=0&hl=en&rclk=1",
+  "name": "Phòng Khám Răng Hàm Mặt Mint Dental",
+  "address": "44 Nơ Trang Long, Phường 14, Bình Thạnh, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 10,
+  "phone": "+84 326 499 733",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8060374,
+    "longitude": 106.6951102
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxU9mTivYqvIeHNpTZUelkYY7ab4uxm3rw-dDNCT_jIYPHdgllIg0XBxDz0qLY2xzMYiwlDtSd1uWwxvAGlfNPs0NFeugNSV6jD9e8yzSRCcByw_PMkUSOPPEDj0Jh28rgyR7vhSa5tQRgh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzIAl--M2E9ewlHhlcikjgo-FAhV81W5f5wx3uYiIlEdufkTbJwsmk17IJVftra1LvosGBe5XZNWkW1VfoWmfU0hjVlC7kOpLr1x7bfIr4DxQfnfbw_X7lBTsDZkkAjqr2qlsTP147RXhs=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Sp Sent from my iPadgh",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Lần thứ 2 ghé lại sau 3 năm, 2 cái răng trám cũ vẫn còn rất xịn.\nTháng vừa rồi mình ghé để khám răng khác. Bs. Ðiệp khám kỹ, tư vấn dễ hiểu. Làm thủ thuật rất êm và nhẹ nhàng. Phòng khám nha khoa nhưng cảm giác giống vào spa vậy, relax. Bạn lễ tân chu đáo gửi mail + scan CNSK, VAT để mình làm hồ sơ bảo hiểm."
+    },
+    {
+      "author": "Saigon D",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "She is the best dentist I have found in HCM. Dr. Diep is very gentle when working on my teeth. She is also trustworthy and doesn’t prescribe unnecessary procedures, focusing instead on prevention. I would definitely recommend her, especially since she can speak English."
+    },
+    {
+      "author": "Y D",
+      "rating": 5,
+      "time": "9 months ago"
+    },
+    {
+      "author": "Thinh Nguyen",
+      "rating": 5,
+      "time": "9 months ago",
+      "text": "Bs Điệp điều trị răng cho mình rất OK, có tâm, làm nhẹ nhàng không đau, phòng răng sạch sẽ đẹp"
+    },
+    {
+      "author": "Kien Pham",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Phòng khám rất ok bác sĩ dể thương giá cả hợp lý"
+    },
+    {
+      "author": "Pham Linh",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Gia đình mình luôn làm răng ở đây"
+    },
+    {
+      "author": "Nguyen Minh Thao",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Nha sĩ rất thân thiện với các em nhỏ, chuyên nghiệp, mình thường đưa bé đến đây để chăm sóc răng. Phòng khám sạch sẽ, gọn gàng."
+    },
+    {
+      "author": "Pham Phuong Chi",
+      "rating": 5,
+      "time": "3 years ago",
+      "text": "Vote cho Mint dental - Dr Điệp rất có tâm, chuyên môn tốt, phòng khám sạch sẽ, chuyên nghiệp. Highly recommend"
+    },
+    {
+      "author": "Son Huynh",
+      "rating": 5,
+      "time": "3 years ago",
+      "text": "5 sao, điểm 10 chất lượng cho Nha sĩ Điệp mát tay và Mint Dental.\n\nPhòng khám sạch sẽ, service tận tình, bác Điệp làm răng rất êm và không hề đau. Tuyệt vời, mong mọi người đến ủng hộ một doanh nghiệp nhỏ mới nhé."
+    },
+    {
+      "author": "Jackly Nhan",
+      "rating": 5,
+      "time": "4 years ago"
+    }
+  ]
+}

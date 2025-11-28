@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/Dental+cleaning/data=!4m7!3m6!1s0x31752f747d258d6d:0xa60f63cfdb4fb7fc!8m2!3d10.7772898!4d106.6815748!16s%2Fg%2F11vrfs_f96!19sChIJbY0lfXQvdTER_LdP289jD6Y?authuser=0&hl=en&rclk=1",
+  "name": "Dental cleaning",
+  "address": "375 Đường Nguyễn Thượng Hiền, Phường 10, Quận 10, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 183,
+  "phone": null,
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7772898,
+    "longitude": 106.6815748
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipNQL9Y1oL2XX-Z_Z2laDo1NmSR27B-RFCP8JSEx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyct_N3bR5ovtRxg-VXdALKIi2m5U0QzSU__mz30aBsHJn0arA34mDhAICZvT6hwQvPCtsKkFt_1Z8Q9p844WBv1iBXAahod2jdvr79X9CEnhigybICjtvxYWEiSp8shHYW9jTO_MwVh9w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNjk7Vh2QUxJsvl5bl-xKybLnvmZDWBZtL-wc1q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlhOFb9DxrCSE0SDD-tNMVhBlWAgiVVDHQBGO7uzcBRwAZwd5c_AWHnoXOvWS10OmpdP1UVCv9JK8FtdRxq1AOjpAW_IBNgEsM3E31P5CiTjap9GYtdTbZaIn5Zx0FcAx20qmdMQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPtQ2RbZfNqwbvJ72XDV0dsOVicJTI8p-a16yNr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwYC_HAj09PLdgD5QYra9sIMZmiPdvISUyqryUKbbp22YIJeLeQjfJU2b8vHiabPkeiWqCzpP_A7icJ5ET41iFj2H4cfjbjgC1EI2s6QE4lLv-6TD65gdu35qBHmIJ8DkSU1foV2k6MqCR5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMt1CQVWG4NAkcvD0Pfz-5iJU01xknx5n3XlPpQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyd-bawa1oelbKClXOUPW-sWyfWPsOWSImA1Vw5Qhdpxc5rSFq8EO570lQsda744SN_bJey6nEDrdJcmGY0aZg1dcxa2XeRg3dN_rfD-XKBlo-0Qge61hROSgP4epojs_iDJm5cwEqrJs-z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwvVembst0MsGh689JjOhw3kWkCnEsq7-gSotjz_nIMuuOWSzpKFdJjHoMvexQCDyd4kK6xMFPw9m3rSXtARCI7tTylb7pDzS7-nEuqVAYBrQYWxSmFXqrd-XdGfHj753dlTyNYr4EDEor5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPJXR4eaqvGPJQhIizgEUCU7I-L4biSNKQImaQ5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyDq2LJICOW8djR_RRG0HKttPMYoQ-8sUMTQGffoy3pxkjWCg0txRjF2fM7bKfrYKhUjsx1LGAaWxKg9Y_XzA9viS0_bJf0kj1OKaOF-TofwGPfPArX75rkHi30ulbR9c-BIv6F=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzuM-ON9WCq8_cvHoncIFI6d85Kr_fZtYCCNuWL_GEdR62wAHcBwSJCZNhOWTbPUbKAqt--aP9J-g3XXnNl1gZYFCzp9KhEQE1hOrGKjt-nRWViovrrnCOhknwswi0tRObvVNDo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyGm2WpRqp9QgwrThhW2Iq7moBerFkdz92kU31rBAuEM557QLg6-CyT-zsi_qgN7B63-9sQiTnLfiWy_wRAsYrSWNqE-bcHOid7ihSGaKVRZL2nksWK4xNv3E18osYHKKXqiwrq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwLHFf_8n2KxxeCgGPgnLSK5z501X-_lRz9o5HgX2ISHsWFwyeukYLD6zymbvnjrYDKFrLnB_6fDye0DWc75pLz1Bf2rkaNxiFXqARujnQJpR8YBfi6EaJHngTpvYvM0PgqMEM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzRg9ZmaAxN0zlScOPOt3ZpG6Kt9m9i21N6sEH-QYzfmph0jLXYwvCWVrY61mip3LXa9cPLRtKYMGJmbIp0H99HcqRwUzGoZjqYL6c_0E3Tr1TDkpfgHmZa30M9TfJoYh7Hsv4dcs6f4xM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzN3GPlcYxsKQsSUlsW-COBelU_l69_Klm2IqAh7xz16sImbDwPr2AW8Tm8_3CT6-mf2x0ks3k0sSU7E0lXtfPNag8x3wbVpek-A8UO0BheYjYIyYe3zWk__ZpvYa7pTtyivzg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNuWvO5CuvkUhwjdNAVuofFxQsMen9NlZrPQlxm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSywPw5o55xm-weZWcJqzULy8wEkrI1gNIX6N6NZOeyVMKaoLqhsej2c9XE3m6ah3V2Hd44i1cIOh-JVbdyj26ZQ34QKKPVEfH59OrwdwEbWh4mG5DMwM5Ey5klKOsSY-QfV4Tkvwg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxoOYF2hjgL02LtPdBCDjp5xmjK0JVgrFt7_vueD8RIh2-T4GBv5iE_EN1cpNbv45gv_RTaL6aKgX6a1kz6rggAfxuQBcaJzpQUMU6EriRAbqHXOxKRMTficI6YYKYdTdBEMA13TL1p7yge=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6W5pjQUb9cqQGi5HKcHu7vjby9NXYWj7Oc1UuCPiRVsn5LRYKW9wYZVMcfI4nYSQvL3iW1IkkyiZPER1vTVzj1P3sIcMQXGHMTOyXf00AYzOTGWWFHD7TnaFmWiJ_CJHEZ2EJnQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8aMR5txcE1WQ34KDUgKbczjJLzkal5GUcCU7M2JNxGiwes4QRFKLMp6ePAW0AfLLCy2-Cvm6CGfKFCSzh7E3BUcNu6SkCOIxsvLFSFvBGg60OiGH6f8yjhs1B6AZg1BP-h1cG76pumsrl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM_5J8NwPsefGiHkqoJWKCDX3MOtQQ3tSAv_pch=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwKkwKVncQRHDfyfpmwgta_2rTyjWUz58j9_LJ6aKIdhWa3daPYD7WvuUivwAulJOGPKNFaIqRMdBdBd_vwL-aD46p8_avFCjJn5sJ1SpwqRie7Ot_QG4M2D35f4yLprtReEWA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz0t57hdKkKALN1lE5xViAPs-0x_iYlG1vYr4f6VNJt_d-D9RGvYe4NPaufm8vYNPx9koNnH_ONgMk_olVAy85drK3fQ--e2YbkXRSm7DlxXYuBdtL3y8xpAnWpPdrqt5bXGWuC8Ub6oa6p=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM2eGuMr1FaYFm5yWlMFQKF6KgF-AXtSX31u_FT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzsCXDBWsquU6B0rla1JfakSnwNVIaWLFmgwaEz3mr90Uuz_kHa5CD8lHkcMSKwLUslWkvAOTDGoqf2YpYjU5RufsZrIrHWZLh4FIZa6921sO9qmXM3iOeWZ2xjGJNKeSyi2YKTSdMuTKty=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUnIh9r0l8bq_7RoZ9rqQ-8LuQZacC1iE7MlL8PKbxGmi-Um4kyrSLnqpnKVhKU8_XPb6upEk5_IfH2xKSzi7eNqcM98W8rEQU6ja-FoomgMVt_ZP60iBlS4stRoKIDtbaYM2hHg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMv2S8A0KtovnaHePT0Y78dEYMRXyspvUoWaHdX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNZnnDL5v0DLqrZYI-SYyX00H861xaD8W_pnBYl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3jbLTGHtel6vlap_-Z_KhCtfUVaqLTghhtM3YqLQA4Pb_2xZ-tDefiyHClfgZCgEvPiL-g9VqOIcRGMvcmY2Es0fMO8B8ehMCDlVReuZ1WMH9LGDLcZ4y2ox5XeXB60tEZ9AJ41kqRM24=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPGJ8s5LzwdlNoIMpCLyN0N37A1TBcDEu6eeKTh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwD9DpO7ww8_z5DMuSTknLwPZFwKPCknzlH8sNbJXfQ7oQalSCNVas6Og3a0A1YpzFj80ZHHpsScp95QP0UArEW8lc7MROd9vS8cK0DMcZgZwijcShxMMm1gPQOna86iQDorRb-6-Uo5Uwr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNGSRTuV9zIJXwWZ--kpk_u9OKQUJDcaE_iKUmO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx1X5gVA-maW2BL2F0DyNsqXml5uvEMeSvIPgDmiVPZbjdzvDuYmLyeNenZDw8oXoJ4hKRNf-LxhvM7rDOhmCtCdW8sAQm4myApdXk829qcZHjEL0Ld1ASgC1gKyGjZyQxcElRjKQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN0dUjwcnTHOqLWp8DEHbIJRRL0ZZVLuHr7TxPL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw9j-ECM1TeXJir9H4J4uHLcMhkumMH3_5XnFnMA3J-TvumR2_RsRgEPhcMvrw4sYyb57FkysvtVXFTkao41nJR9wOq1NMXYSmxJlPRAYG3w5PnIvaYfHvmgw76ROssR1wox7CmTFahNilK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP0bE0ew2Ons3y0bO-2sZejDfzhZNo1DgfpyAUU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMtd3Q13cOMHBDQoT3EqqsHcUd6zwIiggPpZ3Q5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy5eZV2QArVNxxXpx_k5VId7oCfqFceNgbl7bKIdadWus2yR0uCLXGT2vEKx6F4oiHUF73yaoO0ocN5NYXr-vyliFDbqkRw1s_BA596QIqubSY66zpYJTzUDDKS5rYhUR90TIyTa_s86xyh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyk4yUvP2mYsbsvRj4fBZX8QspAgrtfjZBueR765mkb7GXed5IPprbZYs16vdCwRAcLkR-3Ivmunh0SjkbVpsaIA6zblC2s-pZrwXCY0C2fw7tba97KoLreA3pdrKqd-4Q7azSE1o_4n6kt=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Sonya K",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Thank you to the entire team at Shark Dental.\nMy husband had 11 ceramic onlay and whitening,  I had an extensive clean  descale, whitening and 1 ceramic onlay.\nDr Anh, Thơ  and the assistants were extremely professional, kind, and informative about the procedures.\nThe clinic is spotless clean, sterile and comfortable.\nI highly recommend the clinic\nIf we ever need further Dental treatment we will travel from Australia again.\nThank you all so much."
+    },
+    {
+      "author": "Dave Kelly",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Came here for major onlay work for my top teeth. I needed 11 onlays attached and bottom teeth whitened to match color. The staff here Dr Anh, tho and assistant phuong were amazing always helpful explain everything and careful of any pain or otherwise. I would recommend anyone wanting dental work to come to Shark dental.\nNumber 1 in Saigon."
+    },
+    {
+      "author": "Steve Horton",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Mistakenly reviewed the wrong branch before - I can't begin to express how happy I was with Shark Dental service and the results that they achieved were amazing. Great communication from the start and throughout the procedure. Above and beyond on the care side, absolutely faultless. Results are in the pictures, after spending most of my life with wonky, yellow teeth - i now have something to smile about. I cant recommend these enough."
+    },
+    {
+      "author": "Phạm Trần Cao Minh Trí",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Nhan vien chuyên nghiệp, sale nhiệt tinh, sẽ còn ghé tiếp"
+    },
+    {
+      "author": "Carmengayle Menzies",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "My 2nd visit —bridges,veneers,partial &cleaning. The staff is very accommodating, dentists are extremely professional…I took all their advice & more am  than satisfied with their honoring the warranty and work ..I couldn’t be more satisfied..  AND. No pain"
+    },
+    {
+      "author": "thúy thanh",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Trải nghiệm tuyệt vời, nhân viên sale tư vấn nhiệt tình vui vẻ than thiên, KTV chuyên nghiệp"
+    },
+    {
+      "author": "Truong Diem Quynh",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Trám xong như chưa từng có vết sâu nào luôn 😳 nhân viên bác sĩ nhiệt tình lắm ạ …"
+    },
+    {
+      "author": "Vy Lương",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Dịch vụ tốt, nhiệt tình, giá cả hợp lí"
+    },
+    {
+      "author": "Trúc Phạm",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Nha khoa sạch sẽ , phòng vật tư hiện đại, chuyên viên tư vấn nhiệt tình, bác sĩ có tâm"
+    },
+    {
+      "author": "Nhật Hùng",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Dịch vụ rất tốt , nhân viên và kỹ thuật viên rất chuyên nghiệp và chu đáo, giá hợp lý với chất lượng dịch vụ,,,, 👍 …"
+    }
+  ]
+}

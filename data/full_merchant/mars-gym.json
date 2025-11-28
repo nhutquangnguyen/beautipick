@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Mars+Gym/data=!4m7!3m6!1s0x31752f4721b04c91:0x29756b7b0a1ac802!8m2!3d10.7592369!4d106.6850115!16s%2Fg%2F11h32p81mn!19sChIJkUywIUcvdTERAsgaCntrdSk?authuser=0&hl=en&rclk=1",
+  "name": "Mars Gym",
+  "address": "385 D1- D2 Nguyễn Trãi Phường Cầu Ông Lãnh, cũ, Phường Nguyễn Cư Trinh, Quận 1, Thành phố Hồ Chí Minh 71014, Vietnam",
+  "rating": 4.6,
+  "total_reviews": 93,
+  "phone": "+84 907 736 678",
+  "website": null,
+  "category": "Gym",
+  "hours": "Closed · Opens 5:30 AM Fri",
+  "coordinates": {
+    "latitude": 10.7592369,
+    "longitude": 106.6850115
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwbbBeS_JP9EvN6-ywtEltRCJalgFZeacjfd3KOLUuSPCqAc8ISz-Kv4By9iO9giQ-JHfkBaB25DGBRdOl4lXIGWWKXFEkuPAOZiHIhjDXJYZ8CfRfgBoSdU-aS_0-Uf-VfsKo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwhwl-0n6Jf7smnL8YCtv7zAO304SApMgZ2qUOTaCPpYgJQwV_0cAsCVJl9jnBtp2HQlGgKhH_W-m4qADg9F912mVVCF_eAuzavpF5uapqQ6yMVS07XBxbpJkU4kLzpvaBbw-2-2g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw-upA7U9ltQt_JhWAL5ipyf9wfIhhvucO_xcR2FX_MOqOPooZ7tDAIwKFCq4oSIOuGcR5ZytUNjr02qAaWSPWCbwVrWkRyqN1eM4Ywkag56q0QqVm0zdZTXyG244LjooJoxyfPXw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxmtYxsVmWNK9_o13TtdtQaTPmcpYr2cOWyInzb9DOCwoEjMM8xxtbOTfTmE3uNwmYVnAlN5rxKpeifcY1U1dFoyQFNJ5hqtTtN2YrjTDoXMdLzGc8BCQLiom6WyDJZFyYRr_E=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxl8J7cyjXNBYcBFnRxZlQVaODRqiROtTYFD-IN3eW8IoPnYWeuw-HCW2tjiDXy_QRyVjdZKI2XY0BwdkiVgRZLSQYMmuVt_1j0wydlM0DR23YB5qtNIHsK0KBgMTLb2zyMID5YK24DYuny=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzOdQLJZzSlir2Wx6gAeTxCfi8cMEL0cB3AcnAwg_gnbd88VcD2_poiw6ChiYuHE3735wT1adpEN7_WfHl0CmciqbqFeOXQb9zkYdvgW_DEOLp4daamvgkvGi_kxEwIJeCJgqBItA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyrdHkEBVMdmsqe3FCz3swwAqct-z9f3Utm2ZumCqiduT_3FUxrZfiEkPSfPR1wLNxnfleMPiwIDHGFyuNEaVdTTVqpj90vArOw5rFambhaIBhYZ74q97Y0vzov0mvnRD1CF9Xb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwxe04ziwWl3wGSb6PJ02XmMX6bSI0S_-w8I-6qJNwpv3dGEOxqpySaboMAE6RnOnqRmWoMJebjPUjnWPjz3oDFIkLJMbVYw_VpE9f82pvWuUN3_XO2S4GUk79zhlb2k7uj8aea=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSywp55YMdgSbrbCIftsJHukcnVwZTG4_gss-TUzhWya9r6GraJPoGO8O4PQz8XktJa9HEeRer3RS1lTy4CXcVGNhVLWmUI4WOlw4HVJmteDGnOrxez549mVAJU-NxqMyD-4b_my=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxILfYAOpXUpU__FsGHnZA8GeCsse4twsw6QFfjCMUXIhRlB_c10p9Xl-mJqxZuu8ztCby0mgep9LUXRtESPZ4IkVAVActEvyLjHhGsmaDh22C1c7ccip8VySpZ_govHuGVDKKd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzn0xvUXriTtAAV5lrgrKseS2Md51jniaj7MWzGTLpo0MBLlypcTCQ3-9qF0rSmc1GIL9rSHFdjRbHsoNeJNQaiYreyy8YLJXfU-56PsBpejFkmXpzOEKykw5gZ4yRYpq4qCnreOl1UdSqj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxXdaLiYgBVsTzcBUw5DqU5PTsOVqTTP6QYWG1TMrqzVj_ztW-KA6gRr7kLg1WhcihPEusIEFa0BO47Q8emDalzKMDWjLzqk8jGO1pBpKLVwnp-mAVZXkUnLbkduuCXXBWEwh83=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyRrExlg3PYdBKrpa-cuyIcK4r6qHg9kbUV3RLkGxAS7B3NnDQ0XPPDwt-eZ92RtQRRW_mLANnB9dC7p6IiPeU3citV5ArqUldXlf_TQG2tRvFErKluH0cgXLVKHS3OCuKTDKxq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2_5Y2AcP2iJVKH5KkryES4ZcDA-wkd5S2KIJbyofyNLUD9AKnbsgAR57MTvC9Q56x1omCGDowu-rTzO-49qFUP0UOxzWhewjT4pLZGPclW0HnnLsgkHf5vWnsQyZuF2WuzTpsDQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyO5lAOGdt-mgN9pXWDQpVc7ibzBeYpW4tZgNKeqCR6zSzEDa4L9J5PdjqrlmWljX6xs7XPs4HKaBk-fIfWqiM59lpEHJjfWF0ZdOiEomw982WL85yU8paRnyFGRtC0shCy7trR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyug4wgBT3J09626MAPc2-TAu0zluQM6PFAgmaYD6M_scv7jNJaccuf1PWikmOR7yP1Sy-PvYyCFOlZb9cr46QrYVjHhDC96YrGLHaBWsGEGAxMUM82GAiqHlZD-aB6UYnxP4pm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlFL_xtceimASVgrqQ83OBHKW3Pn8754pqlds6IRU7fSd9jKhqJNtTCRINyfNAAvYp51HvJuKaUAHfVofU69MSFKbA45LSNPtIXkXLouQeX0o6GbAGin-0Hn_WD7o8EshltbZqew=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxj-USUZtOHtHCU9QFnUij9l1gSFhcQHwR6f3ctNZLmeGOE0zYfwIJFAzVuViJp3uEYsR-Fw8FxvObBu52MGe8c-Y4AgjFqC0uj3Yj_Wmf3kBWYBE5Ak4RuDFM71TFNgsxBoj3P=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxWoeCZuyoMpdeLHkJX0zWpSuz0DyPUQwfxNZ3CHNnOWfHq_gSxwN3XBT_Pax3jTLp9JgJiUpDDVrovfVsm0oj0pHO4xAFEQbRruyfkXsrxua_mWgJVZ2QEVZnw-1O1qf1z4xuAQw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzKnwujR_XajWgE9DQe90LLcluJZA6yBDUEXBAEzomznJKNoIGZwTjPeN7708rs9ArZ-3B3MHezYb2v05wTmSBu1BqtP6uNFXbXkBvuMjni8el8mKv5TZW1X3MCmv9iKs1SxlIX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSza9ZF43QrmbIOqk2zUQamZ81mubdNmy1LdeyIJGyYiCG_zpL0AHrcO2tOjo4j_OeBG7Eopk09Mj_U9h-WiqAwv3fb8SUUnFU44nyzE3OEvs1K6grkXdf_YT56YZmcmIse78x4r=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9zUdqMq_4dR1MiCilQ17SaGhkO5PxYCZRwRiIGD8rjxPi-mIfxkgIz5Xshax5RM75nYDJUFbnGLmFBkQLCXaDEm9LBg29eoV1rE8-_u7FSsrTErDLzrt2tSRmEb5uhfI-H-k=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwf6FgRE19UOo-ulw0ziNu55sr9IIllH50ONPxQo0nkTzC4hJQJW_aiVSF3PzUyb7U8ukoKYfvFHTmWriVAr8poUWSxsVVWJrwCpLZe7ZD-nJDXOAG9l4PPSIZhaSfn6FxSBkL5jBW7Dfcu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwFz9wRIgAn8WYTd9If2YnNWHSSovsFS5ChyldcmuNItamuNnJBaBk6hykTgLer0JW1_GQlffSav5DmEg1rZPXPxYa2N708dsdPh53oAsY4GTuYeUp5zX8grgaxI4PPPA12aQu_Pg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy8y-gRoqjKRmpS5IUHwqPWrSr3CPVO2sEJsk5tGwx2vzLTkixCxwasveGOW3ya76_gSWnrTQmlDzFJ3WGmRns8tlGPjQCbiyp0p1iWMfJydB4xZToNHmY-k1eRxYs2QzicteQxRA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx59a8EOwurqgIkvrcNJuW-yLT3qu_uQuhVEzBOUnYkXsdq_CClutZgIBPBV67aK5RlUuC5JNHOQBVhkRxqArNTUn_Z6s-3IRBL0Pl7AO_AtHevu7OxinaYwC4lMc1Za7LsfpOzFw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw_ueYJesoV-VuIdDYi-PBVxi_U4XhVucE_u5cjLiwY8DJ164JYkLvgAf835K2kJM3R5EOsrPYvmRGWJiVVimEXMgRaMV4sVjubGVaxgO1Vbw1N4v8dL-QfjZeKB8nlH1_ccHjVmw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzsLc012yptlzQkKmIFFiCth3K-Yxub-YNlx-rU49xuhrLx0P9FjdnWW5sDzVd12gZbW7NvrFrJdQwMe1clb5BhFeVxeSWVBPhcA4KfEvZ6seN8XC-5EV0jVHf1mSR-qP6NT7cd0w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyY13565OYb6rY2xGZU-hN4HYpuTV5b97dB70pPNXRHqX5Est49n4o6X-HmG7XvOBchZ0nQjNsViBKLQKjN01wesmUxICgNapsHRfnHdu2cE1Zl9CkQimQwUTeoIc0eGNyAdT13=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxxVu0iCj9D9s8WTnGq5XsqQuxaT1KsuKoZIwxNkuUHi8y_MWVXo0cYVxBaczTbzrCD14yFU0k8AIFT3cvQ5p-qjMrfeBdCu4SMtHpneGFDwJfIiNIBVK-Z1q0cmrWEUVZatGIDfAcaLOM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwZf4vG_Yp1THv730zO4i6582eNuftTqZcCHzlS-kWwQTtJw4d15Bwe1Lws44B7vKs08sCeUJuKSODS5IxQl1ss60OyrxxppFJXxVbBfyS_Qezg6ikyqrftDmJq4ASIfsxQWjSt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_Twx66jMUqle-cK1y7cVe5SqEHUbYpLFbT-kP621vIvkmtO-IrC0XOa9UdLqnnthd0ZII61broLS2U1mEp5tazcAXLzx3YW5PTwt3yMMtZqOr1phPw4FgPx_1rHPYQH93QDWzlw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw97j8QtDxIo5hcoXifoyh4JljgAT2zLOLp4MVCrL20VO0VZi5yGfcSuzHLSmYc7SfL4J29V8iQ-JNwbVnhqb4KWvSi37UqR2tv8m7_UGqkAPGlEaR051U2Be5qCtLodLHn8TRPYQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwulNdsl0wQ8o0iXnxo3rcdoU7YD2qXcrr5y8nrJ8v_KysghY5w2LaScntUErUMeFW6xfbDSIOGFBlXA-pOzzb7qo7VQzvfZZfG2PDJD6-gaTQkteRNDjYZmPlgape2NqOdC-po=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwac0G3g02Jd2xWh60Z0sV804BAXfSsp4x-GAd9QDNcAziPztn8SiWnr09T2D61foN3nEMSabREMVfcRF-RS476xEgCW-DbSEE_MKpI39GClLl2CaIE7x5bnVPMrxKaZKYxyfU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwX27rXDSg9rDEwGMgun5EPXYQ9uQ-rgCWQf5HqOaVkhMhsesKqtoATpKJeWq9opN1xZjjbTkHvHLOWgOueGNZnTtO5SlSHHGX1QTef6rw9lwJI-ztpzc7bIC5zfI0m7CAtfJgNuQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyp4IGl6v8r9CMxiumLkntO_pQnZTRaHR76c2wkCoHXbiJthPu7tSeZ_8QxQyRM2YkuTyrWviRKjz4JT3X_h9hZLA1hhHkDC0x7q8tpnCPuABtQO7Tf-rK2sE_eoqRAQSvXnFIb_w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZLcFUJ_9z8249A7_407RivDcuYhcEUUETb6BbNLWh_rrllByAmy8qnsCPVb5GLmq5--FzQ-gWENRvW1JGR9hkfJW55YlfpPxRUfjiyHJZ5jRVhAJBUB2vAMwFSjW7Iw6JBDU5_g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzpEkCV9j1-d6HSfOV_aY4As5be3XlzZhWCUDsTdIqniH0eh2IpBb5UFL6x-Pak7QFulUgA3tVX5VDn5sVB_vOr7wdJC8SRxXlGslpGsKdCcYJN6OjTTJEFOMlDWrSJyKe3StMk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSybgyKEKg6d3iUePgFSzUuDgJh6gfogwC2XqwKSEziOT3VrPm0JZzPu7qbUgd4TlGHJ2hFyeF8oO79EYzUVYB50k15HTcF8PukFU374J6Fr2AKyf7vzL0lbHOHIgo1-vbXXJSmolQ=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "A Aa",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Cute receptionists"
+    },
+    {
+      "author": "Tom Wallace",
+      "rating": 1,
+      "time": "6 days ago",
+      "text": "Visited here hoping to join a local gym.\n\nDisappointed to do a tour and find out that the impressive sauna area is only open for a few hours in the late afternoon, only 3 days a week. Very inconvenient and not a customer friendly business decision. Enough to make me change my mind about joining."
+    },
+    {
+      "author": "Billy Tran",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Good local gym. Equipement ok, good service, have sauna, no agressive sales."
+    },
+    {
+      "author": "Bahaa Maher",
+      "rating": 4,
+      "time": "2 months ago",
+      "text": "hello\ncan you share the monthly fee plz ?"
+    },
+    {
+      "author": "Nikita KREYDA",
+      "rating": 4,
+      "time": "3 months ago",
+      "text": "It's ok, the price is 250k for a day pass, not 150 as was stated in some reviews ( at least not anymore )"
+    },
+    {
+      "author": "Maui Fernando",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "The gym is nice, clean, and doesn't have the nasty, sweaty smell some gyms have. There are plenty of cardio machines that work out well for those like me that's working to shed off some weight. What I appreciate the most are the amenities that make it easier for the body to recover like the shower, sauna, and massage machine after a workout.\n\nStaff are nice and helpful even with a bit of the language barrier. I'm a foreigner and did not feel that I was not welcome. Everyone was just minding their own thing, which I like. There are also private areas for female gym goers  if you'd like that.\n\nYour money is worth enrolling here compared to other gyms in the area."
+    },
+    {
+      "author": "Phu Mai Hoang Thien",
+      "rating": 3,
+      "time": "4 months ago",
+      "text": "Giá phòng mình như thế nào vậy ạ?"
+    },
+    {
+      "author": "Hai van Tran thi",
+      "rating": 5,
+      "time": "5 months ago"
+    },
+    {
+      "author": "Jessica Nguyễn",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Mọi người ở đây rất dễ thương và nhiệt tình đồ ăn nước uống rất là ngon giá cả hợp lý Pt rất nhiệt huyết cơ sở vật chất quá okela"
+    },
+    {
+      "author": "Tâm Quyên Nguyễn Huỳnh",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "I’ve been going to this gym for a while and I’m really satisfied. The equipment is clean, modern, and there’s plenty of space to work out without feeling crowded. The staff are friendly and supportive, which makes the experience even better. What I really love is the spa area on the 5th and 6th floors, along with separate male and female sauna rooms—super relaxing after a workout. They also offer free towels and drinking water, which is very convenient. Overall, it’s a top-notch gym that I’d highly recommend!"
+    }
+  ]
+}

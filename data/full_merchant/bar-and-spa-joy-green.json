@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/Bar+and+spa+Joy+Green/data=!4m7!3m6!1s0x31752fb97dbc64b9:0x99d260a4f9e25127!8m2!3d10.772016!4d106.6940038!16s%2Fg%2F11k55bqy88!19sChIJuWS8fbkvdTERJ1Hi-aRg0pk?authuser=0&hl=en&rclk=1",
+  "name": "Bar and spa Joy Green",
+  "address": "254B Lý Tự Trọng, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.5,
+  "total_reviews": 79,
+  "phone": "+84 832 305 537",
+  "website": null,
+  "category": "Massage spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.772016,
+    "longitude": 106.6940038
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipN0pxOy2mV-xPstGyZAWuC1QPAPVZbP6d73_Mbx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM7t1JwevVPXtL8jZgbisN1wjM0z9JuGxVcjtA9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOjnpLu2JbsZbFWYGrnptxRN3F1b0vV9AKymCCX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzDoLe7PTauDV821DE2Vz5W03D39wwlEleVsBM3xYli8jMOnpe5P2yvRjFZMnDVOLwG-y3A6ua1mlt9_7jKddtFV_tqYuSG1wVRZFBRr2Y_P5hVwugWTX5fmZaFm_8sTN3Q9n2T=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxp_T02MAK9Md8JvZOE--WG98iC3aofUxCp2Og2-2kS02YbiwYSw3MuahX6enQmMENkIye1e42cnX2PSplkX82RVlHRv3CrzR0i_59ub62x7ZquPmPbfDr7a2DuBjmKgXI3G9EM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMwmgldVsuSd9ZxuvTS0QLeVBnd1GlYJxC9WJW6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPhOfXZKRypJlEreWlvn1q_s23IF6iv6QYPH4bl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOKUyzRQUuaWBt5s2CPQERtFDblNqWRh3T4njmH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUzGMS06txgDbSMBk7cOTYKsWLRbSJdH_9DxbVwRt3BuPpLW05kAp3VhojiTJLaM2kep2ONUuW8WCGEsgp3mF57VQijiDBJwTIAuyXt-UMDnCWhwp8CWCSKt8dIwHj7PQCTaYW4Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNQU2ChPb56oMriLgfCPopZFkcMYr6LrE1Zw3H_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMO1GzjxKVvsHpSrdhzuSNmsXOR6b4J6g-I8rVK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzKcRIRf6aUY15JxECUPvF28xdEA421ehdV_gjsVDtZw3zuzlFacUvIxGX4ZxwByMggen5NC9pJ2Gwm5_saOmDTVPxrpAQQ06sMVDBLCAFXk6v2FAWbkbsZ30eTa6XIblSJjRZP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyKG1_17bhPxjCDOufr1xjmksMZCGB15Vs-9yfRSHRoe3NMt4nJ4CesgotRCHxiL6d-UbozeXjEN-Ydx8FH9rr9zxdYHqFVHor92ABUX5bGOKm6x-WMku4XPmUQU2T-eK5ZNjo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwHrZMoo5OStelliiDSIOFhbB0Pgghl47NymF4UnowV3R34rq8Sdh9zlkEfYYeLhour0Dd6W_3VW5QMWELt0n-eAkEg-UjkAcTyEcoWkyiDRF023vzltOuUc_Zb3PMrGnNmrr9ChQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwq1Q9210cuVS9LWC8UBQmpyCC93B7ar0yCnBDBCnoVoTHb0JVUjmTW6NIZ8xRMWimarXttxbC8A26DE1bhxdEtqbUrh0p2fAfdVre8uhr00Maz-VscB7XJS1t9lsvoeAjwwYgSmQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzTbIYZU7DitzpiEuUAq2h5peekYtvW6ygiZrLgHZ7Zti4vBliwaeMd3sSFxALI4CJSXACRC4W1acFfMed64RX5eVCSG6HO_dpkHFCkHU9_Kghr__C_NFJVMg4krW1miIirJGK4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP1o_6iWGID4t09FrAdWUcJrrmzQCBWJaEEqf2q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOVBl2pnn2EtqGdFInu15EQ6Yy_0FCtrwQljtxk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxwOO9rN960q0tlqsYAy9VvD6IMpstq6oEeGwYd0vbdVu44TPDazf8Mvjdz2joOl6EbGnb8KSjWQ0Q943IyMKaUwaCuZYTRPWKgB4__XGxWW3_T_4rB2IzgjbqZKV7_lEVunzhG6w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN-gipe_2ZDvj0gGUb_Wcw0TKDPoH8YqUXBLGYu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMjGtUyWo5gnFca-EGkF8HXCj9p0VhLchUf9eBP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNT5YMrI2Q62AFRXsXmUuh3CU0KxNLEb-WMojI-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzTblJ7uA49u9pWCWA948GCM0PaoE_15m4tOu---9UJ_HWY4vPkX-c89JwmXZIYoJSnMJ5-02STWFW_D1Cq4g-HWYI9iwj6lxrDufI98EhIL04Tsi_D_L-eGO7Jc-PEhka5Xl5dOw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPc9Ehq598jf8GpsxtGw_sQ0OkuN3k9S6x-7v62=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNA6cDE28Q6PF4j5pPoDBWgG7Pto9yFOGtiEUV1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP8ymL1g7KEYWxLDSz3tPw5BLy17VFHDbBHtygS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxj1FBaYeh6B5yyYD04Pxd2fL9GHe8ce86muLTaYDvCPBUrllW0VYsk0lkiFJ4LZyjuyAALf2RZpW6h5ibeAC5CftpyFVgg5g_5Qg322S_ZWxgtlUR2IG8RLEdcVQlruaqyoOFQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVMMhPX8VbcagrdtqBsHVXgOjA1ox3Bhi64ROtDg_VmNHUJHhVii885bkgtTgnZPHtYb9Fc31UlbsvuwooGT5HmYKYaYdEqNqOvqiOP-rD3u4gcb8jcJkHeEv95piTCL9Tv2KL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMYBF5IorzYoc22tK0e01_SNlgNM1wbFTpCP3sG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNGvnH9RfVfltSC0KuxjjkAy06JFLCNQZL9e6o2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNmP3EkZ8y-w3pwsimH6uPIjLevbwaDnZ9c-zHG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwOvL2nq4ZXiED1t1d6U1BP9_0hKe2JBM33KowEdpfPPSFBdyCsIDc1QA6ehmi7UKNeBcvg7LqSv4N6gFHFd7webupZo50RbhZG9oXC4KKVYWRj514o2_7RPmShcDwJh5eGee-vhw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzY5QvLdIop06A93Ms6StDntzbGOQ966K-OuFCO3yAlN-vZqOC09mXqVa3T711-333G2jcqgI-CpDks5Jzgwq1vAODEomRvmwfTCIhyBCMZ1qJXQawUqdpN1o6f5hZjTak2I_YfwA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8KpJMrqJjNRlaVCFagv4_He1U-oSUDpQb1NtXLu-EV-uz3HTiYKrdwuIvaS6rDsKHonSVKFzpAPUSbol49BHEJJe3yT70N3xywbapKjFUBpqQWyAC0joWvKdPKvA0n6ls9Yi-cw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxyUEEgbHj_VMDSd6cXsXB32v5C7Ud9wq2-hN0kNAxZcqy6k-j57sKPynRo2Z6TepKLxJ_bPHpzUdQZpDOx7ls-C4WLo5I--2qUM3mFssep80ZANY5K6FULr6XjOqDMQQ5K6WuMog=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz4gZ-sgDjA6kwuWHyRXeLHXI8vTzoDfacPvkvteNsFP1Sea-pkXQZqGVIMYYrtB6XIyl4Z7skfBghfkAGpTi8Z-_xc-2fM6nCgyqYUhMtyQw9c1u0_A6AuxTbKxWBfpibaxbg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMccXoLqrXQj4E3B0QVpdt-qayHOB7PwCbLxbNr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPHEBNiUrx2nzcgGkVZZZXMNOwjAELGAgJql_2y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOVVUvoMVh3bROPjiyCJneaSHN35vDJML9VVvka=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN1lnMGTSJYYaGMch_ttLkkHd_gnPoB0VtbEj5n=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Na Miee",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "So nice"
+    },
+    {
+      "author": "Vy Nguyễn",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Hữu Vàng Triệu",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "giá cả hợp lý nhân viên vui vẻ , đặc biệt quản lý rất nhiệt tình."
+    },
+    {
+      "author": "אור דן",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "🤌🏻🤌🏻🤌🏻 …"
+    },
+    {
+      "author": "Robin Pan",
+      "rating": 1,
+      "time": "4 months ago",
+      "text": "The owner is very friendly and welcoming — that’s the one thing I truly appreciated. Unfortunately, the massage itself was very disappointing. I had requested a hot stone massage, but what I got felt more like a light “piano” massage. Out of the 90 minutes, around 20–30 minutes were spent with just one hand massaging my head — it felt lazy and unprofessional.\n\nJust a day before, I had an amazing massage at the place right beside this one. It was 550k for a hotstone massage and 250k for foot massage total of 800k, and I was so satisfied I gave a 100k tip. This experience didn’t even come close. I only paid the bill out of respect for the owner — otherwise, I would’ve left feeling completely dissatisfied with the service.\n\nThe owner is lovely, and I hope the service improves to match the hospitality."
+    },
+    {
+      "author": "Ny Eo",
+      "rating": 5,
+      "time": "4 months ago"
+    },
+    {
+      "author": "Athan Chou -",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "I think this is really a place you should come, lovely space and enthusiastic, friendly staff, we had a lot of funny conversations, reasonable prices I guarantee that, this will be the place I will come back to when I come back from China, see you again my dear friends.🌹 …"
+    },
+    {
+      "author": "Johnny Christo",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Friendly girls 😈 …"
+    },
+    {
+      "author": "Do Tran Anh",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Dưới đây là **100 từ/cụm từ khen ngợi quán bar** ngắn gọn, sinh động (phù hợp viết review, check-in hoặc quảng cáo):\n\n---\n\n1. **\"Chill\" đỉnh cao**\n2. **Không gian \"sống ảo\" triệu like**\n3. **Cocktail nghệ thuật**\n4. **Nhạc chất, vibe \"cực đã\"**\n5. **Bartender tài năng**\n6. **View ngắm trời đêm tuyệt mỹ**\n7. **Đồ uống mix chuẩn vị**\n8. **Phong cách phục vụ nhiệt tình**\n9. **Decor độc lạ, sáng tạo**\n10. **Ghế ngồi siêu êm**\n\n11. **Hương vị khó quên**\n12. **Quán \"hidden gem\" đáng trải nghiệm**\n13. **Ánh sáng nghệ thuật**\n14. **Không khí sôi động nhưng không ồn**\n15. **Nguyên liệu cao cấp**\n16. **Giá cả hợp lý**\n17. **Quầy bar \"chất lừ\"**\n18. **Khu vực outdoor lãng mạn**\n19. **Menu sáng tạo, đậm cá tính**\n20. **Loa âm thanh \"xịn sò\"**\n\n21. **Phù hợp hẹn hò**\n22. **Đồ ăn vặt \"đỉnh của chóp\"**\n23. **Quán mở khuya**\n24. **Signature drink độc quyền**\n25. **Không gian retro hoài cổ**\n26. **Toilet sạch sẽ thơm tho**\n27. **Quán ấm cúng như ở nhà**\n28. **Nhân viên thân thiện**\n29. **Bia craft hảo hạng**\n30. **Góc riêng tư tuyệt vời**\n\n31. **Quán có view sông/rừng/biển**\n32. **Đèn LED bắt mắt**\n33. **Trình diễn pha chế đẹp mắt**\n34. **Không khí quốc tế**\n35. **Đồ uống trình bày như tác phẩm nghệ thuật**\n36. **Quán \"có gu\"**\n37. **Nơi lý tưởng để thư giãn**\n38. **Hương thơm dễ chịu**\n39. **Ly tách độc đáo**\n40. **Quán không khói thuốc**\n\n41. **Set combo giá tốt**\n42. **Điểm đến của dân sành điệu**\n43. **Không gian xanh mát**\n44. **Nhạc acoustic du dương**\n45. **Quầy bar dài \"chất phát ngất\"**\n46. **Phong cách châu Âu sang trọng**\n47. **Thực đơn rõ nguồn gốc**\n48. **Quán tích hợp nhiều phong cách**\n49. **Chỗ ngồi view đẹp nhất phố**"
+    },
+    {
+      "author": "Dare Wake",
+      "rating": 1,
+      "time": "7 months ago",
+      "text": "You can see why no one has reviewed this place for a while. I had no drinks and paid 7 million dong."
+    }
+  ]
+}

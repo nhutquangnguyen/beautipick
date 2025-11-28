@@ -1,0 +1,109 @@
+{
+  "url": "https://www.google.com/maps/place/Trixie%27s+Studio/data=!4m7!3m6!1s0x31752f001861527b:0xc4792b8e548b7079!8m2!3d10.7727715!4d106.6808986!16s%2Fg%2F11w9bf0y67!19sChIJe1JhGAAvdTEReXCLVI4recQ?authuser=0&hl=en&rclk=1",
+  "name": "Trixie's Studio",
+  "address": "27 Đường số 2, Cư xá Đô Thành, Quận 3, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 50,
+  "phone": "+84 934 089 790",
+  "website": null,
+  "category": "Make-up artist",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7727715,
+    "longitude": 106.6808986
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwFqkDsdwVG5pnMEnB-VTBpeEbvVjyie_qxk07IjT5_9gQTStDKcEHGZiucZ89KNzPBl_T70OJ3v_q9odtx-_AhhRpYunm_tTgJ9acxUBBuVaUjPgsryb10CnHcfwkp-6yYxNcuNo7ANww=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzZkO09TSeLS63MJEOawsCuatZESk4dyTL4t8-ieeskzd4E2Vnfe64ZP8pHuQ3hY8DMBFEDfpeK0Jo3-6tSgNKP4s2axJjhESnLmdn88OKgtQhjwbmkgnIQuIlt_Jkut-fiPb2_EA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx89ScEVeb2-d9HcBjumkZgObUj7dPLChK2VCah6bANbZ0rW17dSgII5qxGLYYB1qYQwCN32fqI7kJzKtLZIwm-7InPZq0TeHxRaNqGurRdgsjVG_Dm48t6Nn2kjD6mTjgII7GG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyf1CWPZa-NGeVmuK3olXTH7B0RVj8IDOsKN_UJSrIuwMk5ac5mXsnybzcsqP85KA0ZJsvu4giA64prEJ73rnKvlslhS_jdVPdj03NGV7kLI2Oq5O_PPtw770bozbgiFAicj8O_QO9cJyU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxcW9HBxa02hCvtF5Xr4IDnw-6jqkTmxtyVgJohF9DSLuYlfzcCDh_hQOq3K9R5Go9Lvt3EF7MILKh8bIUtMR1JU5-ZLxmap5ihHbTXdJvTyGfnp4s46saZuUxERgLmq_ZVYb-4-XM1Dh5K=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzcR8j-VZwte4_EVlQje_23ChgkZp_SVtqGy12oMPiQVVG9bSUfF_9WOUHm4TdS7D_2UsGQdN0-7Rm_ZTotxsiAHipsuBpLOmB3hyicv7Kb7pYJ5IRzne9JHtQMElk2zO5TUNWKc65fLt0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwfW4lw1esVfUSZMPX_1ba20ZnqQB9Pysj-Ul-XVn2Sc_Xtaxbcrs697YGrnw_ndQZuJlbAYzAUypCAz1frgDPjkHynrDp2gsS9_MknzHhS0bMJnhcKo1nD5Ad6LWdC6RtkZcp2qg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxU00Jn6ATVAghSWrvdvUNB3tVTkPzQfDuDu4kEPpTmWIjFlHU-ttExCbAY7D-zzfTXOTDNL3SB9PL7UbO_QzeWRuPkZQQKYTyrDzNtu9LUBZgOJ2MCIgmKBEMc62h1NH5tnegorlPb-twG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz9pL_-hv0Y9SrI-xYiSE1qZfkfHhHIpWYUPcOBkvp0KxCKi5Jo5fuNG-R5juRQnUos0moHbPBjbDcMmuyjVqAJV2OxabkbW9BoKwNRfovbAGbUKlqGJY1miNB9oDhvRndKjC4k=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyxNS32-3MBa7CXyljlsvMkN3Qm99bDvoPqxSyMIJQDvsZIoKVirR1HuRrxjWSJmEIBYwIPiKU_AfzpVtDEVNZNJFBkHnbf2cBIYzHELT310Ck7pZDKt992Ck6FJmpy8IoaUw-6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7pZKJGvr9hoFnoFDL23xNJibGbPudJhdm5ujpuRxUFCdLipxwRYjrjKcFBnGA7DrAqKHGBfMdS9ua15HIKEIUoV0gyVivSH6lZqcGoqBhWDfOTOUQF0UPVhRM5oGgGXbcYhd0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxm-xSmQ5ntLBDcTs61GxGPctcqN1vL_qz4HrtGTN-yyZ3lzwh6FkKQ0OkhYGiTYIpIv8VoB8ImTR9a_8ALJM6y8OS_VwjHRkiO9socVVYSZKgOxZMaBAS4upQASrLHFiAVFsrzxg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMCoxpKmGioz6Z8-L2zZChBTeEzgxLnsyGLOdiU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPyr1vvIljA68lsy1pLFdU5d3L5_VJC4xRR9LX2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxsCRes3ueH5d9xn2KltQWvXSwQcX2a3WDZlwE8A_QTqgRcNwqVoDktLLB8zRXF3hvfdopkzt15rS332NTq5bwwChasQz25COOhH_E86TVuHOIW3Q2HoqCuxbCvX7kgrGaTIF4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOK6TR4UDbMXloPe5ChUDl1c6duUHTvtvtGQ51x=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJMnUvX2D_Qun8s3TvI7wMawK7h1OUgtY-eJRZASaYy0WmBLDwPizCXf9E7-YFzPx8kVt9OX4YaTeHWcbvV5fvjcAHgpagJr__0Zgdn3oER8rmF5MQuRV1UzazWliXrsbQPuy3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxffj6GQCvGc8eSMgHsgvorceYAMttBlLpvepB86ynTAsNeydxlO1BFa7FefDSYaK13y_5WX1uMm0zZ9GirgySFFDeB3lycY7x3QSsV3cX4XSG-En1UDf7tD8EkZ6k-xoQbUKiVDQ0VoapJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwJObNobkqTTfL8JDaKjj8WfEutz3_OtE0NFw67j_5Yv3xluMpA5HKoUqPHQf38hheJxxoFFO0Q3TXAqAVxOLMTkBjgxOkzCf-FEG0jrPB1YQeZJa6r315Rs_mcjotiv-J89Lk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzGjezzg0Wxtc7cTVamMPR_yiaYHOa7ZGJG7iejrvp7RC-LqsSsphJO2gCSMWBE9mjS440xrzc6H92pkQO3uOmWHZypq1TAAmjz81YF6G6v3HjCvjC2dIYJOICDdTDfBIN2C44LN4JZfsM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyj2-eKqOfvtLmmMvdqtjcmyk1-YBjcsdkirJWZCeGNBT8WVpUX4zd_CffXZRAwlrl9E_cgN6F1GnG7iyhQp9a4s7SrRxiXAaaQi93JfrHTsZjDmy55qDdocG9w4zQgWRXAVSV1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPCGayrTUcrx0PGLIsqmvyey5y7eRgnEzKJy6o-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSybeSdEu2qNcPbrGDbetGb3Y4eeR89rMMtFrisG97P38qNF3RWh3lUYMPfEZkSKo5EvzkrVtwnpFVh2VNRmw0MKWRhE-_AM9vBif1NW5KHsiESc6IPBKFfHKuBFa8PF5kjNWE8d=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxR80lEoJvuYzUdlhXhuvIEbakOVGsAvzP-cSQqQsu0h3GQMrPC_977snVbf3E6fGZ4Vj2Nu4-oDgtKVHnmwDjK7mocRjSUOjuzj9Mz4W7q7wepNcN_vhzNVlBRd9HHPiTJCaUXF7tnMx8P=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwX09MQJzPbhp2MzHpMlqKVUuyybXdGzkZFFx7widmv0IL9K9TL9IrsJlbzkIcUoUeF7ea03Vulv3hnlLesnniwcKh8FMdSugdsp3zfl04K_vJgLpw-HYbf8I8gw95uvEbl4BGV0f0iz4Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwEUmG6UdWX0s07X55CNQKrmXuiFyCeZQATOkLrWJz31B82dIAT5J_YXDYqdKwrtf2PVPJzSG_aT4ixUipmyhIDktjlmj_8J0VRS8yv0DH6bw3qXexMc2ttDuLt1dFdn4vvYDB6OLd4-SI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx50LmLVrxT3teYl5bhEnhly2A05qfTlKudCIcsiCb74PM5KJYMy9nJ8id6DPxuaW71TlILDN0WfwqL-qHI-UpgIB24E-AOnzl3bGgy5uWk3MwmaqQqhJmg4Y7uubpB9ZYBRhC10f8DlMY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwaCE8K2EyuJi8D2ia4dIbcAYl45rdQrHf4WUEeRYmGGkkGFcBBK9FPASM_3Y-XhdOXtF188OaC1EAtEe0AQ28nJ_L4otwkrBvXszEnlc7wdozuQlnzkeT3DOBUFZIh6ztsWD1qSg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz2xXgCy2dIRcnI9awvTinNKF2RV-t56WLoGh4WrZT86vbTizwNy0KkUz5y1pMnpXmAy22fblkBIxkjHUh5S4saJzIze3lONlvbXWQpwrju7CMnMIB22BMz1_ogT3sHxttlJsk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwz2TouCjsnT-bcANsSmx8TijOGowFw55jznfCu1p_mY_6kFjCU5kp_q33D06zISP7jXA8s1aNb2wQH1U_yQyrPN4LKajIap1HFM-DASQRTrNDqbBva6vTMcEbQq87nZNV4-DIDmW_G0T3s=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Thai Thanh Phan Dinh",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Mình học makeup cá nhân với bé Linh Đan ở Trixie. Chuyên viên dthg với nhiệt tình, còn được hỗ trợ đồ makeup suốt khoá học với tặng quà nữa nhennn, recommend chỗ học makeup có tâm ở SG nạ 👩🏻‍🎨 …"
+    },
+    {
+      "author": "Ánh Trương Nhật",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Ỏ lớp học make up xịn vá ^^"
+    },
+    {
+      "author": "Huy Tr",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Mình rất hài lòng với dịch vụ của Trixie studio makeup này. Trang điểm đẹp, tự nhiên và hợp với khuôn mặt, đặc biệt là phong cách rất tinh tế và chuyên nghiệp. Nhân viên thân thiện, làm việc nhanh nhưng vẫn cẩn thận trong từng chi tiết. Không gian studio sạch sẽ, sáng sủa và tạo cảm giác thoải mái. Mình chắc chắn sẽ quay lại và giới thiệu cho bạn bè. 💄✨"
+    },
+    {
+      "author": "Phùng Tuyết Song",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Lớp học thiết kế 1-1 nên rất riêng tư và các giáo viên ai cũng nhiệt tình. Qua 7 buổi thật sự học được rất nhiều, makeup cơ bản daily hay đi tiệc đều áp dụng được. Đặc biệt là được trải nghiệm các sản phẩm makeup để tìm ra sản phẩm phù hợp với mình, vừa tiết kiệm vừa biết thêm nhiều sản phẩm hay. Nói chung là 10 điểm, rất đáng để trải nghiệm."
+    },
+    {
+      "author": "Thanh Như",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Quang is my love 💞\nThe course meets all your needs, with full tools and products for testing, enthusiastic experts, doing whatever you like. Just prepare yourself mentally to go …"
+    },
+    {
+      "author": "Hien Ngoc",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Thank you Quang for teaching very specifically and editing in detail. After only 3 lessons, I have already improved my skills, it looks clean and not at all rusty. Let's go to class, guys."
+    },
+    {
+      "author": "Y TAM NGUYEN",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "10 points"
+    },
+    {
+      "author": "Thảo Uyên Lê Trần",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "My teacher is very dedicated and devoted to her students. Her skills are top notch. The teaching assistants are also very enthusiastic. The learning environment is quite comfortable and friendly. I hope everyone will come and experience it!"
+    },
+    {
+      "author": "Tuong Vy Vo",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "I rarely leave reviews online, but Harry deserves it . His enthusiasm and his skills are seriously top-notch. Big respect for the energy and passion he brings every time!"
+    },
+    {
+      "author": "Evelyn Nguyễn",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "10 points\n10 points\n10 points"
+    }
+  ]
+}

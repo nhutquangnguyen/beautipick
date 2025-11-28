@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/Muse+Studio+%26+Nails/data=!4m7!3m6!1s0x31752f480d43e6f1:0x99b1b7998214154f!8m2!3d10.763799!4d106.7000777!16s%2Fg%2F11h1knfqm7!19sChIJ8eZDDUgvdTERTxUUgpm3sZk?authuser=0&hl=en&rclk=1",
+  "name": "Muse Studio & Nails",
+  "address": "3 Nguyễn Hữu Hào, Phường 9, Quận 4, Thành phố Hồ Chí Minh 72807, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 93,
+  "phone": "+84 904 745 253",
+  "website": null,
+  "category": "Nail salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.763799,
+    "longitude": 106.7000777
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipO1CrIAwyD95ADNHBr5HYcS_XBlo03_Qzxsn-NA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxbGKNstz-xEJSoOmg6Ft-cxsDjeUrZIPPPtDlCIUrMwG69AwL1qr2pV9DfZWwQLPjZtwnV78TzaIo3HNvAK70eLQC8YPwtnTwLZ-zijyaAqnpthfmPb-fX_yqsFrdQPh8CWJY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyGLmwKMgthyfYJXBqxWNcFIWRDOoQQdqr1WxhhORLfiHTjTopTGM0v2NRYAYKEEICpe7nGCBjtO9iYqcAUYBv-AEFL5Yb0-HsauWsM94lINrfr4s3ZBM1qPAQ-WveGNLV7Sjvh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxuVo8Ka2P4wApfSw7n48AfPgRGbLKMV4PVul35ABG2PJXjbM7I4V6mHAPsz0LpBZRxyFRK6wC6OxpUhtrpjzBDXZXCsRyQWK_2AgONbZ_CjYXoNbd5VeInJexzE-U2Qc0mFWfs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSze2v-yirGY-pE3UTees1p1BUQSntQk87npa2w4Swa72mGSfitIYftU6bT3BhBDXIlDubFEisa3PcAvr49dfks9owFapMkyg0a1UDST0Aq01FLqTjLxazla3yDrihci6dWARtta=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSycMqtjjTTKqjyH0JtXJ7w9U6aJ9wW5zxZtvmRF3oK4zHZXL2tivKZEjjlCFy25DRg4MV1E0Z2CT2FbLosqH-IW19XoNUhwtmdJR7Wvs74vfjIyvT2-OTICh834rRd2IZBzIovrto_1HMA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxAbSXFkVOuQ3VOFY7knkDq79DqNkVozxWlDpw5mNabNzW5FBqt2FuhAbEO5frYd6t4ELt4DhLPlRUzn035w4XQjqHDco7tp28OT9CXhQdyx9asQlrcYFWdDxsW7dVSuV8QNEGM5Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxu_K5zdNyU_bWKbUlA6wWMzPEAfJF4NtqZfrJXGK25kFVhs0v7S_pOxvk6E1-69ko7L2H4wJ6JZ_RDPmg8-SfQWNzvEHrz7aoNeZma1H07S0PpiEK5m33mcr9dAJzt-g3MV3z-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxtMIh16ttTlYQKVu3iRdf9OPDPhPG6VZfHUmAAkSxXDPKip918xU4DbnO2uHEeYvEfEpvn3Ojd5Y5JhNCA9e9_tQbQhMERys0d8kmmo4gDJIpXXXh8XQ_2LjRYliMa0pLubrOuhg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_6-8js4sRsWhr78wjCBPHs_gPcKhX_l5ZA3T-5bT2wwcR3dcNn9XpFZrS52IGSPmZOACSXCsyGzyAfdiarho8IU4j7rd-XgtW2npW7gR4WoE66O-aHZSXq5K6q5CI3rhH0myPDw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx0HkOm8IgcO-yYMDjboYcj_5MESuOTPKwE3jY_V0998NRbaoQBWkUjLGlN2vix_AtOCxvDQA_FfjL5c8lNao6WBi5PH_EgzxyrE6ghY2p3QYiYtYnUOnO2G2FXfTtuWsmQDJsj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxS-ebj6oPv5qVrzuaReBmQzxZzcolT4Ecw2Q8zHUtYgBffbmU4e8yEVSFZKYXm-W3ySM--Is4RJQDJx9C8RNM_UaJOuafzORcj0oQF6711_2vCdsdP59c8uA9s2wE5c3qsFkg7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHHzVM9ox06-0kw1QBn8pCkQDyQn4H_UIsThfTpjuSfQmDOIFRmrH17w0Hd7qKSRq7DqLUktsG1ZpiPOcqYQhbrAs7QXXzkXPP8gmNFr-5zFNK-hn6NFlIv5v2lCmNRIzCuoQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyAEtsQZWBsd8VIxlDmB6fKV49qzh4j6zm_TY6_dxQQAmuBze4Nqo8k_KVGU2JGahEy9bNv3OGI7_-oBsZxLtQoNePDXbnZlAp4qip4_Ly42SV2nrOgYu3IXclf-vTnadQRTK8Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPbTK81slRcVSNxObSKKqUaTnB-EZq_F96lSz-L=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx24dRD3IkdOJdKRFiQphV-0xXUtoOm35I1Vjslpj8omeylbFgzABd9OxbaTeX3Kn3kfldWv7oXolbuangYMYoc0k4yGdASbn4HphCAzPRBV8ABpYh0HxtitF5zsQ4vQ0wWXLaUia9M5d0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJOhVBakWvv-eDc5CzPCecAUxMnQuY2K_QfLq75-MHeIw4M1KdToQpC0CpabWYknVDFKRoZYpnznolBu0qVm0XqC7PR3T_T9toizzdcIEmWjneai_S_93rNa3k6Ujnoy1yvyxmHw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzOw761jcbbz8D-ts2o9bJ6ygDT7DQ7-HVn1HimYVULvwiXTsQpr7uwQsh7MteQn9bZL5s9k74kOjfd9wL-uuTIWMLYMBHVLfzpv4ThHKhYl_LRDqUYfq_DGV1pxpBY8PKFu3XK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMCMObkOs-0aiB23c0AQK0oZfcV94p2P90IOsWy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMe7EbxHASgAO75kRfD4Sf6A4yHbK4_-3mc2C_G=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPFECqn4Qh6u46Pc715yzs3vSu8chVlTDbaLUWY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy0UmMnAJjlzzD8ewkdNyPAeJzT4hFb0t-yZojnPs85DvB6W2bNs_NLNq7DpTj51bMdm_QVbX7UnEu2uN3fVmdeJZ_umFOMxRx0bvKHOwCulWnLSflQ_-az0DFj1RTwJVJ4_7g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMn3gOPF6qyuLW26WWhwsWommvuWFllq2Luz1A7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxAhlwjeSgSZ0zpkumwyfApfC9Fbk9lU91uL8OdHNx-1WzP1oFJuwCawCefteGlPvKvIsXAjXOflYETgaaYNGJI5bOk2G1mYAzEwzHt_OV5NktIfHcPKJpg1IlX83JNLLkaLYFS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwL5vvQY7CPV6P2wTERZzQ-X2YgeA1TUJfQbsMVKW8-IcGO5f7hWSSi0goaX84zUb17VYHAizcPVAV_VTBNo_QeFTgTSaq8EDYz-VNiB35nnQNOe0VI288rOazKQWH8D6qv-TH3ROzfTiv5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxqqE58gzNFafettPjJ0ZbQECngCm6DDiFKhTxGdRNAJn_yCvxALcUrQAXajW1oypKFomrXnx5P05YAf7-RXAMCgi2e86NLACcGPeg7oGm1UG500a-YBcB2BL7mfo0PpS4kMjWaLw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw4xxT-citfE9GYAqrE5WDT1JynaB5RxZsQF-kae04wVcGM_ACKrnXz9SVsalvShCsOP8xJbjZu9sZmzgwp3nzwSjxJ6jeW1JLvN1vnNiEpBAquH58_KQI7TZBuATvIWxNX-m8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzSNrbjUxPBhiMUn0EvkQNWpvSoSdHrWMCQLP93AkLmkSuFmA06K5mx2QMJMyazejnBjviJNcTlmsg5R_eTUX9jXP_CSjoB0TuRPL3rF6EVK4sQ2qaMP77uOsZtE1UKYqg7usLw8A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwJ_NBXrt7gDsgxL95XlbLzGkYfGBTUeDkDKPX3Oxyck3vkyQPBuYFGf6nt8SO5xNaqd69icx6Ng8e4ltoaiezAynv0WaYvveMcKaVtkovmc-LyMBXnPSfnblDrn8Ong04mf01MSg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzbGukHXg48csJ99imJz9b2hyXsv2tcZpETcQz10P9lQJFNhrxvOAS-UPYSWjM5Yi3ijNrQ10y7xjOMECNVyqvrNK4O953NhBiuOGza0An4rwa5fSkPmtzEn9NIokOEBy1JXqFT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyxz4aLBlNDAMRd45-HJ7dJP4Japyv2Qhkm55pKjcwUEt2bDPElZ0mSAPsbHJ2ZTVkThTz3JsDV5ZNy3gzureOiKGp36qAuQV9ld9UDvgs8jOTAWXGgBdA2zC3fj7wr62g2qG4RZw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwFjzNt_Jrq_T9eeCKdDWTmCjnVMqXTkJ2OeGwgG1OQA40yqQBfgLLlSacY-kBzFL9a-nL7ZxiYx7wBwqsWqz1FHk68wYwiP6l9NZSYyi9dHrUyBgSkuIJ8yzJtYaU83EMrCWM6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyn3FJJxCpuV0qP8uiWOYblm0Pe8mXAiewoYEy2pq61eOqe-X4n-hCIoXXKS7_9PAOk7MqM2Lvh0AjqmXkPGxvGt_GZxG-lrzlm3HjRSqbT09FYs9dr1xwjTKc4IYG6gMz6KOf5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxzREhBlqNeEDZMKc5F9JTdtUhm8A6VUVfFMKXVfRS6DPkntS_NrsqTbI4Z7MbrgdbBN_xd452ghFI24Jyte8y2NWEl0RY-HobtF2oeP7GfwUTDegeqQLGkIqwS_eyAM3gmTtCH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzrKUbi5lx9Nq70n4qHtk83Ss7mdqg1Ep24Dx9CDJrjVzFhWNdyq6moA0NgJziab2ESJ9H2NlsALVAG0HQxQ1y8QwRkgyecKjfGSyDZHdGr_snrzu7S4wWQjYYdeX4u18g4iz5y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyy_E32ZaMV7om32yOQgdxxWoOCUZGGW02w8JOPLaNkUghx5uIwOOccap3mDfhO0r0h3OOCDlq8JaS53OjNNdz7ZWs6mUzA2OCJVZJZnqTOZzfhbDtTOlbn2x15nlEdtelg4RzY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz67DyBNaAoYMZRBbdtdw87Fzvq7n6FIX5EL2-ukRC3yKOLU2COMo9FbQQOumcZ32lhqNqy_8sJGgxVmWq-eBuuQiIJuLCTqm2YA8xL9UnhStNCMkujx8PB4ZFTRMZNk7-LJaA-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzOX4ANVYiLNmanYQny8tbPy5TTftKQ9VKgZEalt0GYBNeXMD2mtm2FVf64YxVlnhN2sYwpvj3inH0JItFr7Sfk-gu4Gmx-m5RAM67Avk2B17NubITuc89uRFkQtLXuv0gUBInW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPq73zg0LiZJjxGA3Hiw-OJQZ2j62H7_t77tz0e=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzKotZ2DcnJBQ_pEe8rh1pLUDgFkGN8JLHUQ23x22ZpTkJpY4C18s0fpO51MS6Foasis04cuewxDTplgDOXr_Fgind0p4ix4lt6FGdNDYb-4lvm5l_ceTpGtrF9pDK5ik1bFuAt=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Nam An Bệnh Viện",
+      "rating": 5,
+      "time": "2 days ago"
+    },
+    {
+      "author": "Vân Trịnh",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Hôm nay mình vừa ghé để làm móng và thật sự rất hài lòng từ lúc bước vào đến khi ra về.\nTiệm sạch sẽ, thơm nhẹ, trang trí xinh xắn. Cảm giác rất thoải mái, không bị ồn và nhân viên luôn chào hỏi rất dễ thương.\nMình làm combo cắt da – gel. Kỹ thuật viên làm rất tỉ mỉ, không đau, phần tạo dáng móng cực kỳ khéo. Lúc sơn gel cũng cẩn thận từng lớp, không bị lem hay dày.\nTiệm có nhiều bảng màu mới, trend và đẹp, đặc biệt là màu mắt mèo lên tay xinh xuất sắc luôn."
+    },
+    {
+      "author": "Vũ Hoàng Lan Anh",
+      "rating": 2,
+      "time": "3 days ago",
+      "text": "Đọc được đánh giá không tốt trước khi ghé rồi nhưng mình nghĩ mình chỉ đến gỡ gel thôi nên chắc chẳng có vấn đề gì. Cho đến khi ghé thì có cô lớn tuổi làm cho mình, cô không hề thân thiệt một chút nào. Lúc mài gel nóng quá nên theo quán tính thì mình rụt tay lại thôi, mà thái độ của cô như là “cô không hề làm mình nóng và mình đang làm ảnh hưởng đến cô vậy”. Khi trả tiền cũng không hề cảm ơn hay niềm nở với khách cả!"
+    },
+    {
+      "author": "Bi Bi",
+      "rating": 1,
+      "time": "a week ago",
+      "text": "- khi gọi vào hỏi còn trống lịch ko thì nv bảo có và khi ghé tiệm phải đợi 1 tiếng\n- nv ko thân thiện miếng nào luôn á mọi ng. ko chủ động hỏi khách sơn màu gì mà cứ ậm ừ rồi nói chuyện với nhau đùn đẩy nhau để nhắc khéo khách chọn màu nữa hài thiệt sự:))))\n- còn tay nghề thì quá kinh dị luôn mới làm được 2 bữa thui đó. bong tróc 2,3 ngón rồi:))\nnói chung là ko quay lại cũng sẽ ko giới thiệu ai"
+    },
+    {
+      "author": "Xuân Thảo",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Tiệm có bảo hành và có trách nhiệm với khách hàng.\nThe shop offers warranty and always takes good care for customers."
+    },
+    {
+      "author": "리릴",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I always do my nails here\nBecause after 1-2 months the durability is still very good\nAnd the shape of my nails is beyond words.\nToday I am very satisfied 🥰 …"
+    },
+    {
+      "author": "Esther Yip",
+      "rating": 4,
+      "time": "a month ago",
+      "text": "Good service"
+    },
+    {
+      "author": "Anh Ngoc",
+      "rating": 1,
+      "time": "3 months ago",
+      "text": "The nail salon staff are not friendly, they come to work and act like they are arrogant with customers or something. Other regular customers come in and laugh and talk happily. There is an older lady who is cute and friendly with customers. …"
+    },
+    {
+      "author": "tereza kubesova",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "They did amazing work on my feet. Very professional and efficient."
+    },
+    {
+      "author": "Chris M",
+      "rating": 5,
+      "time": "a year ago"
+    }
+  ]
+}

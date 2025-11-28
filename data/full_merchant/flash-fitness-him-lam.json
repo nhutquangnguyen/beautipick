@@ -1,0 +1,90 @@
+{
+  "url": "https://www.google.com/maps/place/Flash+Fitness+-+Him+Lam/data=!4m7!3m6!1s0x31752f5051fd8533:0x995da207ede6b4da!8m2!3d10.7439215!4d106.6946407!16s%2Fg%2F11j6qrvmbh!19sChIJM4X9UVAvdTER2rTm7QeiXZk?authuser=0&hl=en&rclk=1",
+  "name": "Flash Fitness - Him Lam",
+  "address": "Him Lam Riverside, 01 Đ. D1, Tân Hưng, Quận 7, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.6,
+  "total_reviews": 19,
+  "phone": null,
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7439215,
+    "longitude": 106.6946407
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzM7XCtllvxV18j3MeOrZa-PpvpD_4gcgyntP-pOpZ0_mhvcJGFsh1G9qP1CwWdGvbiKlXCNRFUvVFW1_pGIye8aCuJKzO3jRNC0k54RY8zU_i87MkwTIU3JSzUxNnilnAN_d6J=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxCuxdTHFLgVY_qp498ptZo0veAo9zs1NFTpkV5rcbLrb5NEQSK_9ltr4eQqDJGqM4l2ocTO1p7_tDpOoEZuaFqBKUbdDsxzy12qP62pqhdAacRFsYuYKpnlNakzc44iZqNA-yO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwI6nca7gGWFYtutSoBMCoM5Pfewpg9rJVRGBg3eXnXyrmEIN5mJHh798NtpznRJe_l0-0ZTobSOVoDygBn9YkjX6Zj1vmQiYwv_w8NLryeaMUhHwDKP1dDtwRr1brPwBQgvZrO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxqy0UWJXFhEtVbyrQ1ujMY_WCcc6odu1cr67LbDdQxOUzWxP3YoWRSbOhZVZTpJ-zzUEEfjbXbR2M0jLbS0AmsPe05T5FG1qDGFop163PiFvCy9o_sSVwM5-d4adLRI-xetjA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxy5yNC5wQNe7qUqCUeLR7fBSi5DOHLzz4IkeVJCHr-UxV2IHn0EZNalcuZ5yD8C_arBTi7gKHWOcKnMtQCfbM3n07-lc3rPvwp3DgqZTYnX-JskrvTUbYeC-spFg1m2qRWVjFh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxJmTPbJAi1D9IpWxSj7j8HrNXqWa649ruUzIgwgAMGAI0pVYUzTBZC4Cn06pzUohkjJl_0t0HTe0_UkD4vYDiCncldulq8e0RMlM7xA3xJWYbVXWzQHPTkuW2MSiW3oTuTua8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzov7duQNyyLzfACs1oy8rT4UMOXzW9GqUSZOEPo6tgAFaZL8yH_7x0jJFwlntz67NqCzEXHGVmJKy9HPNk1LmbUftb1ThQNH7qZ7zOMdcTbLHykeWmeHP686qP5LKQlzOD38G-TQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwA_hYK0gbcawAiyQCtECydahj5WSXkiRFDvXnb8PQddVd7lP11lreJ2m7ys_6NFwOCY_urMw3eGVkpZ1RAkOCAL37O-jzE5W_m7JU1RcPhSPr3iMT41oK2jlLVjW3vIsLLYoQSqw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMcAWGaFc_Yh6XQtTo-ULz7JzsUHjenwLX6aVZ5VGAhWg8b0wMSi_VOOaKdDDGj9pkO11Q_t9cbdp8XSvNz_RdMUp5qF3x5XdRGFj1hfDbAcxa5o-9J4ayva2lznA_I4NDrm1t5w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJZAmI4OEvV19UWt2LI1Z5_5limoJxvMdYpLsOFNpzho9eKXeiVxa0-drJgMAb0UI07jHknXVTt15UFwpDT8InwSJC7MEktdvPcWyeOcrHRVcl8ifqX4GlK7HSxVUKKjCE5fw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwn5jWp-6YaeQz64fJ9xVuWdQxjharRzk2LJjAXqpHQmM97viMdM2Uo0XojfAW5gMwsnukPLA4lL5-MIVEl-TdzTE-C6Yu_BbOoAy4MQwY_b1D_bGYsAJ9qLklQSliiHpBNqRvTbw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy63HCjuqyeHXsBmYdNAvZCd77N3Bgodlo0n3elRfSxOHHj64sDnI1vpYyaaKCUSIu9av6ua_vTj5GylHBAWG2sOIxgqdmAmXb8T7HIwzqnkQVPv0ecscomf98ScPRSZhCKNqXtcw=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Wan De",
+      "rating": 1,
+      "time": "5 days ago",
+      "text": "phòng thì có máy lạnh, tập bữa trưa thì vào tập sốc nhiệt luôn vì có máy lạnh cũng như không? làm ơn ít nhất 22-23 độ đi để ngta tập luyện hiệu quả hơn :)"
+    },
+    {
+      "author": "Mel",
+      "rating": 1,
+      "time": "6 months ago",
+      "text": "Cơ sở vật chất xuống cấp"
+    },
+    {
+      "author": "Lê Hoàng Ân",
+      "rating": 5,
+      "time": "7 months ago"
+    },
+    {
+      "author": "Tuấn Kiệt Nguyễn",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Phòng sạch sẽ, nhân viên nhiệt tình chăm sóc, có trứng chuối nước suối miễn phí. PT tận tình."
+    },
+    {
+      "author": "Pham Thanh Hang",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Không gian thoải mái , thân thiện, không xô bồ chèo kéo như một vài trung tâm lớn khác… Có khăn free , xông hơi free , nước uống… thun cột tóc . Nói chung ai cần kết quả thật thì nơi đây rất đáng là nơi lựa chọn"
+    },
+    {
+      "author": "Hao Master",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Thiết bị hiện đại, đặc biệt có máy đo huyết áp,"
+    },
+    {
+      "author": "Tram Pham",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Trang thiết bị máy tập và không gian tuyệt vời. Nhân viên rất chuyên nghiệp và thân thiện❤️"
+    },
+    {
+      "author": "Dương Châu Tiết",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Tuyệt vời từ cơ sở hạ tầng đến con người ạ. Đáng trãi nghiệm và tập luyện cô chú anh chị ơi"
+    },
+    {
+      "author": "Vinh Trần",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Phòng tập sạch đẹp thoáng ,PT và nhân viên rất nhiệt tình ,rất đáng để trải nghiệm !!!"
+    },
+    {
+      "author": "Mạc Tùng Thanh",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Phòng đẹp, sạch sẽ. Nhân viên thân thiện. Có Anh PT Thanh đẹp trai lắm nha :)"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "url": "https://www.google.com/maps/place/Barber+shop+%C4%90%C6%A1/data=!4m7!3m6!1s0x31752f7af72fdb9d:0x23d16403b3c9942c!8m2!3d10.7887094!4d106.692604!16s%2Fg%2F11jgxjgbdh!19sChIJndsv93ovdTERLJTJswNk0SM?authuser=0&hl=en&rclk=1",
+  "name": "Barber shop Đơ",
+  "address": "90 Võ Thị Sáu, Phường Tân Định, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 2.9,
+  "total_reviews": 16,
+  "phone": "+84 903 694 392",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7887094,
+    "longitude": 106.692604
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipOlnAm3qu-bkFF1PapRzfLKVz3QfFZjfy-lCgFR=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Tohoalo",
+      "rating": 1,
+      "time": "2 months ago",
+      "text": "Nhân viên thẩm mỹ kém hớt theo ý mình không phân biệt khách trẻ hay trung niên, hớt mắc lấy ráy tai cũng  mắc nói chung hớt không đẹp mà mắc"
+    },
+    {
+      "author": "Đức Trương",
+      "rating": 5,
+      "time": "3 months ago"
+    },
+    {
+      "author": "Yann",
+      "rating": 1,
+      "time": "4 months ago",
+      "text": "C'est une boucherie pas un salon de coiffure , ils coupent les cheveux beaucoup trop court"
+    },
+    {
+      "author": "Matthew Mohr",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "Varinder Singh",
+      "rating": 4,
+      "time": "a year ago",
+      "text": "Good haircut and shave done. Well satisfied."
+    },
+    {
+      "author": "Hưng Khải Võ",
+      "rating": 1,
+      "time": "a year ago",
+      "text": "Mình đã dặn là đừng cắt ngắn quá mà vẫn cứ cố tình cắt ngắn cho mình"
+    },
+    {
+      "author": "Hoang Tuan Le",
+      "rating": 1,
+      "time": "a year ago",
+      "text": "Nhân viên có gu thẩm mỹ kém. Cắt theo ý mình. Không phân biệt đâu là cắt tóc ngắn, đâu là cắt tóc đinh."
+    },
+    {
+      "author": "Hoàng Anh Tuấn Lê",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Hớt tóc đẹp á"
+    },
+    {
+      "author": "Ng. Ng.",
+      "rating": 5,
+      "time": "2 years ago"
+    },
+    {
+      "author": "thanh le minh",
+      "rating": 4,
+      "time": "2 years ago"
+    }
+  ]
+}

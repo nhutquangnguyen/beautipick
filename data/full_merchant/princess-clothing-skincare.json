@@ -1,0 +1,113 @@
+{
+  "url": "https://www.google.com/maps/place/Princess+Clothing+%26+Skincare/data=!4m7!3m6!1s0x31752feea658786d:0x8265d15544c5e964!8m2!3d10.7609267!4d106.654231!16s%2Fg%2F11s5vj8c_w!19sChIJbXhYpu4vdTERZOnFRFXRZYI?authuser=0&hl=en&rclk=1",
+  "name": "Princess Clothing & Skincare",
+  "address": "1082 Đ. 3 Tháng 2, Phường 8, Quận 11, Thành phố Hồ Chí Minh",
+  "rating": 5.0,
+  "total_reviews": 94,
+  "phone": "0977 010 417",
+  "website": null,
+  "category": "Women's clothing store",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7609267,
+    "longitude": 106.654231
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwesq1fwXRpyaJkkc-7GrSPCSSqqXU0Nd8XJzZ9wALJ23S7Bf9JGFCQ5vd-CLKTIK0KpGe4g5548k09oyGe4_kim16Z1g-Dis934vCpb4Y_OZz6I-W0GlmtEqLAIhaQKsdDuYxP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwF1As7sfBg8wot08MjWQeKzf0vpupS8wzBt0VAeYS0d9ASZXiv_GSaDGhZrSJdglWcaA4I2gsNVoYaSrvNJWds1NK8LEogz21C-4L46d0gDJaqwRBoxEcv6XFUNvPBfCepa8Z-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOnJwUM4RNVHznQu5WbRxBbO1WbHhncG_17LEGv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwo3M736CNXsqyAwirbOvheuKoIozPwgxL4biiLQfNZ-BfjjGQHDTAFBm06YnSbwc-5VN0PN9mdU_PLqeXf06w648yXWSLmQtWGQU_fPhlpaWZwYda4brwfMTi581e3k4Ikejd9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy78DwQdiuph2jdkNeH0tSMYi8q5-RVcotKKMDf4ytgUT3xfV_ZJ-PHSQJjsBU36rEBgQAzg5xK__3vUZI4eRDvkNWDaJOo0tLmmCYpoi42LujiMRwzR4DlAVFjk1anyR5V5poT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPf_kTvY6j1GXj8vHGZvJvRuU6rrWYJ_JaQEOAj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSycSg8RkY84_bi1WhPzKiEUnlzQUuQ_WNQw9QdmgN9bmizdBAavCD0otsEJPN6KsnyIcw9ciL9vC0YI9hgpjUIQaCbGiMsd4kZAPoauVqYTKCuDvdRHunbaPhqd7F-F9jz4FdQk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNxHf-rIh9e2Lwl4sliEr5hds-BZVDe_bS0N3Tz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwyIkw90Nc7VnrkWrV5vOgS87j_7VuPu3mehitniX7YcDY-11rjubQBHxd8UI3t9Ch6n8_aSIYxQV_N-E7gxTj2QUorIuKyj23euvkeeby7OFRyLzRpZeQzsiP5aHKLP2r2gqWgHQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSws3inuzuJSpRXNh69HQT1SPnxF5N84nYrTf6cwTHcW-6iHVAReO3LUf0WQ2042jOHsVY-UHqCfVCOHwm9LTukYliGQtDGsQQuDb7QuJJccJUWCL8J5tqH2cSlmxk341HpweeA8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyVGd6VDfxJYMIV5fzux3zSBIZg9a79pAjA_kuowCKkM5aZNzyLmNITYDnLDCKQP6pfIAT_g34Mc4ptBP01SawZGg_aKZOGyw-gfxWembIc7YBH1g2ZtM6JoPpsZB_j5JsBGb9V=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSydg5kTYQLxt1_visIeFKgRt_FBmqdQPizrymlOyO9HdNDpJKhx63nGMUgrVh483LZfD6KJMvRrJxnAnnoFY2nDI3E8KnNkHhwV3SwqDFfivl_FzwlufU9jYuduXCpYRInb7iaTAua94Cnq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUEmRzARBCOjZ1m7mi_EoKQPV9ii_qFWwha3tnNuGw50FluOklcQ8NQ0HnMQYvTkN2Qns8o9dQ_E_Cvild2ckZc4Y94nO7RYVpBqi9fsG21K8qCPkYkhLvUJbsNM69jjLqzG01qIN_aEE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGtbQB-rzVJQTK8vAKu4N-DDgCboN28_F0BXySOf9LgQI_Ohwy-3ihsj5psxvVnCbIAD6ikbskyMV7FKRIFgZflb7dOvvvXxL8ZQbBOGTvBj8T8-QSmUg7h9e5-59TE9u0Few=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyIFugh8pgJidshnZ9KkmMO9PZYUBeCnZooH4BbEeZxuHk8G4FqdIz9rHWpgdoCWGMnE6Ar6hTBZWl6OvGNvtKZb1SH0XIV4lukcSHyLd-WQQSLzznQkZMk3Pc9ht1C7W1YLdMHWk7uzNE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxLuijA53moZbRByXKBtCzS7OnuhfbSDjiIT45m2VEgG3wFlQm6IdNS0ACex2SAj51m63Q-cQdQ2E9F31O87MYYg-EFO5r6OUX-1xQADEgYhaU1648LMI96N4VfuQfpG64na5gu2g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyMNLsJtmjJcP0Fyt7oRjjMRD1moS4vK-gewuI0sQ1qnWhIdVEZvZ1iX8bxpoq_KsmQHwONiEYzhpeNRlSJe0D_AX91xcygcsiFSahZnmsUiwS2-rUZFypxTg9d17TrotUZqmfM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM-2gMjJDySD5C1RPUvh2kvR6JT2dLndpgVuoZ2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzOv76_f6UgBD1nKN-qalL449p7kI-IcM2Izb-ccRIJnnUthAavoe5Copo6LWpllCH_KDmAxsQbbPhrVEOFE9bkwsPWVH65c6zSO0nnAueT_obg2vuTjj54T-MOsxnEzeQoHdM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxJab3Cw-hy0Cvf73fgqHMfZEIhzQM_CP1okaF8n76k_V8IZxD2jpqUe0qXPxi5O2qKmBpJpXEcGS8Upsa-6WkhBOUf4MYp38219DPeMPjIYuTaT2ouPo6_3pViJ38S461N2aPdzA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzIzL108shyrTjxUvCORiG22io_MndD7YdrcFgPFRW-FQbFh_iWM8AjIBcfssX_lo_nOciVWEnRz9KQffok-UE2JxaS3p7yyBlnF4iBMrvBTKAHj6Y5f6Sa9FpdbbR77bXakBzKUw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxc-SjWm2HXMlDcQ1hDvDAkgm4NkUIBQnAGQxSDsx2sEBgdosxg8HfQFE_9M-JRam-cc_hYujxM1LcmfCw6VRfS6n06ILag4E4v-OuPIh3Pdwn5bevTdQF1A9JIz574S3RQiMSh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOcLERlQocoXqVi9IKjdaCYpjWHQCPnfNVPutzd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO3KZ_AJN6fx1M7XmPaiSPHlXGJ4TjcyIa1T9UI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxwhhpBQuwLWH7UGAVvVSy06dbDpz2KTiZJCkGI4xGrN3LJh5dVorWY9xpqNB6wEyrTfuB9yOYeqRvir6BmrTUoh3v0aOVq-y9v0W1QP1cqmuBbe5txrpdIwf4cCpySWkZ4lMG6QOh9l7E=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz9rv8Fcp6nd_6KzSYYmsmIWi66TuS5Ffa3igP76bg3isL-XWW8uq83TNfrmqcXmIaCcOmFwd0qPaIZZ08gro3L2QaJ3fBpKeIvRRNXYe0Z2QmTAYZ83Opg5el01gdq4nca1TDI9Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxBLczpsMbEWxnT4Z4eV-7cqatafn7qOvobGotNuvMUHZ_RtNNXe76wFKsQZmlhAzAUxARgT6fgqR-I_JESz9CvWm9Qd1xDBWJ1fAwydEBHZvYBlBSgK3VXnApt1R-GpbkxmDnk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6j0FVpDdhC9f0jhBbwvGdOzhtXyXTWPTISdPM3SPIK59dkHC9hfgCjxuVdUjRM7cCOyhHorubpsu1tHNX5BB0ttm09pWrZ5K6nybPVCCe1gpR64qvjdW3OMuAc7HqWq8LV3rY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxILGK__z8XMf1n5yM2PAYM75GLghupu9JWQLKEEKPJrZwKY2t4t5TtF6iL149aqUQJdMzUhvwSvvypncuaBC2oc1E6n93Z0MEP7vD-v-zm2y1MpJmZsXKYXplIjqosR6L89PmN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPvgnh4rK0nyOTYUtr3Yjt491MFQPjHYht-5d5P=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNt0urkN-j-17JHTr11Z76UNBP9fwQtwVVIsW_9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzbO6IxunqFvusXuf0SOojNc2Xp4KNWdFogNmthmv8BcpUUFpnI09NXhA1Z4HqI_zUb3BzEBUpfZwHiqt7Xer7oV0dCAUI59_lGXP49sEocKCsO8KpoCuQT9FAIllCZ8wRHCo8E0VDSdIgd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyCuJ_BI77eT1LZVa111daZyGKNF75rApn-xOOApOc83kgsPofQllIWIQuYTicyfzvMk8rZGOxiuqLPhv61KoMCi7qvfCi3X7DFSNg2ZN5rXCLo00TfmHYmQW8LUznYOVytpB0qVw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMigtLm7bXeplrfLRrAwM6_UFuuJpBb1GEnxAWx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZl0mq2mkw8MYy-3l1YhpWBa0rGkKjcNd1JCYmcTg9e4Pv0rNibgJ2gw_4jcCpT3W0WMIXHSaYcAyiXW861ohzLVVWmMGhTMMTSaTFpolA5qTNmrelybnjPmvdR7y9JtWm4fHQKrfTFpvI=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Chuyên Trần Vũ Minh",
+      "rating": 5,
+      "time": "3 days ago"
+    },
+    {
+      "author": "Vũ Tiêu",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Spa sạch sẽ, dùng mỹ phẩm hàn quốc tốt, da mình nhạy cảm dễ đỏ cảm thấy rất ok 🫰🏻 …"
+    },
+    {
+      "author": "Đoàn Nguyễn Song Minh",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "mấy chị dth, take care tận tình lắm, giá hợp lý nữa, sẽ qay lại qài lun ák"
+    },
+    {
+      "author": "Selina Ho",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Mình lấy nhân mụn cảm thấy bạn lấy kĩ và nhẹ nhàng. Các bạn dễ thương và tư vấn dặn dò kĩ."
+    },
+    {
+      "author": "Ngọc Võ",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Tiệm gất là xinhhhh, khuya mình nhắn tin muốn nặn mụn nà tiệm cũng trả lời nhiệt tình nữa, 2 chị làm gất là nhẹ nhàng chu đáo take care siêu tốt lun ớ"
+    },
+    {
+      "author": "Juniebae",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "không gian siu chữa lành, hai chị làm cho tụi mình là chị Khanh và chị Yên, giọng nói rất nhẹ nhàng, dịu dàng, dễ thương lém lun 🌸 dịch vụ gất tuyệt nhoaaa\n\nở dưới còn bán đồ ngủ siu dễ thươnggg"
+    },
+    {
+      "author": "Thúy Hà",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Trải nghiệm tốt, dịch vụ spa và chăm sóc khách hàng tận tình ❤️"
+    },
+    {
+      "author": "Thuy Nguyen",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Clean and beautiful space, enthusiastic staff"
+    },
+    {
+      "author": "conan shinichi",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Very good spa, good customer service, everyone should try it ❤️❤️"
+    },
+    {
+      "author": "Yun Yun",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "After getting the pimples squeezed here, my face didn't swell up. She squeezed the pimples gently so it didn't hurt too much. Reasonable price. I got to soak my feet and drink water and eat fruit."
+    }
+  ]
+}

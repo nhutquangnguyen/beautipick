@@ -1,0 +1,114 @@
+{
+  "url": "https://www.google.com/maps/place/Trans+Barbershop/data=!4m7!3m6!1s0x3175290aedbab3dd:0x8cd6901e37ee75f5!8m2!3d10.8066159!4d106.7123087!16s%2Fg%2F11ssqs0wrf!19sChIJ3bO67QopdTER9XXuNx6Q1ow?authuser=0&hl=en&rclk=1",
+  "name": "Trans Barbershop",
+  "address": "12 D5, Phường 25, Bình Thạnh, Thành phố Hồ Chí Minh 72308, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 670,
+  "phone": "+84 355 775 739",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8066159,
+    "longitude": 106.7123087
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVXeKdeDFkk2MJ0OnlOmIyXVNTpqY_X0KbBhjRAztzmVCjeTjPl-RInkVnyCtXfKWMTtVFVI2UL9tVtO7ciofen1PJdfFNayVwFAbjrMRXYByQsg6L0aVG5AGlb2wTXXJ6SkdDTGtfE6EC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYBTTgfFhdSGTte1roU5cWmUZ7H2RqwRIkG_zhB3uSG_mu3VF5hJWeFjQh7PEjpZsHLLxBwkzeNeWiZiqPy-5enUIliRvVdCJj51hsyBIL4dF07BciEmEBE0GZbeMS8zSSEUFi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyKFx4QRmw5lDw6Bne9feiXmC4KCaRYtr4byuUlgkopwTCpgG1TP7CvK3gekErqOqdfebdTyRlIAt-0c5NcdwhIC46-yBTGLIwqdqeA9LwOwEbXDwrLXu0fRrr3gcDDUY2BwNwjMw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzAnHsjzWRyJ0yP47wGNXPh1BbW9uimkGWvnqrDF_S2n1ostkszvSzwNagS3PVCsMMsXjWPDIgSZru7daZQF-tNrfeInyGxyj3S8ZzRWDmFUv4RfEDl6qYqpC7eoasQh-Kpe241=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwAMfLTAzykG30mpuWlPYx-GVk5ei-t1h6m7Ok1cwh1A33wShtTeh_tLraHhk368hALMudjLBWJ35lHOhXQ8zNF6sQi22FOPltaanq2ZKxHyvuimJ7eJp85OaMOHbbhfbDPkuKVPaD_msZp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwEUN7wNo4DncKTz-pXbVEmbNrq0V3VHhmteH0KWvW4d7X2IHj6Vwpusgs1ch0PwIejVowJPSdNF0is1q3Awi8WuoVwHVOR_EpgjazlCe4TIyyneOYWlT6fgfDKaWteha7UEKSWJflbtqHO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyQn0UNmdpVh5Zo1WVt6kvbhcFFZJ2yRmXQZ6-gwh-QB5bqpqbGAVwcHa3zxofg344Gr5jmRgxCxu7UWG5OzbF5Oy0jG80yj5dPgiKU1TDdUfahWNfG4IMCjrF4U3tDbEz5qD4gXg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxCd7wor57t85TfXlu3sV1lOTc1pMOBN0Z33zI49j-pwvXnHyo9v8ImkrSrR3-GRaXLfuH-DJOVE9rweniw0o9VllRrz-mScAQcHJVRT8W7ImrRZRnJU6bQorIBqE6Pmo2hCJI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyfLVUP1F4l97Wfclhxt_tMf1cWLW4oPYw4RsLtWH0TtWrtaEgPfGvGsKLHlDAXGIJWOG5Uam5p87kSpYUknA_etME_XGAheEGZQJzkFpU9BqsmTdRzEWruFi8yZjx9SwRHaLp9rAskGDU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxWFP9yXbFNnlPDIV_aIgvLFwC2Inp0bdBr9XISTudFgeEzGDJqGEhWJVB5y3tq6AkzKteOMLNBtGrWWfz8_3sfTh-jwuc5zRpBUpDVoa-N94LXvMeuqGp0vbOvKPTcRtNB_t4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz4nNTGCDbfXn4Jiadwehm_UwmrNAzGXzf5EhpXThuKHisj3i1-utpyrDCCbUy_J89-a9HHeF_ImaOWYCpZu2i0_SJWJrpqNl9oLDM0a77dyO6OyXLVic8IIvR2kVfLYe_Egfl9dg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzZd-iaeYjoYLevLZWZSw6EcPLCwLIZeQjIPihPGh5jJIU6-geJeKhak6KF7kJOxB4LuhJGmlnJpLMZAcwrMssyVK7SwR-uQdEzX1aFMtRv7NegQ_fho2VPQh6ib6zxLbFVWxY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwFkPB6hcs571MQe0wbulwE1Lm7W7QB8pDdnCAxMmQj4LSDe_ZLcsr6ZG4yN4UuvaeKlyasHN2vrUHctB3zx9hgLasiUlARICDMsILP2JKkxgbe0e6iC-K2Kx1FfjJ-DvC--8-jZA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyt_fSdyqNtWSbKrUEfOclc4VNJlmoRHu32Edx8RFIp16hbHzCCunsiGhXjftzjUuCwSXYdgrmIy9UdfH98Fq0hHixDm8Nvj1Eudz_ELjd9_uRcSnmq1jx2rHC0A1XEMkDgY51CAXfezG0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJkLSXiRY3z6RYequXB869qv9S9FH3SUkKLisx4l9qvvrcvrnzDTtJy52h97YK2Yt_RSIhQ0zhDpkpABfmMdC6gUtwBVesQTdOcRu1m2C8dT8-06qHceG6AZC9SJHH6K3cUFzb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwmz3f1yPmCtMNicB_T2vUryiYUVdRo19hfE17n0D9T9AmBRSHAk3hIvWkyitRpsC9eUDVOwEJZYEjQ9btlGZb-EAsXk93b2mDaP90_PbyFx50jPLlSEv5cvetCJWBqKL9Cql8wEg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUci17aJ3EOyXvA6CKQCZfqL5JSI6_ZTrvseqSVCCsH46-rijSBueMjtJokUzF0XFnYwPIDoAbBhD_sCK-ueuuEHl9-aiyqNqyhVxgm3pZxwgmdCIsmi_Q7i0JSAJwRGi4H8af=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwroJoinuJx3xHCo5XeBgwmnnK0iIw7J8fE5DP8j0XnVhveXbp5I-tCqDCd2P2JsdkAtWB0y9VTH8QR3iEKrh6_mICTP_iEX3EIu2qH2Ky4j1qNOivBsUuknnkT1Lpww9CJfUvkbQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwCvYcN4G9S9RR1baSeYvlzf7zi5CgsjzzNcd_N3aHKyo3mYHFJl3yoWixIgyZp4NY_Ocvt8Q6U_q25M5ysDCm-96eTrU-x1sS7rcVqp8Wk2MgjaK4vNlRI3Ml8VegouZkEsNEX6Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyrS_p5wZ1kodMyfApLyMSnT5UVrxj3VbccHTDeFpPJpoz3KuWbpxH3o7xEDjOntri5_sIE3udKptb10HUZ_gX8CnuB-KLX7hp59HufXZf6LnP4MhMImH8MwszK8S0K3lN9n5BJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy2KHRhxvKn17AA6k43VWLdUPbw8bEdd0Ln6YtEkmKAg6iz29Mgi1C8WoMWB1PY-QoLA5NgO9zqWBc26f_oz8Nc2NTwGde1-H2gL4vGjyE_jiEwijeszY5J2AVAIGiLBPSYje1xm4-6EQ28=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSztrOkkrtYKzcxG30ciQFxJxRDY89kXtsHEAMUObs0f3jNYV8S4MijgrZaX4mNfcn7nxSe2LhubeX8IucmWJ4lZFKXKYnlgiHoCtK7DE7viiOcQHZofpyIFHrovY6IugNtUxxD1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzYXLrRsSnCnFyZQvIoLU70COgnO8GfnFgFeLemKHHsQ3tiOKM8UljkSQHMUGYuAwAnWmNk0T5iZJBf3-YzwqGMyjevzOFf5mOjvQV6ntFDwqXOaxu1vTBlm5B5IAbj6NGIUtrw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx810p0HMi8B1LjtASeAXOLAFqhd1r2nxCqUc2147nfdAwRbKWO4fonbayAdptbFNSJvuzuO_ujfJfu5I8bFH-Hg34d6K1IofFMrnPlntdIzj0JJ3tAbfiwU3CKlX_9MjHUgjqYjoomSFg1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwj9aM1YC-eO8zPr2vxSYVW4ukvJQKkozEkg0tfp97yxA5PzJLWoLc9_xd-4T5U8Qqr10eAtzWxlj-q5LwKM4hGw8Nlp66uLVKVk4ww7igcyWUOT4KocklRdjbn-JsEqIOjp9TWYGOjIcBj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxENAMKAVD5W6bp5F2qZJ3NVcvAuktZS28RMsheRSSDladtRSigp8Eszcut4mDnejaobv5coZN5aBCkopIi4mX94j7RnveHN-dLUBH0fCLh1xArTwCVvIGv4ngI8zO_mq12tQDOpXJ9eZg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwF4JJm0noaNZqfqcQE1fbB46NUH9p2MHoGQ-6F4oUFK1Akw6GfCQMCnu71BXPVO-Cbg2tsGad1zsOyiHMVFrnuzgyhX36vrXzz_c0GJhA_jAn2f2081CiiTO1VGziOLzweIRbeYm_5vrGB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyNo4jdrCQAEmuVQ9FEOwXGKFW4qMkUDVTxgxaYYjArAteENf8Jh6EjFksDaOFHkylxxsin7QI4t0v_RJW5zOrgtmSA0Qe7askGsz7bUHWEaOm-dnWXKzJheV_WmemW1CfRTKsX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzIlRkycgwQrdbAQn58S19ZHMEPFhTq1r5CGjkF5P0tI-Mj1JqVmGwwwwivDbByXgNcXnhXaCLYr3F5BoGrTeq_n0L5stBVtqioAP0q_JveiJCSiNuTGW9N5etbSKzuH4XQBjkbrA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyyGekqvX9tYhJQZpMpOP8jFjtw16kQey_MM0A8jYqVnGOkMX6GNP25FF1zBuVp0V4zoQIvigTAea0n0xXiUmDykE42jjMzMMA0Yki_D2uGQd0jguJ8Rs4AepL61k7m1_lT_f8D_w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzEBnvBUopDToA8ZGB9X-m8VY07J_lMwZ2Cmm74e3W0ntVc8zS_GGUQmwPnrfX6VlORSZ-4EOmqu3RFUXN3EWyD1Cp_NAdBEZcgoZwPmp5DN1vZaI2q534paFsTwAWdm1fYr0c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSztQlPDblf5DgAkY156fIv5iDUOp1ggrLmfhFBBUZ7ycM_t1UwPfHCPqh1YfB-Uf0KsBsTheiS91flFlafd7Jp4YNAnp1z1VduKl2tRVh65bh5hj8jmv41GiLIHyo94_y5vwYyL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxLHEH1gtcg9k7S3p-g7DHsoRTOGtk7aac_bSmW-Sy1FNhRj0_mEAnGdnZ_yaOFzYzJxqEHg7wPws5yIYs8vFjEokPwkTdNJvd7Q_cn1pOotPoot7tdlMlzj_DZ3qaMJhCoGXo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwXXam2HUFVZ_-taC6kW1Uknqu-fbO8x4tNbGI9iTpV2fr-xrlJng8nJQpuaZabbLodBubGlj6C5Px-oqo2KN7uhnf2DB4hHpQ9QW3qCfogk87QTSmtWcucj8fG14znfF5AeNtJRA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwzxRSzJTjakQ_6RIBLQkijeLEvGW2XLkQEkt-oM5NmhCIy8MtaR3cKlU3Cs-vJC3HIBe6jrPqmOWr1LeFCoY_ror5MVQBk5PONIMbtkLsB4Fc_qJ8EYd9c7W4JvciYocvnWDzLmg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx8SiBiyYdcXSve99aLiDQzTVh7fIo338FkaqaMZ6Q4Vc0Dt0K_J0-BKWWwQCtjIsB9VSY95Q0v1kkEKHeXNkR2-37Bx7WXiLu6x0U36cI0Fc7skNtmLKTxoQaWPccKNkL_qoqvQZmYYxtt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwxqN02xcA29EdLHS8FS6avFXcMAGtaSCtHgpYWw915Pph7MlmLTtWZlJmV-YdwFYawi8SWPqI_GKS7T4OiPR96SN034tkKJIRkzNVhbilqdmo7hcIuv8NzC23xr6_-6aFFAoKJzI2Wcz1H=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyOLUHp_4onpbCauDHyn0i6kNHscCC-uhLNDZW3i6QEYidKumoMRwe_3sA3QUxN9zd8lBgZfqPpla-wyOKzWdHHTsC7xmaM8yLMpHrpGXC_8oldVgExQTKne68CvbQ-Kd2g_EmaMLU4tY9_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzHDl27uFUuPrbhDCCZNEEeOIJ6vRYBuQcz-gMIp3G7piZ2mzDI6PGF3qydTBI8mtoFyj4ntj9zSUkveyPm0lox1ujTy2f3Ih7yHAtL77HeSpJqsLKDW4OK8i5HSyOp0vRlYfCOT2g5wJQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwfxQ3L4CGeX6rzsUC7lvW8-A7wSAy1GA0krZsbqHcI3LQ51WxaHvDMtiSy05G6gqkyu1FARZkDHyKfrggWw0vmnGkTTvJoA4m4kKGWrwNty2-v_j7P9J3lhCsqY5pKIvt3P5AgFlhtIE5v=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Hiệp Mai",
+      "rating": 5,
+      "time": "a day ago",
+      "text": "10/10 cắt tóc đẹp"
+    },
+    {
+      "author": "myheart mylove",
+      "rating": 5,
+      "time": "2 days ago"
+    },
+    {
+      "author": "Dũng Dương Thanh",
+      "rating": 5,
+      "time": "4 days ago"
+    },
+    {
+      "author": "Tuấn Lê Nguyên",
+      "rating": 5,
+      "time": "4 days ago"
+    },
+    {
+      "author": "Quốc Kỳ Nguyễn",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "Mọi thứ đều tuyệt"
+    },
+    {
+      "author": "Duc Minh",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "Quang Trần",
+      "rating": 1,
+      "time": "a week ago"
+    },
+    {
+      "author": "Quốc Chiến Đoàn (Chú Chiến)",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Bạn vinh cắt tóc đẹp cho bạn 5sao"
+    },
+    {
+      "author": "Luân Phạm Thành",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Bạn Vinh cắt tóc đẹp vcl"
+    },
+    {
+      "author": "Nam Nguyễn Nhật",
+      "rating": 5,
+      "time": "Edited a week ago",
+      "text": "Mr. Vinh is a very dedicated barber. Great!"
+    }
+  ]
+}

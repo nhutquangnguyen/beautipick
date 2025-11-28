@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/Legend+Barbershop/data=!4m7!3m6!1s0x3175296349006a1d:0x5b66f7e41269559c!8m2!3d10.8030566!4d106.6919916!16s%2Fg%2F11rv6hgdmt!19sChIJHWoASWMpdTERnFVpEuT3Zls?authuser=0&hl=en&rclk=1",
+  "name": "Legend Barbershop",
+  "address": "2 Đ. Nguyễn Lâm, Phường 1, Bình Thạnh, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 387,
+  "phone": "+84 813 401 199",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8030566,
+    "longitude": 106.6919916
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMKBmxZfAhCQRJotVasx_w_Iz1UIRdqfOWm6fo7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOoddG5O9yYsq2Uz2vByvzh9CTFuVWALWxNgiVj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPS4zE0WAMsN-hYcWux-JSgBrUFywqCGwmuLZAJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNYn7XhS5ygNlJNqIKO4TF5xFbxy6HnuI6F7-tt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipODoFPHog7UE7XBgv1bW8FWoGKbtXeMC43wzljZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMGQC68g3W1OsBWuYUmtVkX9NSL30DQb7y2SB24=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM7Ctv4yJW2zkKWztXgO8k2KJXUY5qsSpa2yZxP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPrNKlkj4-_d7USn4nSHcYeKZeYmZlQFOJE22UI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPbq9HIc4zEErK0mqdxaoUu4ShtMLup82--z43h=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzCzXHV9mvAEhl8jxcziaMO76SUS1SHl7sxFj5UHijbFZBolqzyA4_yFGB-UeAl4KJngEDJgOcfUkdTngjRMvPqeKRZOZ9O8B5RzYgC6K5rfic_1G7ry6hnF3aetXXGymwbUL6Y9w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPq0tXkggGMyEyz2oumfQjjdvwW_FPiC9ByzfEK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMhSu0wbVUDGgFdIWoKEYMjGqOrcNbVeSMFP8qp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMZQT5QqTqm6hlGmptqJ2h9eQyXuDQgQBnScm5B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOChKSuc-wbj1OhRIpHr-mhijit4meP22EBIuf8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMMIjPICF5VFaoUc5lrU2s3K99TEbRegoABciR6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPzbCi0jlLaz-PG_YyfbbOGsV58gjMHKVd7nFfK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw-J-P9xRbSDmBHQKPSpXgzMqguT6pAyFlUUM2kuIiHKVdPxSTwO0ZxzEiWEQahwfhkCZQHYHrZmPxv_VQ2YjIJgEMAETfRN6uE8bIc2e-09eCHGbmYIdPab5ZZ-0Xwjrf3J57s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP3QiXVKj1ELTwrsNlV9LIEWGs4E_R2khYlMbc_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOJWFnbaWmeIykfIbvdPo-QU13CW9Bm5_ayN2s-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMHp2noSZunNBILvkZMjKfDgROwII1cI8Bz7IXL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOMgnBNqvfwXlBndKlkdQeDBl6hyeQ-qYx0tHjy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPy9mB4P2cfA6zTWspxa40dNJWyqs450KsBG8bn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNakQWWgRq-P26tvHTRbwmb6wuwprGHB-c1oMiI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPeQXpX6WyUSEw6AXGJhHxuQdIKrWwnVPTDDL6L=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOORKIdL5bHg_Rq9Ppe3xILdSLsSr_DDF8U4yaJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO0gzFFEC2t1aAGBsk1y4c4O8oZOrAZyYgjTTLD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNJEUcoVRzyZCAwHLkdgw1VDMytR7JZvksB3IGc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPMmWfMfLkbktNSN3Q0zUEsH-QVejvdHEYHwLd6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMdUWBXsJsMXHzPHWzDtYPlY-vcwCM2ab3IJN9a=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMf81KYZ6DWlUTDfRLLAB9h9sWOarn_M1kwtCCG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPipL5kOJgJTAWlxyNhI73UjXvrT2v9GVNm-rhZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyp7WW5kCZA3h1SIC7fb8tqkCUV6-7CpS6qiLTVZtg4Uf8pr9hlhmlRfTb8BcbNsndo1iZtWA02CAXcsZJR6qrOYY6ApRROsTx6x4inEVGAtJk5uJeftNxY65gs8bWIcV_3Lchs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOSf0gfrK_aqUt_dn858EhkhfXTBjj2o2gSDc5z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNzXIOnY5aHI3_DlBfQRxY4PVILu-6qTD-IK5_a=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx58CzngHWSjR8nLtQ83O3NTsTfrxd8B9Asg0QD2bZynsZltN9CBXJmPTexSadpmv2jLLgF597jzQfH-6Ec_qLUwoW4ouQYisWmZ8A0I2K8qqCLutLf7pC2su-Gq_Xq3Pc3iyoVxA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxAQgI9cAtIafaxw2XaQ6w2DGqTmMTj3HOZR4UJmY-zRBfQGM5dK4p-XosbCiTBxUJEgynQG1ONTFJcy1WZHgrLSbl8sC6kAKw-UKxxoCQV8W1ijTTkGzGm2W5Mwyi1zRIX2a0u=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNCfbVbvZeoegI1ViKsAbzCO9tqTgrUPu6KCMI6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxLo-EZTDCrSV8lWqZAcTvD4Yqbvzz2ugWTaVDH7Irk9oGAX0bFfnpNvyUaSzDicngJv-pt40odvBHJlLlvCf9y9usTPI3GmvROiu3utKLIIbgiX6GG4gUzQXAjFdYwYy41rUsV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipODD3HGEnun5kc-lX1lxVbSP3I_K8nDugaoM2WV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOYJjnLjnyn9ozaNUcJNsLaXzvJ5UfiTZMd11aJ=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Tiến Minh",
+      "rating": 5,
+      "time": "a day ago"
+    },
+    {
+      "author": "Sang Nguyen Thai",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Điểm đến thú vị và chất lượng cho các bạn trẻ thích trường phái tóc Barber\nDịch vụ rất ok, nhân viên thân thiện, vui vẻ 🙌🏼"
+    },
+    {
+      "author": "Nguyễn Thanh Việt",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "Giá cả hợp lý , view đẹp , take care khách hàng tốt 10/10"
+    },
+    {
+      "author": "Thắng Lý",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "jeffrey kersten",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Its a really good barbershop. They really know what theyre doing and they take their time. Im happy with the result and I would definitely recommend them."
+    },
+    {
+      "author": "Jesse Banks",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Really good experience at legend barbershop. My hair was cut just the way I wanted and it's definitely worth the price. I would certainly recommend anyone to go there 👍 …"
+    },
+    {
+      "author": "Nhân Nguyễn Thanh",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Tiệm gất xịn ạ!!!"
+    },
+    {
+      "author": "GORE FUNK",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Very professional service. Very professional barbers. Nice and helpful. Thank you, best regards 👋 …"
+    },
+    {
+      "author": "Sơn Huỳnh",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "chủ shop dễ thương và cắt đẹp"
+    },
+    {
+      "author": "nguyen kenis",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "cắt đẹp, giá oki"
+    }
+  ]
+}

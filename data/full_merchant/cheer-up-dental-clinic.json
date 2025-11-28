@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/Cheer+Up+Dental+Clinic/data=!4m7!3m6!1s0x31752fcec12897d1:0x4f832834b342fc5e!8m2!3d10.7749324!4d106.675578!16s%2Fg%2F11s97v7yp8!19sChIJ0Zcowc4vdTERXvxCszQog08?authuser=0&hl=en&rclk=1",
+  "name": "Cheer Up Dental Clinic",
+  "address": "266 Cao Thắng, Phường 12, Quận 10, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 135,
+  "phone": "+84 867 998 489",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7749324,
+    "longitude": 106.675578
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMkrQG7iqtnXjkxzKp39mw5rVKx6mtdU5slAOx_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwcczSeNxAXyv9M6FqH9q02rLxofyJldriir2AEg4ivcABP2VNdaTecw9DzxHYDPQdxGg7lKEZNbvmnynCT-XVP0XhBhCxW_NCFc10tb9jJ1lkDp7p_aeA9HSRu_pkLIW2XiFOG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMkDCNfss9qfZEWlmCPaW_3R7DX__9v9QZeSu3h=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxtRW9UPixkllHwovKqWQvV4Z4bz5mY9j8NxJsEg5OxeXn07_Hkl_UEZHSN8Nnd-3JacS6d_zwCKM9GAZN0sYQg8zTLVIf9B64PJYY5ytLVLDcYcI4ISjwyEz_Dce8fen040h0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNu-u79tnQODXximotOIJN1ilHQULH7vm8pqGmX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSysv1HcqItncI46yQk8xI4z6FgCsRNWzVqPjjTQNmxp7wlD3gwhqPvcnMZxwY1SvK3UcbL_zSystwWwSXy3mp4NNbrUWxJe2e5HloQ3z3UUcH6K1QyXkrEnxomV-7Y2DTherdTo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNhXlK8JQ1ENWQirFmTx_-xIxkkw-0TyavU1iWU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNVO3U3rYwkgVFvrga0EuMGyUztWRZWCg48qi1A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx4KCcy7mlnxaTTwjql6BDzKyzrvxPSgb947p_wKMiUtdHvvZghQxK0yPT4ucpQ2NZScy6A6WceDxPWoBglrJehWXJv7FzgZar90gjXsx53EeIL99A57_FUyWoc7tvvU2AVeHSrZQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM7QwlDet6LQ45d_ElhOJItrzeZxmPxgcVOVVE4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOkOmg6-J-Yfrrc3UMvIv6Aw8UHmxNOqBddo9i1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxq5DbF5ER-CzuD644dm4JZyOAjrWrwR1fMT1PL5yrYiEFuJIlQ_V-3FNhGqIEpWNgkVrC_o8JF5WIgKvzaeQ3Ggv6r9iqu3F-0SzObJ8Ku3l84zSagqhX5tYlVSJlyqDlWIUMLQw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOkPEuoGeLrk6FhKJ2n02cOpnYSVe8-4LC9xy69=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyAVo646aamCCKQsgBmCZvOLXBUpv8zcbwW_O0jmNHGNcWCKBC93BXT239ZGnD0sOXYE4Ypu-xbUqMjoP3PFqyr-NVw6c_rBFAK3yV1FDU29RNAlMgZlZvOQqIAzFDqdqbMZ945iA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOge8VGWqY_rnf-AE8Vn0XG2MVLkvLQsZ8I-YX0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9uLS9MBHSJYc31XJZejjMJDgz_QJfMDc0zSMCsVL-wyWDYIHDg9N82hgOdy2wqlfS2dNZPkKtB8AcwOMlzp70iV9o2rUwW7r1n1MIb4OJGL-4oGSw-v1oBUzX1crg62tnvsu3HQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw_k1IUonPizSsiE9Eyt2lWlb7Beo0jnatnGZXY--uifuUdY2wcoso6pPwjpwMri0aU_AbZfyeUmLbgRE0c1ejwmxX3s4H8U1-CtmLOK1Vb7ZoJhm2P_pdM0YX1OcYK0tHeLSl2xw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxI5Op_oXULTIZNlW-DLYTSPu0LRk7uGIYS0LPQrUsL_uWK3ZV6utPbfW6YNHaSyZt2sqteR2E2lcqUZA6YLp6bcU_uL7QxUA8FH0eLz_Xd0EZtzjggIb-gudqJD8IXdWrSySPu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSygl5qw3GIca_YMt5NO7UbMdybxbm-t3waTnIkQx6WFWKKJLEinsgJVy6jrSRLZolJ4yBXkMo20-D9M00-bXfu_1JZ5i51cW0af4LC7407f2l7JzYtCeWiF8bjjXxbJpzsycRbizSxJ0K8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy_kj0d-HVTGaIDStaKj8Cknui0oj__ExK_Un-DyH1iCeOfrPcn4S0X7_ZtjqrzkUjvICGoYdp6Nqii0mDJ684he9_AnZRgScEXlnr-8zYmA3eINQ9WJLG3CGSSt0u62vSSTFf9MQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzCAfTobOMgekWHl84E8uzEjnFyGR1zO0ykubMGZ2Mzpomwl7f0uqvLePpT82c5zyDvwB9pwugjiRsWq6g6zK6aCknb9MX3R1-Ry_UO2iakRj2_DK344Ury6qw-dFN0Bsgs7kpB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyKx8kdHJrFp1k1yhYgD0P0FyS3OwPWIB3ExHdEicT4lSZKW3OqAZmqjU4utllkJWSli7JidHpM_Zn1m6Vgo_D2xMUKygv71M4UJ9dCo29lA-vv6kmxqqJ9osHVkQEwQqUIQb4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMnxWzMUwe7i36BxdV6PCRCdf6_XsyfcrCY7BM8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzY8SU4AGaCfmQn3f5IL5SOlnTLFPah4TSM6F9Cbhl31HCe-v00wBUfO1ICazea0O1Hauq_rsaJJi-amjxXso3OvXYrLYjO_adqz7-9KmtfnZ17oNnAjo2wTw75nSqpRxJNnBYM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxn7IIWz8-e4TF3YjRjskBYU2betOboQQZ8h-tMtZ4HAyOEQ_9A3w6ye7pvqcV1-HXmLVsMJWFnTuD2AlYgb8aza5WkFQBfWHUqlPw812KzH4fReF5EGASJJKKgJq4fpxBUjRgI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwZmLZEGWJhMOWMqrEzdjfMOy0dFJXl6Y8nJZ980KiMhe9y5TIbxa8FP1q5ocNJdvNJ-sW4JCPE8u1kbi-XN92jA-PSf_areIA7h8KIExKD2tAZFI8Dp7LzwxvWDhptUyynju5p=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPwO38q-8aynBNhU_dQpGBsWuxVJm_EuWsc14nx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzTDa0vZuh3qX1u5KilPu7gLXFjrGNR-pZ7fDS7mveYk4IAJXh5mpg_VccpdH4Qb3WYbb3EYGAkUKHS_QArV_WPVkjO2LcUOiP5ezhRyXVmgVkUU7T2WuzOJfzb4HwZ0NnFfxPy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5gqLmSYVBC50xgYVtrCOzt-jcuRShQAOoilW4kDPMYFmBUtpxVhwZs_m9wmIhfu__8Gge5gcrcupiFfn8FCyF8D91W_mHUnMU2viLh-qwY9KSqquQxHsigw_1rymzpAh7Hbc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx8IuJoQv6j2ewNAMXOc4e_RQidADNAHa4HrQKMihrxHj0SGGgM2ezzwJWEinZ5l3l9hZlouES_iRWw7TynMliaA-EZQJlsoUmV61aIhj1uQvpEBDJJ_TZMNsnS44VlBHA18RlGUw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyttNNygZuL65GkxNm1z2FFm9hkNZ4ZxMAqK6IYUKHXmL4i7mJLZhBRONK-7YcmWm6mk6zZtcNdH1AG-E3_nC__Pxj1znN0jqhqKN0gIfWS3WClKG-qco0262NEOm8e2HY1jKCm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSya-v0DoN19hSZWeKiM6GB5x-jVQW6jOHmVqGAQkrGd6O8wj75C2z6fAVdndO2ebu2CO3aclSL4F9Es-oLhL5Z5uj24WB6DDXutF96IWRLDjpf93s27dynBtJ3Ms8JDNviC9G3i=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxn5CKLNTERwQt3ED4pgMmCHyxciTmrfSLsu2IBJy9CJZuCGgbSXsCeAA7gyEWIs64mxLQWJXtv7cqCFPwo03BsWIJk6-KLICnCDdda7DKwb6ZPzDqm7hXDzZjyaOCyfmtaArfGxA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPNULXPdaU0PSFfr7WMHhmFVgNwDxIXdI0K1dmG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwnlbMTRU0-76pKRBVujiPmcRNjASLEqPyFs8Qr0ktKHVT1VBqACQNBCWpdtHHWnsS_nuNk_PzX5SHvNIEW4PpUS7M3n_8H2AcMFwjU8bK13Qxyd7W9S5Yb4AWSDj7S3MzonjIE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwCA4-bpH0TVZjPUGyAv5AEr1dyTf9b8iDYAJG6NsU_Da-3ojqcHo2sMtEZ2ZqPmeq7_kI1m84M8JIOf9P3vAf5-eDZPIgX4_6Z9EIn4aUnZQ3XeuH6VqT5IVK6x8fFtpt1YtkFsA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM1QcIJmTZcwxm21X2uJEd9i-3H1ZMsaXBPsQ3J=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNMhj5IXoW8h31rkd-v8h6EaEOsy-JFmaEJ78lx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPQb8iMwKPlQmVXwRM30ccWfwKlU1k6-Y8uhyvQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMfxSMlUB3pdsaQFW8y7-2dpf4mGQJe2t0u07kC=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Ty Parker",
+      "rating": 5,
+      "time": "12 hours ago",
+      "text": "Great attention to detail!  Love my teeth cleaning 😁 …"
+    },
+    {
+      "author": "Hưng Hsiao",
+      "rating": 5,
+      "time": "a day ago"
+    },
+    {
+      "author": "Ân Phạm",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Dịch vụ tốt"
+    },
+    {
+      "author": "nga vu",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Đã trải nghiệm dịch vụ tại đây . Rất tốt"
+    },
+    {
+      "author": "Loan Trinh",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Nhổ răng khôn nhẹ nhàng, không đau, nhanh chóng"
+    },
+    {
+      "author": "Bach Beu",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Nhân viên ở đây rất dễ thương và nhiệt tình, tư vấn kỹ càng, không hề ép buộc. Mình cảm thấy rất thoải mái khi đến làm răng ở đây!"
+    },
+    {
+      "author": "Marshall Cyber",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Mình đến vào cuối giờ nghỉ ngày chủ nhật nhưng các chị vẫn làm rất nhiệt tình. Lần nào đến cũng hài lòng hết nên sẽ quay lại sau này. 10 điểm nha!"
+    },
+    {
+      "author": "T",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Eva",
+      "rating": 4,
+      "time": "2 months ago",
+      "text": "Good service and really nice staff.\nThe procedure of mine didn’t take a lot of time and it didn’t hurt.\nAnd you don’t need to make a reservation a week before. Just came that day and got an appointment for 1 hour later."
+    },
+    {
+      "author": "Diem Be",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Enthusiastic service ok"
+    }
+  ]
+}

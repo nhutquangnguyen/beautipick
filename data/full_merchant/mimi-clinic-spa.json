@@ -1,0 +1,86 @@
+{
+  "url": "https://www.google.com/maps/place/Mimi+Clinic+Spa/data=!4m7!3m6!1s0x31752f480ac1f19f:0xe0a8f36f3b4858a8!8m2!3d10.7783885!4d106.7012811!16s%2Fg%2F1tdysw14!19sChIJn_HBCkgvdTERqFhIO2_zqOA?authuser=0&hl=en&rclk=1",
+  "name": "Mimi Clinic Spa",
+  "address": "24 Lý Tự Trọng, P. Phú Thuận, Quận 1, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.5,
+  "total_reviews": 26,
+  "phone": "+84 903 876 666",
+  "website": null,
+  "category": "Spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7783885,
+    "longitude": 106.7012811
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5FygB4B-zDxuK6PDvza1BGyThDqFmkXsKIk6ohLOVCbaMibp8p-USdpG2Ff8er03NCd0C4YAcHytoSfGcsE1r0BdKWUO5yaOTfjkRXUh3kZ3Zu7qLP3vsL9vrePMRX3gb3dnZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzQY0Qa1ucVAg-fb49OQUlYw3TPVF41mkkJeFiSPezLnkswnNLbamEAo4Rc1N1E1b4CglT6X29AIKFc2WUfiAli55Dn8aeXD9a74STkjUCYUNFgeLg_idMc7ns5BGkP5hjjZ_5r=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlV2RDqy2YtqRE8F8WAAXBzyQVTBXDiuwSpdB_B_v3XFU9dexbuffwr5jFUaXcO7l18coohCehxeJZ1gnHHYB7S8VNDYKiNzloYeACjrGK3t4w-u71Zmic4UKzEMS13dhTdtur=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw8VxtpteqbN7l7ubijX31amdwSgOmUDU45uRc4H-U8mTZp_yaC-pbEYu4PYDHMc7q4GRjRYQWiRmD9UCvlt3VqbxPRUkyoN79DPTd7S3WlUp_zX-XwfxgFZYdbtdAOCzOTluxY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxFu1LlbONjmADbhs5zQWMnCZypjFBhFQSF9yYHELiM3INTMR-dGXVkJly7ZNHzaKxmv_wj5K1l76GC1DNPrz85zCBH2aCNFXFP4-Fp0BR5DTfRASPsEUd6Dt3BBsVuYGhpZwO_KNRgSjZF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxvAageH0Uov__cDgzsoJUblEJEeVx_DokQzxgRO7Sz4IfF6Pazvs8aAs3dsSUYdNGbw9a7831SDteWh8YIyxqtRWgouLUgABXDBAbJmrvLNtZHeDra1l4RhFG3-aqT7i48fKQiBg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzy8oSzWtZmHNaO42s090142YpV4E70QsztEU5AfYG4KjLtVYnRuH1-AvFmq-4BxS1HRQeFGg2OUnC-qJNYSl-BVDUyPwnLtWLb4LpVHVByjzKaNpRXdIeVbOQA4eq1Na3H69Qz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxjDn1SwLpqnGl_o0INIAL54V0xUpV32lFzrv-dtr-D76w1oI-13642ddjHnbdOsdd-J_kYJbcDF6vLKgNmXppRuCBiaz5YieJ7uou3TzQOtmjSLjFSN-HiGSTI3gr28kildgzv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzZZa0yHjPzff7U8cOU3cCJa--26jz_8wiu2TpLLa6Tpe6d4LWf9TqM-2uzJOic2GcBTQiZv5861oQSntGEq-enKk_OD6DhJr89x4iDm6phWwssPffOShmW-0rAw4oHmVcc8k_sVg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSycv3EJvQemD6oUZIxakb6_wxOvjlYSIdqI6bo_JYr641jObIsRj3i2fm39e_5UfxwBy1IpIM-nLqrlwhjTeA6YvFhCLp6NsIpg6hukUD55K5PCu1U-bqvsRNarn_G-M9FUNkQpTM2Ab74O=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyJFHQL7nFEaZL5TeRgkTaymjdqXl9Zkwyzan5kPB1L5Fa505jkYdiOGZwsYpL2V6Rm8P3mBWTI1-JZ2ECePkDJpbOhmu7s2s_lBcuZH7CI2zs27Uk1ZU5Mqi60W-lkCZBqbR0H-w=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "facturacion borquez",
+      "rating": 1,
+      "time": "2 months ago",
+      "text": "Came for a foot massage from a pretty lady and over paid, just to get an old auntie… and was told all the girls were busy as they are just standing around on their phone, maybe about 20 of them"
+    },
+    {
+      "author": "ViEt HuNg TrAn",
+      "rating": 5,
+      "time": "2 years ago"
+    },
+    {
+      "author": "Tuấn",
+      "rating": 2,
+      "time": "2 years ago",
+      "text": "Giá cả đắt , chất lượng bình thường."
+    },
+    {
+      "author": "fo4 Đập Thẻ",
+      "rating": 5,
+      "time": "3 years ago",
+      "text": "Ok"
+    },
+    {
+      "author": "Văn Chanel",
+      "rating": 5,
+      "time": "3 years ago",
+      "text": "Dịch vụ tốt.!!"
+    },
+    {
+      "author": "Đỗ Mạnh Đức",
+      "rating": 5,
+      "time": "5 years ago"
+    },
+    {
+      "author": "Nga Le",
+      "rating": 5,
+      "time": "6 years ago",
+      "text": "Cực tốt"
+    },
+    {
+      "author": "Chung Ngoc",
+      "rating": 3,
+      "time": "6 years ago"
+    },
+    {
+      "author": "Aviv Tal",
+      "rating": 4,
+      "time": "6 years ago",
+      "text": "רמה בינונית אבל צוות אדיב מאוד ואפשר להתמקח על המחיר"
+    },
+    {
+      "author": "Quân Nguyễn",
+      "rating": 5,
+      "time": "6 years ago"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "url": "https://www.google.com/maps/place/FIT+HOUSE+%28+Private+Fitness+Studio+%29/data=!4m7!3m6!1s0x31752f33a32c1c6d:0xdf206e97bfdd32bc!8m2!3d10.7852176!4d106.6837813!16s%2Fg%2F11ckfs93z1!19sChIJbRwsozMvdTERvDLdv5duIN8?authuser=0&hl=en&rclk=1",
+  "name": "FIT HOUSE ( Private Fitness Studio )",
+  "address": "120/4a Trần Quốc Thảo, Phường 7, Quận 3, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.5,
+  "total_reviews": 31,
+  "phone": "+84 908 550 887",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7852176,
+    "longitude": 106.6837813
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipO9SJ2wnM6a381NBLd7w0TySQ8kSqIy89kPJQjm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGyS72oOVS5sAUD9iF-kM-yIP_F6VpI0aJf1JhXyLaRVPT14Wus8BobXkT3jtixFprAJB68WqZueWvirMVLhNnTuofcD7NI9fCtArvflp7AwTB31iLUYkg81PfuZxzHDjM5_eP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMtshxUGCBUnqus2hr3YC9VqB1VOFaQOLZrFAVZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNZ0QadZK_dWj0Bw-A18Yb9rNuFbDy4O1DUCSrM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO7tX5fah57xJG9CtaHtlumYU5tXBCn0klkH5Aa=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP1Yq1swEZAbwq1JLW-z0zMov9L3oO4iW1gGeTw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz9SEwLHPbB9x1tW3nONQx6H-Mru-CVSw1lDOIuArb7yvibUdBkRZ8qx5WTpEIBKvTw_6Vv-QOnMyJUZO9kf_4yU9wcNp5ozxVuWKBgxKROCpEsqjRWDvYEcXduDgrVUIR8kYpdVw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNzKW-5LqilbwBFvftDF8_5Tl7X7jsF5l-qFEGF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxAmro-9ka5aIOCfYEtw8XUr2Qzpf1wkUAQYvvHs7nxYcIvz4kSnBXBiN6fIycpLxQneJ-ND1KMxDrkIw8-kp9xcqSLKSzsOaDjFiKWBi4Qfu8I_aekWBaULDS1BrIvpRVbOWA4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxicBqau36xlMmmdjbh0OELqrSzSsG7dgU9mZTkDElTu0nB4kXFczqh_JtvuNxn-JaYVr_kYBKHczmCPDeaDYUMGLKKA9aspZA7Hz9-yQwQTV-qMaAujXuVkoevOMYg00H-vB4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPyCvJaMDN0XGvV9tT0SoJ1Rgjx5OiE0BL5ITxn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMPvCeOkiUAgxHirw-q56mtvEOy6CmFhrUCpdsf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN0Uv1NpnWRUwW_vtgfmwz3zWLC9WClTGVdXp3m=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN_M2rrWrPfnUVFuMJufooF-TszrZ5Ggsa63VBK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOFKwVkun6xlHfumSciRhKlyhnKE8hQpi13EcC3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMppLNYthM739oNjmeIEKHOSZ9_iFdyrqzOsnIU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPS6_V0gytooT8Vhx0MK9l4z0WbInvHtfKJdZhT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO0LchCcZzA8zGEgMNHr_rQcZwUDO0oQh2Iy8_A=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Nguyet Le",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Đáng giá, chỉnh chu"
+    },
+    {
+      "author": "Luan Do (Kaido)",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Khi bước vào độ tuổi nhận thức rõ tầm quan trọng của sức khỏe để theo đuổi đam mê, mình đã tìm kiếm nhiều phòng tập và cuối cùng lựa chọn Fit House. Ấn tượng đầu tiên của mình là không gian xanh mát ngay từ cổng vào, cùng với thiết kế bên trong đơn giản nhưng vẫn có những góc xanh tươi. Phòng tập cung cấp các dịch vụ thiết yếu và mang tính cá nhân hóa, bao gồm khăn riêng thêu tên, tủ đồ cá nhân và đồ dùng sinh hoạt cơ bản, cùng phòng tắm sạch sẽ. Đặc biệt, Fit House luôn có ba món ăn nhẹ để mình sử dụng sau buổi tập, giúp nhanh chóng nạp lại năng lượng sau buổi tập. Đội ngũ huấn luyện viên cá nhân chuyên nghiệp không chỉ giúp mình cải thiện rõ rệt sức khỏe mà còn định hình lối sống lành mạnh hơn. Số lượng người tập và dụng cụ tại đây luôn được cân đối, tránh tình trạng thiếu hụt hoặc phải chờ đợi. Sau ba tháng tập luyện, sức khỏe của mình đã thay đổi đáng kể, giảm hẳn bệnh vặt và có đủ năng lượng để tham gia các hoạt động yêu thích."
+    },
+    {
+      "author": "Anh Ha",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Phòng tập thân thiện. Các bạn pt giỏi và tận tình"
+    },
+    {
+      "author": "Tram Vuong",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "Thomas",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Being from Australia I'm very impressed with the instructors at the gym here. They have the knowledge of a gym instructor and a highly trained physiotherapist."
+    },
+    {
+      "author": "Phúc Lê Quang",
+      "rating": 5,
+      "time": "3 years ago"
+    },
+    {
+      "author": "Lam Nguyen Thanh",
+      "rating": 5,
+      "time": "4 years ago"
+    },
+    {
+      "author": "Valérie Mariès",
+      "rating": 4,
+      "time": "4 years ago",
+      "text": "Super entraîneur pour moi , très professionnel , anglophone et courtois . Les salles sont agréables avec un bon équipement, sauna et repas , musique pas trop forte ce qui est exceptionnel au Vietnam. Accueil agréable mais sans possibilité d’échanges en anglais . Par contre patron très antipathique , ouvertement hypocrite et raciste envers les non viets : aucune traduction de toutes les consignes ou nouvelles toutes affichées en vietnamien  et propos en tout cas très anti français à mon encontre quand les autres clients font comme s’ils ne comprenaient pas mon anglais . C’est le seul lieu pour ma part à Saigon où j’ai entendu un racisme anti français aussi clairement exprimé."
+    },
+    {
+      "author": "Carin Vietnam",
+      "rating": 5,
+      "time": "4 years ago"
+    },
+    {
+      "author": "Thanh Phat Dao",
+      "rating": 5,
+      "time": "4 years ago"
+    }
+  ]
+}

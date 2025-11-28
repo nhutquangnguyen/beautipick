@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/Nh%C3%A0+Spa+-+Nguy%E1%BB%85n+Huy+T%C6%B0%E1%BB%9Fng+%7C+g%E1%BB%99i+%C4%91%E1%BA%A7u+d%C6%B0%E1%BB%A1ng+sinh,+massage+B%C3%ACnh+Th%E1%BA%A1nh/data=!4m7!3m6!1s0x317529c38d1506cd:0x3bdf91dfc4ff8b98!8m2!3d10.804054!4d106.689279!16s%2Fg%2F11wnqmg8hw!19sChIJzQYVjcMpdTERmIv_xN-R3zs?authuser=0&hl=en&rclk=1",
+  "name": "Nhà Spa - Nguyễn Huy Tưởng | gội đầu dưỡng sinh, massage Bình Thạnh",
+  "address": "3 Nguyễn Huy Tưởng, Phường 7, Thành phố Hồ Chí Minh, 718130, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 322,
+  "phone": "+84 372 915 617",
+  "website": null,
+  "category": "Massage therapist",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.804054,
+    "longitude": 106.689279
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyCwpYJWkNgTqE1Jzd6HnS4i-v4d1M8FccUgIfRnvRTUr8kRoHxMAXjWbaGXPTkabItX4hn6qHgzLxmLh5JXPdVH9Or79p2Nf0IyWAfREV-8ZmMWGldtJ4u_h0ghHnLNv8_79ED=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyHNdkVRu8fIwC2gQShFijNO5O59i4dSXtfLHnZqMlb0XgfjAICqyG0dwfVeiRt7qgUcaz6nGT-kthRkyJU33OgEKkaPZ9EVzjBY69nNrDPok21ivXeiGqixYdjM3YGHwKXty7I=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwf7emlT-qQI8xS0xYx2jGZUUXpWSO9yiKmDIUViEmbbE-xqxoOpBTab98nI5OK8y-e7aIJ0Qx5oGFPi9Dq91-zwXMncpkDDxnYX5B3yP30aKae3sEu2o3se7UdzkR66JXoDIgubw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzLvRoErhV3HFnTmhKAVEzmX6LdL7iFkniDILYA7PW488AAdFSf9E6_qxo-_chloEYM0Pu_IUKqXeb7XpKusILIskjxRshW_0iNsDUCFxlQO01YwxunVKuwwnVs5zsNON_9ObNC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwKeFZki0gcsV4vCd3Zvv1YBW-IQeAlhF4ruOuOJSOHYd1FZeAlfMGGqj610azPvhcByG5xrt2XTx29VdG5t8yidYJqiX15Kh6VXWfnWs80iPzqhGoL03H-H86ja7eIUfZLDAUn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9M3m-Ih8xWUe5J-33F3zqYNxRlUMNL62Np6OcVOMclqRsWH_iUzi4aZN2hyIwhTS5dHkKADc01DPiw9DMGJ4vk9myc4RJTPsuneWhRmJpNI6Y6A0GX5rAhfA9rdGTRz8o0HDY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxEkrbhrf41tlGevRgR104Cu5Sdc2sLvEb1VQvP1W17q9iatS7QLr3JwDlUlVsWrC3zGRKZZ-jRaIRwg6H3C2XDl2C7n-lKzPJQ6XBeCZYM18233kHEU5pLaEh-A-UGLBrFG3u8H6DAg37D=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNbI63iuVzIsFS43kge0cgRf0H5Celh3OB7yD2C=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSycTtyWakdYjPa4ULwA7wzOCoC9YMB2E8OOJri_ZB7-6qpcY1qw3f3bSuMZV7RXs4CnjYc9Nie6LaEAru6blMRxnbbjNd-GCwUyE4elppRkpJwfuuRZecu1_rx0jf5YlLtq3Q8Hog=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzYSGtuVEvsdDt-QNIMxZisNcfvTlKi7Jeh-7oX4peG4vUosvlKqvXHV8JNqhTqZVJgHYsfWoHuCoL7XmMf9aIYsKr_y0pFWXItIvx8qfgOv2CDH3-4YcnyFx9M9kB6wxtcwOJ6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzL89rCRMuUNWrJX8NZIAnzZHSX1wva8_sVrmBeMtTOFeuqvZ_3ANxA5PZCOxynFICuCppj2_4QtM2EeP-8z9P4U3iX5na7lEYagPh_PZbdFVZGbwpc5LByf-4W8R9BFvl2Uagf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxuyGTPn771l3LZ7UmKKgrxhrnyqo0XNMx7glNRo8qodJ3YEOgKP1uZRB9HijWAQtqc3Tr8w1bHWRvOL8DZbB5p6xaVtcVTZCMoHGXZMhDBqiJw0_SvIalNhzKL7YcN-Brg8o4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxp_z6ZMcXXz05V35kdCStmNPC0xC0Ba_cPO_1F_5RQw1hJjXasmO_-P1ezJdJc1wlcNTRDMyLi1vWrQ2i_ZtmnH_Oo8D4QjVqIjsnT09c61cHxdqDiWTWZ47n3imECvy3LZu08MQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6F8heejp2UMQAj7YiARuJ66A66aTqwsoPt7Wqy14tkrdXIdg_289AqD59umrANxVxIRaoqinSmAk9UP1vTbT6ERR5VrnSlj3-1LI6jRHkP0F5q8aKKEhzaft2svGHW9n7nLsHvv-Xd7-m=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxgPrDIdBS5h9Ea6CKrDPSIjHJKn_GWpg6Gc3j-sbXEg4XFSd_Zs4sfdj9k30X1MEy7_jHHyeT1ZUWreFyVt027oF2wNwatkEGufFpEsykbiODU7NDhBQEU8RGi3BfW-H_tEP6L=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw_NxgdS8ZZp8ah6kvqnMK1F4TWesnxcox01yPrVVoLKjqBuodJENVW23x2IWKdzO6-QdYqqnPXRn9KMIWXJbO3oD3-MQ8-_EhzvFUSU6DJd3Xz0DQF1WYCAeaQCEO72giBjyFv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOAaEZCnpuROwLc4rICvdVCZa7WMwS2hDjmIkgq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOpWUeAUXue3pS1Ac-V-rbayBMOcT7H_5IUS6qk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzkeLArhPq6-vux_yeMDm_kXSjbNQyA8DOqr1wMhVjhFmHVg7Lw0d_agGrAWet2_vlu0UBtOQR3B65qvB0vhwTokJIv6U_uZWd2vYvL6c2qWStQGbvQ23eTcSX2koEtZz8GN5w7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzhrJ5oZYqjT7m5GDopEF4UdNK6vG60dCZge_KffBQEp6agDE5mZJLbRDD3BQwyGNekrsgH6zIRgNDODxuJYt3Kfh1qPJsN7M66dclNXkFjQn3bybVmcz6ZluyozbZa88ShaZeEig=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5AG6Sy_4erzRvvrersgSt7Sx93C0blstBYBwfMEG0LcfUvOW4DXot8loRGNO9jhV-VOlWuOztVzwSpArYKt5yACtEADhkvPb-OlIYLhkE1DqiGsSPuSMUljWkQe0cO33iRMs2GA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxU0WZngUw2cOZ-eul3YBTdOeiAhkK6TZlJme0RspBBVpkrqFj3aGjm-lfAV4Sf7btt7B4xRaruoNlfUzmrWmA4N0rXq_aWbcxE0wPlx1346mats0ciapfHueFgtkf2gwr9hNDXtA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzoBs71XByvRCC_wKFQ8uyf2z4mNgdG1U1t7fmfcqWy-QCXbvCzyL9j418hOkAT0znVFnpXpjRwn8a7ETzbeHhyei4Fbd-V1CqT_9_l8iC518bgsRR6dsbAvZqibb9wJ0qub44FFg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxP7dwrGCe5no7lUduFa9sUXJ32sqmMQq_BejJaFAIw72LrjqWEa8bkrIXmqkRXbYhNIeMHCdz_zWtNlAIfWl6irT3L6LzA8dGv5gwsJ7Tlv9GiNjHayS2CGgTRg7F-T4sdgoPWwA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzLSwMs4gHM1N2fABzxfpjD7y_8oJHxHW06Z-KLNOXMyTY2ogD54Irokv7nSjiTcF8nG2l71zOb177XoKiYMC4vX2U8B_NlEqmj55pLEzrpnZI-CSR2TlKmPEzr37BZqNOsZXlg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxrBhbQTaJS0M_FV9AF3Anp62ThegwZ9-N6xAq2V0wwIKXnLtKa-zfrxEAIOE97lmXaW5ATf15JnG76Cy5MqHPZKYtuWoiSFdYXD8aBmrceq4ECQX4B6M_j7DBTWxUdJ1Q7I_k=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyUxoBq9DpwsVBMEVqwgd7WO_r9W8K2IDBZQ8oYvscAexcZC1wSBKZeH5QGkHWAFYkN4g9l5JQo5dIS7BLSp43txG1XXk7Tno15NAFaR7c3WHyqfMUWhnMQ_7XL8UWyd3xDW0wTq75RkMFj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6t1R6rBtF7UKo3zg6KwPUCY3gRuuUs7T796o_8C900jged5M6TcLYVdmDIvgyvd6HTamCzXPUcMgq_iLhmzqLLKseLN9EWJRyQXlOMSFzwIcxJpCPe5kYmhNQn3Chk9VfZ9jT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlGnrfuEuTmyrNpM5upmvbMM9dkIGlt_K7_Dfb6e-RHYWzHX5CFo1MyUb0QzVFhBXogPaO3wGAkJPCwZ5YQaL6JcY-9CMyANt7lyvGJRKAH01t2ZemoAGIxrUVj1iNJE1q-wU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2Ccgxy8TeLvTmM-77KXRF3fhYA6KQDA0e_4RB_EfKERFJ5DInhlewu681inQPrfvVb3tM1EFOlO_KHbzsVMJc2CxSCEqV8hCGdN8cNoHuMZYibEJQohJsP1FoBEwp4xe6gq0OPA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyt3CT4VTvGEVUUs5d2wDhHwe6R4m0iywW5iJbAssjCRGFxv8KqUD4lAPo6OE8twIj15y9SUrlbdp38B9nSR-UnFuE6M7TDijWPOJZcsLi8_kcVMddHoWwOTw2EW9WvMGvQ4pMe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSOfHtSvW_c39AyE-F6ioxllp_cCfxbm3L11V7_j4qvVlNx1sYkG5xRklK_2jQ8TSelxzemGUFNHQCOTQD4tJC925IgmY_hYbBATXQt1SiRESagz0YIHWZAroQpVYhI3GX-iXy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSza9DXTyiaSKCyrbr3BGvfQbmlxazdT9a0dWsURmoVhHCPp6bF7PeD0LIx9jDB783BsVnDimuVCTahSoMR6P9sJvzNqPk6LBPw9-OUAmmb2y3yvwDs21-woA6PS2OYPDuNab6A5BA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxgaPdV8AJGUvjCYZFxtPLBERHRm_Jbz3GTQBjb3NFH7EWWh2wQPQKSQto6_IkPku06qusKIwxX1xpF0U_nvm0ZfjJPbrrpr8AVldwe2fXPdzNyVjPj6JmNou07k07Cr5GoP_TZ2g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzVl_ttbqgabXwbazQLEUlHbzUfGmyylyRwJS5Ol6dRUfJaBoWFnSmcLatt1LIdRzla5MxpPG_1Wf55RNxyNV5arKv8jBM01gSH2jX2gcsXwlkOsA9oVDZmzOzdIfM5dh1LLyhyztAIOZRe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyGtBeu5SReVqOvLbFJgwGOhcvQeuoIJERZBEQdaXa4w022TX1EEUK5vh0mIeoW3I1_HFkAJul0flOYhv6JtWUWOmJxd0vX9vo6MZvlFpQQwlt1z8Abq5-yb0QpiO0Nu5ieQkYibQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwV3Mu5ZgZYCwxKsKO9F807sZPqUj-lhfEq0GNIrIF_dRUKKF4F8Q_Z4XMWVWzM6DfTM_gvczUNbtNpREQYnkjkojpdjF0AMmyh_2kGzez5S3UmjhH4LtyorpaWYZxB8-KvGRgSzA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM25JaInds2fO_UtaVMs39eqnLmnNPXos401zw9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwplH-kNeKDnWkw-tpIu38Y8GwlkY-N_C6OOVkHhqyTywErXe11xCqSAwtAn4A4KoNOY_22VpsogK5tmtDaxJ3uWipTaMv_ErEXdovmfeopUJo70-ysE8oeCYvVeYPwO4oMvwWR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxO3FhGdPLSFYz6JykvhlOArI1xhuz3o2LxeMX9ORkM8D9GKKqe3pI7QclNkdN4tZsB0VqQMa4pFv6pASHNhnKZnaAswOJzG3_z_Z28zZYpdIJuYVRS9Nzr-kdI0nrM7gxAalgT=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Kimmh__",
+      "rating": 5,
+      "time": "9 hours ago",
+      "text": "Không gian thoải mái, máy lạnh lúc massage hơi lạnh tay 🥲, các chị chuyên viên nhẹ nhàng, gội đầu thoải mái về 2 ngày vẫn chưa bết tóc, mượt và thơm, massage cổ vai gáy xứng đáng vs giá tiền, sẽ đến nữa …"
+    },
+    {
+      "author": "Am",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Cái tiệm gội gì mà vừa bước vào 1 cái thôi thơm nức mũi mùi thảo mộc luôn, mình gội gói 79k mà chị nhân viên siêu dễ thương nhiệt tình luôn. Mình sẽ ghé lại và giới thiệu cho bạn bè tới"
+    },
+    {
+      "author": "Tuyết Mai",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "NÊN TRẢI NGHIỆM 👍🏻👍🏻👍🏻\n\nLần đầu mình mới ghé đến Nhà ngày hôm nay. Ấn tượng đầu tiên là Nhà rất thơm, điều thứ 2 là rất thơ.\n\n🎯 Không gian: Yên tĩnh, mát mẻ, rộng rãi và chỉn chu decor từ ngoài vào trong luôn\n\n🎯 Dịch vụ: Giá cả hợp lí, có nhiều bảng giá và chương trình phù hợp với ví tiền của khách. Có cả dịch vụ lẻ đến combo tuỳ theo nhu cầu khách hàng thích thư giãn hay chuyên sâu, v.v...\n\n🎯 Nhân viên: Chuyên nghiệp, tay nghề tốt, giọng nói nhẹ nhàng, có chuyên môn. Từ lễ tân đến kỹ thuật viên đều tốt. Điều mình ấn tượng là thay vì vừa sử dụng dịch vụ vừa hỏi, bạn lễ tân sẽ hỏi ngay từ đầu nhu cầu của khách, tránh làm gián đoạn thời gian khách hàng đang thư giãn. Ở đây có 1 điều thú vị là KTV sẽ không làm theo các bước truyền thống mà tuỳ theo khách hàng mà phục vụ. Mình thấy khá là hay í.\n\nMình sẽ tiếp tục trải nghiệm tiếp dịch vụ ở đây nhé."
+    },
+    {
+      "author": "문성현",
+      "rating": 4,
+      "time": "2 weeks ago",
+      "text": "체했는지 몸 상태가 안 좋아서 들렸어요. 등과 허리, 어깨 위주로 받았구요. 보통 강도로 요청했는데 좀 아펐어요. 1시간짜리 인거 같은데,  30-40분 마사지 후 머리를 감겨주셨어요. 다만 중간 중간 마사지 하시는분이 핸드폰을 자주 보셔서 최선을 다하신건 아니었어요."
+    },
+    {
+      "author": "Nhung Nguyen",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Gội đầu và mát xa mặt rất thoải mái, gội xong nhẹ đầu, tóc mềm mượt.\nNhân viên chu đáo."
+    },
+    {
+      "author": "Anh La",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Dịch vụ và phục vụ quá ok luôn ạ. Mình làm combo cổ vai gáy và gội đầu giá khá ổn.  Massage nhấn huyệt và gội đầu quá tốt, làm xong nhẹ hẳn người, bớt nhức mỏi hơn luôn ạ. Nhân viên nhiệt tình và dễ thương. Mình sẽ quay lại🫰🏻😍 …"
+    },
+    {
+      "author": "Uyen Kieu Vu Thuy",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "cute shop, good technique, soft price, 10/20 also gives gifts to sisters 😍😍😍 …"
+    },
+    {
+      "author": "Sang Trần",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "The cake is delicious after shampooing, like the cake of childhood\nThe shop has a beautiful location, fragrant shampoo"
+    },
+    {
+      "author": "Sina Huynh",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "The hair washing experience only takes 30 minutes but is very enjoyable, the space is cozy and gentle, the shampoo smells super fragrant, after washing my hair is super soft and clean, the ktv scratched my head very well 🤣🤣🤣 and the price is super cheap, only 79k …"
+    },
+    {
+      "author": "My My",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Beautiful space, chill music, professional massage 🫰🏻💕 A very lovely spa for women …"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/MOVE+Fitness/data=!4m7!3m6!1s0x317527007cdbdccb:0x9d77564d5d72b9d7!8m2!3d10.8050673!4d106.7469066!16s%2Fg%2F11w9kg0_rg!19sChIJy9zbfAAndTER17lyXU1Wd50?authuser=0&hl=en&rclk=1",
+  "name": "MOVE Fitness",
+  "address": "27e Võ Trường Toản, An Phú, Thủ Đức, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 120,
+  "phone": "+84 818 617 337",
+  "website": null,
+  "category": "Fitness center",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8050673,
+    "longitude": 106.7469066
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyMa2GlIZnQ92XZwswil5Bgy8kcmaWmjBlV0HOWdK6Fc1Hz6qn0DkOxf7RXinQckxL3eUm8VVlKT-GL7ddpb9nS6GxzSKj2mKhlXmgh6MTAQkrrmNia2jSUNx_hujKEGYwd09EBVA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyzoSgq3Luf9hly0LDbF-EYADM1seiC3bWmrO6O7Gkz7TKfatmZYwbjjbjiE0I8JIV4WdBQJ8zAEBUffGwDfl5yXjcgg5FO2WXNqXLIwEKh2KiBfgeBov_D-RThMRs35e6dD1_Afw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwipNELgvnsHReLYMF6z-ZvoqO6YxCQj_VfZdeAX243FczwinrH7IPdmSnTpOOxH8KvjbSGhpmgvAPHsKF_lpeTvZgM0bzzZX17HsGePDq_D3J6qL3jcCmq2AwhnlXoXRCVrRtejg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy2EgB7rsv0mMb6M4U-HFIUtK7-uX_4RqeCMJB6PkzetzNBrYdHuDSkDSlFo-DO0qmmIzAmz3jwlk1nUKT5jWNbHDVR6pfPIwr6ojcP_e2aeeTDdPHzS50puzsUtwlPBE7MBda3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxzH83Lmm8D3JG0gIaixJnqjnnRli5-Xl7lXmtuOri9KDwDmINyEID5IsjLgSzgs9ijA1q6QOZVY69Ri5zomu7f1vd1OxCBRjrpyQpmWBaSe2nB9AwyuC-oHs4HVjQv7obv4cUT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyX0aBqGcICMASgrk7M0r_XBj0XOYaIpkIkqPhJYgCvq0A51Ti5PI5w2u3apDOWrSdzQJVaocmcAOfXKLBpBj9aZfIygrBo_DPHaRXHPoshs-CoNB_Sc6xJ5ZZOaeJGx22dMRoG9A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwhQQW78j_YE6talMFhQf_dKx1qTfOA6XskOD3EvSuP5FGqp51246t37yJXr78kG8cneAwfIUIIOlC2ld5pDMyUwmQoRTii3tRK7Vhb4n3DBkdT6pzKHVR7EpHlkKyj3G51oE01XQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwZ9sGxnEpcCWJE5McRZiWcSe7JidcK8TkQlu3u8IrL6jMS1Rpdmkm5tOzkFS1Ss9iYu8rw1_GJn3eJP4Bm4-v8obVe_Wvs-Cgn-Y7Xf7Jqy72iLHB8XyVGqrNRaGPpEckyBPy1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxen2R3WaxX7kJgUtqmRXCBxsAInCIrWNjwfBcsXWR5BCVwvHmafnw9jjjBRgvEcC9sJpDuiUD0sMgEc3Xaet3mGu6HygI4Bhai_-50IoPj9EotUnJX-eiHsnO9X9XyyQ4uKH2F=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSws39vjO2NgN6Yiyj4QRm9tfFVK2C4B8eZfhC0pw2mgDrlnWiMlZjg7iq5F5UouK9sP7zgYBLcMKeUVa59nNS2tGVO38e--gUJpWSgvEBIuPX7gnyR5m2ihrvGArufjVUSVRqwxrC-JUx9h=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwbK2EVFXKTYNbvP6h62idYAb2sXJN7VRmzFbc47I8FXWZJNEFhXXs9BJO0U7w-AJJAI4TgnUqi-RI6_Bg7pw4wNuZRI3v8rs9LfJrRK0AFuk0dGH3fF-V3dYA-ZMNpc33ibbWQyA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyntSrbXPllzRdX_EV_KvhTQVZphOebm-CewLaiMYKGB46YakqV0ucLGUHxuWmqweOliejBJTh90QPHI_Jc4jh3Bgs7kACVuPIXbI5FCm3A1IrSBEHD8hTZd8u6cVgIAV968Ycq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxBO1hos-MLQprJNcsyp-UqB8ExbGzN-RnLGANDe0JNeRy5jOrvbtgQ5ZnZmHeVtFU_j9Ph8aWWZyshWku6chLB0x9KzHopNM6vPdk3ZlFwfvWozYeMOFjT0oLF-b4rutjy3XI2uIO6AC9B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy_nNHaCYT9yoQv--KH44AixQe4b9DXl3uCI1JMkULWPnmJieaTtuxTq9esAS8fUWj9soQnQCjQAPsCMCK2V0KSTh8APlKsY007igxFdLKYyRvFgStcbAk0fVPQta27a2AABVsDS8CZRrQb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzOnYa0hxHYSW-P31w46jHC2RHR3ZwvJXYFaAbv7K6uymcaeJWuI9x8pFo5N158HVcg3rWFzjACCjxtn9BH-87KGsHsX76pTih5sdbONBrCt6mROAW_W8vuUT93eFtU1Pqce0kr2Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwxHsF-eSBgxypAxAEw-rPGLJwyBp5DeyBwXbbB9f4whY9ttE_wmIDEfaMOfEVs_jw21Grren0hJAmkz1U1UAcHBG2NGgPn7Nkzzh2OLWCgqSfyrQkMTwY1jSudw4M1fGNZouZq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxuqnC7LGm5ZJ6Vom9UA0Jcy1MATiTObHjPZIh6b5U2MwGOndU4UMwy80-IyX8gHR6p3i2rugYXdqrQp-syRFDdUnIEswdV3QzvSSbs8DPR6LscP5s7tSsvXbj7ExAJdGqONAgcHBnaoHg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkC4gtuKC4Ihqo2JE_ky9e__DpdKPC5M6TDlJXqNMoqAvXF5JbciinXgbVOIvZEkT43g0QdQAkxPCabebbXyFDxS4wz5W3BDcd8I7n-zkd1mx192V-NpOLKnkuO_PF6GIk3Lzn1aT7F3Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzpUsQM320-nsOMXuYqZ6-pskrc_qGGY4Wz44TBW4Ws7C7AhaG0m2vHW9xHi56yUo0Fixp1CrszyuXZUPUil0l_YbkSQeIjLgjHiz4ZvLzk-1bBzOFmdx6bestfW6PVaOHbrqRbAfhEpu1A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3vlSdOjnLzL4a6HjQWefRZ_V_8d71OmC1E3d7mtPb2gZ7CvLwNSGb9QMSZh9JaNp4bHPwvf7rDTLXCaAzcmi7aAEuqqyQk2sGr8a1EK_cK0-XVbH4lVzCH70ZDMSmI3GQ-X3L=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyWHk-UeZpdEPNzkU9VSTHFgGRwtVYo3IkQxQqie3EJs353nWIHHrPIv68EQMgSZIcJ8LNQe06ZZlNnZElkZTMe0opz9IAkqs5NoEJ-Wzyl4N71-wiW9ww6NmXKZLVMw3sTro4IAQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzCYKnUs9hEhBDlsG6Lh4P2HkndKrU2jQMoqAOGF_Uzv3hkJ_kDEmgGNFVEVO9OJU64k_LAE0sckjPlK6J64NJdtasA9Ld0HrKX_vDgRmQKZbIZE-GlOqaS75-TkgeBF949qt0grg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxWfuGMwmzTpPBQPxSdhM07C3QnvIRbXXB1is54bo3bVo059vxCfkM5tOb9nLt7nZd8AOl8uNo_qNtKjgiA3Yztm7NBUYk4A6MaWPrDEgiebpUKQBESWrmVz_C6pF2ZaXKg5_un8A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwiY3L727PjWfhzqpy9qKJHIRHLPRapacLrr2QWap2T20QPY83WWljCR1DCSB7gewW71FyJDzEp1OXiIRzX1VOZbWxoP1VfI2VTldqRosEY7slo93VqJURE4QV6HHlOkkGfox3WgQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyb_hdw3LvouFW3XUVwHO1X2De4KxFzNnG9rH77qmy-Y54TMwCX4D6FuT-JJxp0ZOV7l7Zoxys2wdqLM__z6VokudsBJ-9EmeTTLRS8K2EG7MkWc-FJzAksf3HG3fL4tjZ6p0BJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzXNZdjsZPYhv6aF76D0XZc8gwSgI2ypu0Yu6PNdLFU99R2OnNkD1S0dRkyZ-1HKxBGsc59rwoCP_rYsvP-nCZmK6303ky4H6C558EDAfB5BSkmqL2hCXi7wFx3KGRyPO89iEhdBvX8GDkU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlckFL2Ds925BRSlV7krMo9HjFiglVwrXPHHRtz7IMF1iHPgVKjWQyOTP9zG1Zssj3qsaoA8pOFP2H32oY4q_C-ISK5ZqlscFGVAZa7BgBNaaSQMtPMSofzxCxPKG3l3zw2Wud=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxeGlIb-81-7v2Hum0vaUXo1b7eAwSE7pcdUdSWHh7q027wGx0jY7jsw9R3XAtikBCJd_gxQ-Sqb97E_qlYft1lvBBoZ6uo6Fgi4Fy8sVMuWAi_UbgBl5nnVoS_-jdpMrhi0ZM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7jWuBG-lj1jNqZVGj5pxx7cD6eK7jd_sztNdFiP_awu1PZmJQK8Q0WOms8pyE0VFoxtqg-_nO_uKgemji40-hxGNVSzYvWaPayW54f-6lety5QCg8A803vqVX2OR8WaFUgrEu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSCXL1-zd_O2qrulYIevrheTuo1oB2u02sd7pdktNgItyB49jxKfaDU6lRC-s99YYA_8OfbztYIFbgIvZ2a5AfeuA46dKbSxdXQHU9B0WSyXfM1eTv9st46LhRbtt8FWBtWIvwUg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyLjrqOoY_TeA_ckyyFS7fVnAO-gdbv0oVKFELw3Q1l6Lzo_HU8Uv0VIrQpYpmiGVCdPZ95_U4Pv6spe06BuAu9lN3M94rxBGFLqGdkvPKQBxgcsDjueEnk5juWTcl-enV8aFw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyvezm9h8bqBHYjwyL7iGAvmZ42cJQuL0vnakcxEpHFauKG7OGKNmFFqAiaw9F1wzLWI0qVo7s8j_pvBW9dv9Y2frziWKeRReZNkTDO8kj07yRp-QHz74uzrEF37m5R4-uEhhjVIQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSycRY8BWbqyB0TYdPINDq1DDQUpCS9_9ls-gNQ_2a4E5iWxt254qYnOQfa6O3qbd2zs0o5iqUUrYX3Sz5IIIo1sh7IaMfrxuIB0xpqpSghdRz_zPuPyMNGrqvo2SkCubmRKA8pK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwOJSc5UqWoEu9TNguengpdOzoC9iBKY09q4b2MiGlKJpFl5_P_IOmZP4UmKIHD-TGLmnQluv5yt5SjNM5R4O7CiEzRVSvV8uw6KazVrpsaq5G2zYfJxy4pUX9DnbX8N4-ITPhBFQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzQiLw_Tzdth8nUndmsBFMFGADWDy0gxqYTIkhBJwqmoS6Z0oB_BWMYWWdi1W8xjSnjqzpiEhViIq85upgbRzs7_H7BPDEe4H3ryzrs_o78m05Z13ln65CgU2l9rhCKNTbBDNfGhw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz26F3keHnMF8sr912vrXBwbhPC6INkcDES9yoipW0vTMln5GQ-DX1T5J-L1a79CRzFJktAyRdFa7MSboatLFh4-KJcEeXCvfkqhQtbTy8t_MvSPpt9tuAZ8s7H4c-a9i7nBVkh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWgVO_UBQgS5gGObhuaJzOuhlwTnel3qIMpEapJVjY0lMdMZwx2kg0A1J-xidVTvGQz7Me127WXWCsAcFUX6LOUYbBe1X4X78ipqOYaMn4ntPV7zJOuLOODQ5YaZP8wj1XKiRl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzY2elhLeghHTLTgggiOOSdheH_LcjTDz6SbH0Cz2Aopbkh36pWUU81JI3upJAjRr7LXRHcQEpSQzxNsPa4tIhRlrdkSFwZmHrC75-roHZ5spFxjQo55gQU-8chYm3ClkF8ALjV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPkNGNrDrBVFhG12gGnHmmgRrF8vn-EKccdFCls9SCRdcfmIvfdCA_IiXrgGg50UvadoYjRvSkXHpQimp9xpA35QzSMCK8j5zqg-cNndXK24ZLkeuZJ6f9zBAQzCm7v02btCTQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwaLwz1S5d_UkcS1Zc2hUaIk44mf2f7uXYS13Z3snIU5vsaLkB7iSNT0Sa7LlVIoPLu5H9RvkgUUcS6TTh3_7dKxbgKGaWx-ZAQQPZYGxaNRpb1gxDpVerxcXolDn9jNd0BoEFr=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Diep Anh",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Mình có join 1session ride với c Nghi, c hướng dẫn rất kĩ và cho mình khá nhiều tip tập thú vị 🙋🏻‍♀️🙋🏻‍♀️ …"
+    },
+    {
+      "author": "Almudena Vicente",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Great place and ambiance. Staff motivate the team always to do our best!!\nFacilities quite new and clean\nDetails are important"
+    },
+    {
+      "author": "hayley",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Loved the intro Spin class at Move! Estelle was a great instructor who helped us ease into the session and made it so enjoyable + the free drinks provided by the team made it even better - would highly recommend!"
+    },
+    {
+      "author": "Maricris AG",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Had fun with our class with coach sysney!"
+    },
+    {
+      "author": "Covalent Bond",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Had a drop in class while travelling here. Awesome vibe, friendly staff. Highly recommended to drop in when you are here!"
+    },
+    {
+      "author": "Jess Vo",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Amazing gym with great workouts!"
+    },
+    {
+      "author": "koh huifen",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Very intense and good class!!"
+    },
+    {
+      "author": "등정초 ‘s Youniverse",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "- Space: Elegant and classy, the design is super luxurious ✨✨✨\n- People: Friendly staff, professional and dedicated instructors\n\nI really like it here and will try to go work out regularly hehe 😄"
+    },
+    {
+      "author": "Victoria Thomas",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Good instruction"
+    },
+    {
+      "author": "mai seua",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "if i could rate this place 5 stars a million times i definitely would. i do pilates every single day back home, and one day i came across a video about move, i never visited vietnam before so i was like wow this seems great and booked the trip. i’ve visited many pilates studios across vietnam in my time here so far and move is by far the best. you can really tell all the instructors know what they’re doing, and they push you to (safe) limits because they know when you can handle more. i had ride classes with nghi, sai, and leo. they all were very high energy and encouraging. i have never taken a spin class so this was very new to me but i gained a new love for it. i had pilates with nikko, sy, vy and quynh. and hybrid with nhut and sai. i can confirm that every instructor was great and i left with a good sweat and high energy. i am very very impressed by the instructors at move, they’re perfect.\n\nthe ladies up front made me feel welcome from the second i walked in. i definitely recommend this to anyone wanting to experience real fitness while in saigon. move thank you so much for the experience. i’m already looking for flights to come back to take more classes. thank you thank you. 🫶"
+    }
+  ]
+}

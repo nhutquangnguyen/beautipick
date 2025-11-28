@@ -1,0 +1,90 @@
+{
+  "url": "https://www.google.com/maps/place/Aura+Dental+Clinic+-+Aura+%EC%B9%98%EA%B3%BC+%EC%A7%84%EB%A3%8C%EC%86%8C/data=!4m7!3m6!1s0x31752fc47f10cf9d:0xd918d82d4e7a1b64!8m2!3d10.7767759!4d106.6811055!16s%2Fg%2F11h564g4bw!19sChIJnc8Qf8QvdTERZBt6Ti3YGNk?authuser=0&hl=en&rclk=1",
+  "name": "Aura Dental Clinic - Aura 치과 진료소",
+  "address": "1 Đ. 3 Tháng 2, Phường 10, Quận 10, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.6,
+  "total_reviews": 18,
+  "phone": "+84 903 737 443",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7767759,
+    "longitude": 106.6811055
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzskF2ioERnYKTzd2_3dSjYZAtRbVzemM-4w00k6PlkgkZ1l7bvnlSQmkinzkmP2PE7zunkwszARwzFfxXI9FwAevbtUwmTpAFafHSpAHdCE42pQQReyJahoaAqec0XwcvY5vaLHw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw1V7IvaNozi_GUECon9qGcVmb7Jb9Mi_XoYpmgXSmCUO-GB4QmvqbGvCnyq_Je7oN3u2ETfRn7QDiGWj17Jibk9sTCYQ9bRYHO3pQghkXdTPEWs8MNKMa-EslCZZUMovhpTBLrMg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxcuTDsLIQq5HK0C9NSqpTQRodRFOsSl3ccRYdP_P3ubqnoGos94K_MfMwqpor57glX7_QqjDrAD3ImUTTVCEFRl-c-6S4KqtBYvdPDigJQANdqjk5dYe-is8RAQkdpkcrIejo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJbt3lUQwRvKVJNspu2CR4dDMsIztIABIjCUKtuv6_ao-FEeEKRHEXznoL6Qc-K9WRUFtPGCb30rQfrZ14-MOWCx6FtnzE9rb4XK1HS07aDGfT5zZCW8hJFgwPbtCE5_ZbkppG0Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHlBVq6b4ebY5zoA6VsDydvHnwtCB5VxuDT5mshjcsADhWa8Ke-Rs386OB0jZ0SnT-asgcpeTxzqq5Ootr2ADSElO3jioe_lnYeRXsgLxTyE6Nm7iYjnncearm4k3Iq7gg96L-mQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwggFVNKy-u6yYq9XOa7R9QenQbqyYSVlRFrHxumCbOiKhebklGnA_iBrCPma0ia4_5BOldQA9Yi1UnMICf5soxMyLc1vIqrdE6Kn7Qz7bjiNBP3esjHS17xqMBv-5gIRNoGrxJWg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyx0NQQeEcbPB9uN-4dm5G6b3U-8pATP3FSe6-MVDgXzY1np1yw_3SjLvl1zc-wKBGdBGbfzcAuINyNxTf4bWu_XZw-f6fOj3bgkv7Pn0gNP1vbdMXvT09vc-VKTfpZHb1CcboZmA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwms4bBQGl8-AwaiB9rmEU2PQyMc76rLA3-ujldmdKSgPtyZeLLKpS6i6E09umskfAkuzcqnQv8becFRx4XE2cbpk0GLI8DxICDqB1bc4rmAMzfXsVytPqXSVdAtyMgF_aHkVR_EQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxCoyfNprqC8Yocye-ZlJh1x6YGZUP6S-bBQTAVonNqbZrH7jOUv3MAT4M6fx8g_2rtpUa71FNb4d1JUtgp88E8I-yGutdK3XSBp1PDug9f_PgXRaY_c8M36qltLf30AS2uPFo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyQBYQ-XD_1_11d7R_N5Aa4FQf-GWcJVDTleoVIulmD9K7O8ufG1n22Kzjw0ssNBeD1QSnhhk-pjj2SfpHuPfz-wtHveGcTj4NTE-M1UtczCelmp74djBGbBwGT8posb6woQzI5pg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyUVJqHGfm9d2T7CUqVaw93mKHEYzX40mjSQSrLpyv-M8mdvw_t7B2Jy2N1_-ClhEtJYTOcDhGS7c1_XIQMSeuaqGpVHK_BMyzUZFd5-vogETVVQ8PU9pca71pl9UpW67ZgQawK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyvlWqgQaDo7UEACaIKhxKSKgJ7BoHOdf1LWIB0c3OOuMJ_id39Gq1sgcfpWUunbg-Mn9_irqzIhQCItXMzDTvxoHQW-_lvFLDrK-d1sSbR8_Iv4IGr4hYnlekCNG9fMaIwhIatfg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSWutkLhwzT0lm6SF9E56Spzj87se6t55Rt6qzOg_qHXqKmUPd2DR78pSrEBCuNtr5DYIssz6ZbcuepsQM03iDzerT2cJ4uu3VLHyH1yBcSA56QO0ClO3T3Nr1IonTggNiGpb2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyCVZLi5ATlvu45wocC-K90gewYf7iu14zPORE0aNQZECxghHhV6JmsxxqQ6Hjhs9WCa_UqvuoVS-KqiZcp1nJjeVqVj0SwmVYvKlk1nYGYHNq58wmxcaPh0uC4wO1s5C19pHLj=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Dư Đoàn",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "Hải Phạm Vũ",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "10đ dịch vụ"
+    },
+    {
+      "author": "Phuong Nguyen",
+      "rating": 1,
+      "time": "2 years ago",
+      "text": "Dịch vụ bảo hành răng thiếu trách nhiệm"
+    },
+    {
+      "author": "Phương Thư Lê Thị",
+      "rating": 5,
+      "time": "3 years ago"
+    },
+    {
+      "author": "Cường Nguyễn",
+      "rating": 5,
+      "time": "3 years ago"
+    },
+    {
+      "author": "Huỳnh Bảo Nguyễn",
+      "rating": 5,
+      "time": "4 years ago",
+      "text": "Phục vụ rất tốt, bác sĩ thân thiện nhiệt tình. Cảm ơn nha khoa đã giúp em có 1 nụ cười đẹp và tự tin hơn ❤️"
+    },
+    {
+      "author": "Necla Ulutaş",
+      "rating": 5,
+      "time": "5 years ago",
+      "text": "I got my teeth cleaned and polished here. They were polite and good people. I can recommend."
+    },
+    {
+      "author": "Quyen Nguyen",
+      "rating": 5,
+      "time": "5 years ago",
+      "text": "Best service and quality"
+    },
+    {
+      "author": "daniel park",
+      "rating": 5,
+      "time": "5 years ago",
+      "text": "베트남 호치민에서 편안하게 치과진료를 받은 곳.베트남 직원과 원장님 친절하게 영어로 안내해주셔서 넘 좋았어요."
+    },
+    {
+      "author": "Phuoc Tho Le",
+      "rating": 5,
+      "time": "5 years ago",
+      "text": "Cảm ơn nha khoa New york đã giúp mình có bộ răng sáng đẹp ưng ý 💖💖💖 …"
+    }
+  ]
+}

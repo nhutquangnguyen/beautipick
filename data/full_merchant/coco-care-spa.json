@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/Coco+Care+Spa/data=!4m7!3m6!1s0x88afa42db174dd7b:0x2b0b5b86369ecde5!8m2!3d10.7697963!4d106.6930178!16s%2Fg%2F11sdn228m9!19sChIJe910sS2kr4gR5c2eNoZbCys?authuser=0&hl=en&rclk=1",
+  "name": "Coco Care Spa",
+  "address": "98G Bis Lê Lai, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 831,
+  "phone": "+84 906 364 798",
+  "website": null,
+  "category": "Spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7697963,
+    "longitude": 106.6930178
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUp2FYmF9-vTF4mnQiDxOV8DHPadNRwqUjEs2aObl25Kk0mi54gLYxrEtWlm9hh-nNgmzo-8q5StV1lnA-6tYBPlVdyK1-yfr28cNHDowlfd5gxNRUNy4X7r1UrIKp8xx7s2a5Pw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyQQJ4zrNhRiN5Kq9Xj07sCdCRvMV_lp57mlqZjYWtX4l_KPmqi6N-YJ1xB5c2pJPU20kL93m4DCYk1b1OTxPFdt98Xlx3viEJu901FZefber2zdGTnPIY8frXp7QEQs5iLdVmcIg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx8k3pzGTyDKRbr_XFcfUD8ZdWj00dGOza80Nh3mk3n4FdYngo3GkOQZcT-vjCHpGqXHwsW2xX4XonxZtEzdJANguOuyWib7WIgfQyOykYS3uWcwkTj1tW7zXMQ_BCNL8BJpgzHFg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy1-Ue8IdHED0447QITKvTGN4E8xZ-bhj3IPkD3eqUwbUo1FXBfNN0zK2G2WopFkolY21cNjvwdqjasVYPH31ztkwjwL8vzsLHD4oouchPhUkkhnkqXTGYCBXZR_tHk-VMVoCPl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxipPGVm-s-LPZ8CHyPw1JbIyMteYXJI_OvELN8OAfOKo6tp1e3cTM592IhGdr3NtzzQqQ7k93-7yrVYdQOtsgwq551Ls4kY0WlZHuMXYNxg0_yLRCibg7-XYLzoCOnu2Qqu-FiRw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSydEy423JAR6seH-8INd0ttfF_Nd0OA9dPRaUk-psPfsS2wf73BAQP392jC0eNNj4tFk50lP3Cd3Kse2N6ySeKrYqKJbaAVgwnsGUIQUP6UylV3SNMI2sidUt28qAPNFBkNpDo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw92bxcDsInbF4LpgNOOhawBmZKLSfMVPtyPJrv9Rf7LSdtR1La8Xn_8fI7TWhzEKjVPfRxcHUKr3ES5hhKkO45dBTApR2_aSa5fopcu1Ks2mhtX108JXIFWhfa0WT6CHUh3UJkcg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSykwsK_4ZE-veMblvXU4677I8nEnk2-HqVzp5MU5QiXxzqa-hZ_IgTJ81Pvia2snE0FCNs434hfqHl3qBhypQz2t_noUnRviQJhJ7Ap73EnMvYT5dEZiYCtcQ2GSh2-e-EoblFPt5vLCOln=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzHnzaqikQLTdK1hNeWzbxx1n243ygYLr24zkQwcybQX0TfAKIV-C-DhALkg9QrJMRf3ZM2EDTyvn8caT8gtUedoDpnPjiAd-7qIhGXuFyz4y1TLV2oRvbBniyE7Rv8UaLiqfBtd9Y9sHs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7q5f4gzFvkVsTG8XDRtNnh3KZxq8HsNkOn93tps3rzMAqMbtL9XDGIHTqUbg73BDR6xBoVBRPY0r5dzaR5HE5WM0HSyqZNVeJRTOe8-z83TvVz3BCwy70g-QauSbbkgo3nCEXvQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSaXT3zR_gb63Lo9mdLrbg9RmozO476-iTTsfFHgx6TIWLHPozEw0yn0RPSJZG6kEkMFbrvf2KLNCGN4higZ14gz2_bZ-44_yQeImSqqKvM224KbtBs5sm15Dlw7HqB7GTBsB5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOyXqdhOm15v3upLN9bfhd3ItHHdAVJHX_W1Qob=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwRo-jnli5Yt1Fm1KxoQ2UaCXgNzZiMHTk1w99FQk30f_THDN1wJxEx-oipOuXR01WtYIWiqsIiInStd2ECW8XFP5xnWlwYE7EXKA82z-2Sr3tN08PoIjFeQ0yEkXlL-Zhismw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy38CgTiC2IX8xPV7q-t9SKx37v3ma2-XCUkEaBKOeVcoDMjZ5c5N-D_3iKJZZuWVOH9XVWPLNGGVh5ufwEh2_mXB56T0VQvQPUkDFXfXW1FqZUNDq0nZUeIwQQqSJ1-P0mLAzWGzJHOK2d=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWyFwzi8fVyDM2JJmsQrCBiztFuTisNjdiQuhlzWxyqoG6NlwNY5oawcP4M8ROl6pUngglGKUnppB467Ntc9aqdUgmK2Yy3zaAUZOnBj8t7Wcvos24HH38yMZ6QvOuQ_oVKm0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP0KJM2_2sYu76W-GHrTCjUAnFlnhuO5NjJB0sv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxx0FVV3EherHvU6opSZvreQ03syoFo17cjsTCRJX5YOe189P7ewDM357epNQqbXfoTHNwgygHyVoawP316uU0gEf457ICoxENVEEUb_wIG7tpVJIHtsV2AuVmWh7qwKQVPM_VnGA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxvbpLzQvq-Jc_zmSjsEJi2l7R6JJoSLufON8Ke-HHLt_Gd9t6Tqb0ssDmqbMt2QBiuZqxRjlb17sqPZiiIsr_TdwtPhMxveceW1-WSbeSEabkq8aPTdkuNXOH2qMHbvti8O7BGHg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyGF4VM8DzAqOyMyu39cManz8r-MehZIbowC6134k6mRfbx-ZGAG995PIYsSRDTeX5BoIkJ7cNrTSh6WG9hwlRL2EayXsj9DHrMQqr9u9ylDna0X8JK-Qd7xaO-mTjFU_PAyY6Iqg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSykX8uAJ6UrqZUxJ4E37VmOfZZ70nNH47AlBDZDQkY-XMhyQ0mLkP5sxWx-DnubUcybac3PLWu8oRrTAKDb19QSi_HfBhnjXuCpyipayvg9sC9bPJujrUv864R6n8QZmC16Y95wQ-hedrL1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPilvAKrK7FmxP9fdihSdJNVQv1a0u-zcR0DpSI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7wrDvXcQeIxpXIedMOOvMA1nR2SJPdO9RWCj5p_DTF1M69xm2xT7d3lphwMMAWzZlPBA0bLQJuKCNCX0lYkJlhjA_1_6Zm_6QLntQxZI_vTmO39FMs2Ig51UWX6bt7HZbJJkaIhK0OBRS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMZAVbSMiubyOEUTvJvQbU78M2sUk71ImrNJkNk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwdKyy1729qRyeKiv17Fgxy2XJYhgAKZWXWpnOd9jmR8KoHQycih6VgjFWCZPu_yaY6rPvfEC3AxO6J9bSGTAF82_9Vq9d74mE_6KWXeWoHw65ZDTGXEv-8erTpba2brXCtayAE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwR35zqaYhpWiHa-OIhFNk5aNrRPV01Yr6YOGukLdy2AyQZZ8dsns8yCDjm7MdV7TvE8GXphWXLjqohMdIM0_VZSmd7ORtt8MPZzcJc3b_Omy3lNkVJsvdFG6EmSmg2au4Z0sCm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy0AwsMb3Nge_0vAinovqvnFdwb8efyg4lICRewmWFUgRp_soBt5lhF8wi-cn5grfPY6L3phAi5O8wuTsPWLgJQ06FQC0OK0f9iTHwQOzv2-EPWKsQ5VgPrm3fv3D9qzXRZ95cy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw37VMpAfNKJLh_9E2knFRUtJ82ou5s5BcMzEOzKqQeJP0EJ7x4xWWLWshrC7d8Lzh_NA7xoBfphqQ-QiOZax277pj0VelS6-muA_nlDTFA-V8DashVrY3xblyskxoWBexxooL4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwkgzVLJHuzEUJHG7-LhTSY0m8D0ntdZEXMqIeBlhOwftEhsSq4A7FYvFMp2X8yk2nmrEZOgiDY80CuO3qf8rsxfUx1ygjju46wdOQ2Apy7dWBkKKGIqrx5wMJC5VIarqK171F9NQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyCho4SfSPpzIyWf2AnK2y4ScVn6Mx-0tCw9oxwvFcOK0QGMQu9FYxBZ0erx5y4U5smxejXudtWpx7slty01dG99FTAOX664HIqyppPDFCZwJTLmHmaCLMzbyzEter2K8elehlrNw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwKxaKzHjlP0fKnQFHRT2hVfM39vwnlSY52XCQjPsR3rUTFboJfjj7oC4rOGJaJVBftmvBKa5iqtl2HEh2hTMrscgAk4gHPPXfc5-9xQEm8Uv3ZM1EVx39ZnyD2JDq8iD5KnpPG4Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwzo2-KEKIRFVL7u5BkIduesGxVm1gqkUGwtdg_u2OIia2JynFsMkPL6IuQJdRTlYZlw9pGyeVYeensEvHogddw5dd18Nd1eZ1QYqtCrw1HKZPWKjo_9hlg3D_Src_ih8z6lheH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx3fQHitvdb_Ha06Z0qjrC5q6EV_2J5N4Aay2pX4-rkGiRORj9ru_r7R9RnJP9ia0-oues1ZGSDXyt67bHjesho9K6h2iJAXoizaCrX2SHKkp2LBSrwRh-Uey8u2Y5v15CvhDEh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyEacuABclFlUwPSD7pbeZk50UsfmmXpO_mkGaG4x9EncGrwYfq0Sqjb24SneNJFKa2GPwdeFejfuDKbUBKow0mdFclkqjXzj2cen3s_4GWKJDTltDihWs4PGsZQf476nPj4iq8zY9v8NZo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzLHPYfUXqptr4F9g4hfAFPLDu4eWcHInZ2NRKoyDm9IjkLwvohLLZw8Jq9MG-3LqKmZhzbn_8oajfPQ--CLPwtgPSlQJcKbGyAJL1zl4r2SMdawK_UJxoB2jcBO3Qx23DIRaxNSA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwIrf9khc3JvcNzdQlsICKXV9Ga9O57X_hneIo3em8anFoMksipEgB2Zy0ZjemU5mQJnhNP-45SVCag5KJXkrJ4GCk-EAFR7dinCc4fWHWjPJZ-3OHeTUjAsqneRaVJ4-uuL3OQ4cWbHSkK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyqnOOyvWiWig4VZ6IEQFotSGP09ifxtO14HfCoAz4j2uqn1j8oA8WTfwQ2Xxjow5gb-OKikO8Liw0iTU12RZUYOVG-DH4GRllOmv7MmbwFg1g65fQqz4OrWU5CKT07Z0qj-5HaTfTmPMMf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVNhyl4ZIEdlUBnXfcWqtpKct3Wr85MfWWR9bEaGNC9EnV7SBzXKhUi3bKWeldKSj3x0Cme6JZ8TFOr0Xtxhnd7N3jDrEzPsWPhXAsV50tGUa0P5blgGqPh6AqcY_R2Qtfhp7saQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzbc8hQvqxWHBVzRSRKIm47_hRoyn6ObOX13xp3vq554MVRsy_cRjb95fBeljsvVV-HJyMopw2WXzEThIHBPojlTR1hpblBndoVzdT_UqzX_wJeFHeZUANXEfNapVh_memb1i2QDxh8HxAg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy2hmLibFz48Nzq5jdIsvRh0A_sGDhyTLNAlehctYJ3Gveo-bkNEB4F7GMoZCHtB7XCkrVL2qXy9LJlZNNiDnKFUsvNQYTRY0m__E_FYZQVmLF3tXXGvVKbmqdrGgu_9MgcU6o=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyFEcwAISZOJjUaoVCS27sXIMvfC5p7g1e_VAm99-rStOxHePDLoOAFgyWpylQPOBd1-w96orJgPpl-06IVBWA1IBcnFIQie33Jre-OEtmuRhSbec8hisAGwu8qjz4ynxhYhRE=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Andreas Hammarstig",
+      "rating": 5,
+      "time": "5 hours ago",
+      "text": "60 minutes foot massage was lovely and i would recommend it every day of the week."
+    },
+    {
+      "author": "이쿠죠",
+      "rating": 5,
+      "time": "6 hours ago",
+      "text": "한국사람들 제발 호치민 가서 다른 마사지샵 가지 마시고 여기 맨날 가세요. 제가 가성비 2곳 고급스러운 곳 2곳 이렇게 총 4곳 가봤는데 여기가 최고입니다. 마사지실력 여기가 1등이에요. 근데 가격마저 가장 저렴함. 안 갈 이유가 없습니다. 구글 리뷰가 거짓말이 아니었어요. 모두가 진심이었음. 왜냐면 저도 감동받아서 자발적으로 쓰기 때문. 여기 안 망하고 오래오래 롱런하면 좋겠어요. 마사지사분들 제발 어디 가지말고 코코케어스파에 오래 머물러 주세요. 저 호치민 가면 또 가게요. 여러분 꼭 가세요 정말. 가격 엄청 저렴합니다. 제가 잘 기억은 안나는데.. 여하튼 로컬이라 전신 60분에 35만동도 안 할 거에요. 다른 가성비 업체는 힘으로만 몰아부치는 느낌이었는데 여기는 스킬이 남다릅니다. 다들 경험하시면 좋겠어요. 제발제발 여기로 가세요 다른 곳 가지말고. 진짜 호치민 1등 마사지샵일듯.. 제발 사라지지마 코코케어스파 호치민 최고의 마사지샵이다 정말"
+    },
+    {
+      "author": "Lüne Hedde",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Que dire, que dire, mais QUE DIRE pour ne pas altérer l'immensité onirique ou ne pas enlever ne serait-ce qu'un nano-pourcent de son côté extraordinaire...?\n\nDès qu'on y rentre, on se rend compte au bout d'un millième de seconde que l'endroit est chaleureux, doux, que tout sent bon...\nOn s'empresse pour nous donner des claquettes et d'enlever nos chaussures, on nous offre un thé et nous donne la carte.\n\nLa magie commence, même si elle opère déjà depuis le début... Bon, en gros, avant que tout commence, on peut déjà dire que les termes \"SUMMUM DE L'AGRÉABLE\" y sont cristallisés.\n\nC'est extrêmement confortable et on s'y sent vraiment bien.\nL'épilation à la cire, des sourcils par exemple, se fait bien plus dans la douceur que dans la douleur.\nUn petit instant de bonheur au milieu du tumulte de la ville.\nEt que dire de l'amabilité, de la bonté, la gentillesse, la délicatesse, la bienveillance, la grâce, la passion, le savoir-faire, la sérénité, la tranquillité, la quiétude, la patience, le calme, ou bien la douceur des deux dame qui nous ont reçues, ma compagne et moi... Des mains en or, un sourire charmant et... Oh et tout ce qu'il faut quoi...\nUne experience marquante dans le meilleur sens du terme.\nL'ambiance qui y règne est digne d'une caresse aussi bien pour la peau, jusqu'à l'esprit et tous les sens exaltés qui n'en ressortent que plus doux et enveloppés de tendresse.\nOh, ce serait simple d'enchaîner des qualificatifs ou des synonymes...\n\nTout ce qui y réside... Le bien-être, la tiédeur, la suavité, le velouté, la caresse, les petits soins, la douceur affectée, la clémence, la tolérance, la humanité, la bénignité, la docilité... Et malgré la barrière de la langue, se comprendre était pourtant limpide, et la complicité fut systématique.\n\nC'est le 7ème Spa / Selon de soins du Visage et du corps / épilation Mmanu-péicure, etc, dans lequel je vais à HCMV, c'est de TRES LOIN celui qui m'a le plus enchantée Non pas par son exagération de luxe en cascade et de \"Regardez !!! Moi je suis le meilleur SPA !!! Moi moi !! Eh moi !\".\nNon, justement. Coco Care est peut-être le plus 'modeste' des différents salons où je suis allée Mais c'est clairement celui où le savoir-faire est de mèche avec la sincérité, la passion et la douceur : les 4 cavaliers du Salon Absolu. l'AbSalon...\n\nOui, bon, je digresse et je m'égare mais bon, vous avez l'idée, c'est le principal 😁\n\nEnfin bref.\n\nMERCI, COCO CARE 🥰"
+    },
+    {
+      "author": "Stan Campbell",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Fantastic service - really professional and affordable. Highly recommend"
+    },
+    {
+      "author": "Edison Feng",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "I got the #2 combo that included the body massage, scrub and facial.  It took just over 3 hours but the masseuse was excellent and I would highly recommend this to anyone that is looking for a relaxing time.  Price was very fair only costing under $35 USD."
+    },
+    {
+      "author": "Carlos",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "Alejandro Jimenez Garcia",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Mi amiga y yo salimos encantados"
+    },
+    {
+      "author": "Pau S",
+      "rating": 1,
+      "time": "2 weeks ago",
+      "text": "Wirklich schlecht! Mein Freund und ich waren beide dort um uns die Füße massieren zu lassen. Gegangen sind wir mit Schmerzen, obwohl wir mehrfach darum gebeten haben, etwas softer zu sein.\nAm Ende beim Bezahlen wurde verlangt 100k Trinkgeld zu geben.\nKeine Empfehlung"
+    },
+    {
+      "author": "Dalia Pumputienė",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Jun Morita",
+      "rating": 4,
+      "time": "2 weeks ago",
+      "text": "[No. 2 Yoon-san is the best!]\nCredit cards are charged an additional 5%\nThey give you tea at the beginning and end"
+    }
+  ]
+}

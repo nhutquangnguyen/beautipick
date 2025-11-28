@@ -1,0 +1,79 @@
+{
+  "url": "https://www.google.com/maps/place/Make+up+Min/data=!4m7!3m6!1s0x31752f004ada7833:0x8c876388b442d6d5!8m2!3d10.7600773!4d106.6908331!16s%2Fg%2F11xmx9_l18!19sChIJM3jaSgAvdTER1dZCtIhjh4w?authuser=0&hl=en&rclk=1",
+  "name": "Make up Min",
+  "address": "35/7D Trần Đình Xu, Cầu Kho, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 13,
+  "phone": null,
+  "website": null,
+  "category": "Beauty salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7600773,
+    "longitude": 106.6908331
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyOQOr-25-nuEEYXMJSctNkrLnoxpw9eQre0z5gGvuhlMLvxKc_dGtaSWIwpW20Pn0CMA9q-ihaGkIOMdA9TPl57dRELEemmGSV18Xjjheux2y-7VJx6bbBfUp5kxO3jxtnMLOgBi4en35c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwtb_ZSQLNT946uvQGoA8Jb7G4kk3a2Xk6xO9ieVpD_5ajZFVIJ6r75nT_fjmZQ9U2UNOgQbhzigA-pkskePYkdopNz78CY1La465mNcwhzZ88va3jAgC6IFbBgj3Qrw_0jfhvFR_tGtQYR=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Sa12 Sao",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "Le Huynh",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Mình vừa hoàn thành lớp makeup cá nhân 3 ngày tại Min và thật sự ấn tượng . Giáo viên chuyên nghiệp, kiến thức thực tế, dễ áp dụng .\nLớp học giúp mình hiểu rõ gương mặt, cách chọn sp phù hợp và tự tin trang điểm theo phong cách riêng . Rất đáng để trãi nghiệm!"
+    },
+    {
+      "author": "Thiên Trang Võ",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Sau 3 buổi học mình đã có thể tự make như thế này (cô giáo vẫn hỗ trợ chút chút) và hiểu thêm kha khá về kiến thức trang điểm, cảm ơn cô Dung rất nhiều"
+    },
+    {
+      "author": "Thanh Thủy Huỳnh Phạm",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Khoá học make up tại Min rất thích, dù chỉ có 3 buổi nhưng mình được chỉ tận tình tất cả các kỹ năng của make up cá nhân. Mình chỉ cần học 3 buổi là có thể tự tin thực hiện và có thể tự học thêm nhiều phong cách make up khác. Đồng thời, cô Dung rất nhiệt tình, kiên nhẫn hướng dẫn và chỉ dẫn rất tỉ mỉ, giúp mình hoàn thiện lớp make up của mình."
+    },
+    {
+      "author": "Ngọc Dung Nguyễn",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Học 3 buổi make up cá nhân tại Min rất ok, giảng viên nhiệt tình, tone nào cũng đẹp, cô rất quan tâm từng bước make up, chắc chắn sẽ biết làm sau 3 buổi"
+    },
+    {
+      "author": "Victoria Nguyen",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "After finishing 3 lessons, I feel more confident in doing my own makeup. I dared to try things that I never dared to do before in makeup."
+    },
+    {
+      "author": "Kim PHƯỢNG",
+      "rating": 5,
+      "time": "3 months ago"
+    },
+    {
+      "author": "tran xuan",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "The teacher gave detailed and enthusiastic instructions, pointing out common mistakes when doing my own makeup, so although the course only lasted a few days, after the course, I was more confident when doing my own makeup, just as I expected before signing up for the course 😊😊 …"
+    },
+    {
+      "author": "Ruby Nguyễn",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Ruby learned personal makeup here with Ms. Dung, and was instructed very attentively. I just needed to come to class, and the class prepared cosmetics and makeup brushes for me!"
+    },
+    {
+      "author": "Khoi Anh",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "After 3 personal makeup sessions, I feel very good. Thank you, lovely teacher Dung, for your dedicated guidance."
+    }
+  ]
+}

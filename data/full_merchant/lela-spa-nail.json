@@ -1,0 +1,95 @@
+{
+  "url": "https://www.google.com/maps/place/Lela+Spa+%26+Nail/data=!4m7!3m6!1s0x31752f00255d441f:0x3866a67c18c9309a!8m2!3d10.7695597!4d106.6922183!16s%2Fg%2F11xdjqd2n3!19sChIJH0RdJQAvdTERmjDJGHymZjg?authuser=0&hl=en&rclk=1",
+  "name": "Lela Spa & Nail",
+  "address": "118 Lê Lai, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 16,
+  "phone": "+84 977 204 700",
+  "website": null,
+  "category": "Nail salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7695597,
+    "longitude": 106.6922183
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3YPFTqciKazwSebOeTk_frH7jctBTtltLVeP2As_ZsFCE4izHb0BUEzaBgVYeakOanxYVClKdHg_ZCgOfGTNtfCrhpR6u-w-P0svxlbu5mq7E__-foVycx2bD7-mN2oj9iF-pJ9izXDHB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9MMNGUmU7EeAjMf3xNRACWS4YCEQoAoKHuShTqVVkGE7OOCnKjDImQE1fOqkC7iThe3v5OIlELccZKHHakh0GgUhC9vhJJQplc2h59ENuL7bBStz4AVYT5eGNUBnXcGka3xMCI30HqYY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzm12I8AV243zwx9ox7Qf3H3Hcv3OVnaVx22Wc5MqQbyFhOwhKxCLWWjUM_dsqhNyl8LjaiuXqB-GPpz0ZwfA4Q7IYSLQSGp3AcNzrkLRyR_nc73OksXf5lxznpAgjAU5q-FD2ksD1CM3th=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyG6VLrJXZMtKcjbs9CygXNihUX-pjc1MJozxF0slmMPybYWNDJ-LZJyzKTNZwXTnlQ1PD1VOgvVdvKUL1Rg0hU7b3pfUG39EjPgD8CEDMpfsXSQotL_QzP3MUIlxOTv5tFs7CBCA52k3M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzRDwwbFnJ1fKnVCl8FESMsSDL3wbExicacGXIFx6AQyPT9rj10Kb2PX0eCu81G_FhQNyqgAHli7AWazaQ7tlzbnDXxhzl9HxlcB_0KyRuy4sN0wezhNpeWHFB7uYZJEpzANkBPbaYDVS23=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxI5I2czDBpsD2XOxeiouMl9KNEz5WdoNaDfHUjoCiNp-mX-ElPo_zKEssgUyxnfnlrdYmhZ834vkiUDUXs5tmU0dnHYfTzf4Sdqf7NGEXQZmBcpPvcTpBighOm27g6nJT4BsXeRjODsNs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx_7cnyCrfmpi5IPj4JBQAs6ccY8JZ1xFdOSmTzyH_uw9p5eaPMgQUHKect8ipHY5m8iHHmPxP_6C78PRkRVDqt8nhu5gvDGc7zyCkx9ZirLQxo9LcFpUMq4CnTh8hHxkmmtHvJZYnIpJNK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx9x8Gf7AQCcB1E_WkP9dMsrKujmehOyig8xymcVoBtyIaK06R3JDyPuqPuIInD7y6ROQGBUTpOTGEaeImBFruENMiMKKHtLE1DUSrdSCoevCg8Lq_KpIwEYpBNZSTT3kVP9n4Di79JYuml=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxJBl_8xOi_K-KjWj1WDg3RCRN-WBE9eKaRJhrGzelH56j-JyKgS0SsXOECiZyqu2wLMSCU0zr6Ty3m3IhDv5hG9HhUH3ddgvMBqyOmUiZjx4_S_Q-b1EFQ7_J6x4ZDKor2azz3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzCxtcYsc7ycyM_NNupaMV3_eqRvJPe0lQNnVZypjywMN-yKWcE4YEcDPF3l3sORUfAXD1dpzP5m8Y6msNq4-FXtwk3zqODFTtz1twGZI2t6CwEkIygDGxwocrAsj38Qys52KELFiphS-XH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzi1aQg3rjzsMc1Mq9G7hhdLNgMgnDOBQSNMxtN56ZYodJ9W7L7KQJGb4MrYhLSh4Uv7tQuEZJDOwliUbo9uSvUV5LW0dYu3nJa6P6tkmG1v8w8jf-wuiJ-tu6SXhJnSXaxgLC56sXFglVS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxi6eNvaAz8oc9Vd1LzC9bd4x6fiKbxz167Qb8AucefFFU0vBosGgdQaVLvbtKC8WVsiSrDuWv60mFSJevtCnocGl6VVUIulH9dvHBeRa88-KyBaGSAiWeibDlTOmmmCBeMlnJzPsxIyTUj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy8ea2p6nxb6WgVGvZ_gOnXzgjjtu-wNaXdpDZj-aBgUJbGZ1DcxzXKL4Beyf6zMWCYvoQ1iN96MP6XrIDaHv1r5fWdYn5dGz_3eSWga0yPbXCLoQqKDetHDfcDhOt32VDO33_2_CxAuz8i=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwjvvgG0batKR9-AN7famLEDXCiZZ86DRgft9kNgjdL3x-_WVj4evOXw_9WTPjML0QiH0XrbZh9ZTihN0Hm335OLVTfS9nEtFFIA6tArJQK6AVqHs0ZOK5n5u1OvsGfXZCq2kimDUtIWG4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw_SpBdqjq9ob8ZYAGSz1gsZrJAw6ZDPxiDs0KTVMRxkLPiOznaBwApMVGvrvKJuMixJQcN8k4rI7x8l6JAHuixRCyoQ8kzn4VPP86pBWuTxS2uS5haB8yvUGH92sQW5yVvODe2ljck29Jx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5aO-jno8p5L1jBoaNt2KFx-tEyCOJs59kM8i6fV5bi2QuSNpOoosFGgtmLpvlIv_mvuwbj0PUmxN0EfzcOfmWnM9KFB039uS_4A1zmlIuGLBlk6_gc61KMtSMiZNgxLc7s62ZI6GzW37T=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Luna Van De Ven",
+      "rating": 2,
+      "time": "8 hours ago",
+      "text": "I came here because of the good reviews and i actually think some of the girls do it pretty well they are sweet and nice but paying for a french pedicure and get such a unprofessional result is pretty deceptioning the lady had to try 5 times one finger cause she couldnt do the line well ( i mean the french pedicure is probably one of the easiest things back home i do it myself and much better and i am not a professional) after i waited 20 minutes to dry she told me i could put my shoe on and 5 minutes later i take my shoe of and this is the result ( you can see in the picture below) i feel like a i just wasted my money… and now i need to pay somewhere else to get a new one… im sorry for the bad review im not like this but i can’t leave a hood review for that:("
+    },
+    {
+      "author": "Ana Berlin (abc works)",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Did a pedicure with semi permanent vernis & a foot scrub, as a walk-in. Friendly, quick, great pedicure! I ll be back!"
+    },
+    {
+      "author": "Wiktoria Szelągiewicz",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "Very friendly service! The girls provide top-notch service! I highly recommend them! 🥰❤️"
+    },
+    {
+      "author": "Cassie Nicholson",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "The best foot massage in Ho Chi Minh. Kieu is the best. Highly recommend"
+    },
+    {
+      "author": "Cha Sudla",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Nice staff clean place and very accommodating 💕 must visit this spa."
+    },
+    {
+      "author": "Tashi Eden",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Amazing service🤍 …"
+    },
+    {
+      "author": "Tracy Huynh- Knouse",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Good services, welcoming and nice people. Highly recommended👍"
+    },
+    {
+      "author": "roshini b k",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "I had a wonderful experience here today. Jenny was great… very hospitable and kind, giving a very friendly service. My nails look great and I’m a very happy customer. Will recommend to all. Thank you Jenny"
+    },
+    {
+      "author": "FEI FEI",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "A very nice place!!The sis who work here are so kind,helping me remove my nails even they already close."
+    },
+    {
+      "author": "Leah Harris",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Amazing service and beautiful results. I loved our nails and lashes. The staff here are so nice and Jenny speaks wonderful English. She is so friendly and kind. Highly recommend this spa and nail salon. Also they keep you hydrated with their delicious home made lime tea 😍 …"
+    }
+  ]
+}

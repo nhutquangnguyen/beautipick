@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Saigon+Private+Fitness/data=!4m7!3m6!1s0x31752741f2040127:0xac57fc5d7b20ae1a!8m2!3d10.8146746!4d106.7280762!16s%2Fg%2F11tfzw7v_0!19sChIJJwEE8kEndTERGq4ge138V6w?authuser=0&hl=en&rclk=1",
+  "name": "Saigon Private Fitness",
+  "address": "City, 9/6 Street 66 Thảo Điền, District 2, Thủ Đức, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 171,
+  "phone": "+84 833 361 386",
+  "website": null,
+  "category": "Fitness center",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8146746,
+    "longitude": 106.7280762
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzEDujKeQ5lN0Gb4IdOsxK-8tgHRsJjVeLpLiCfNnCsAQdMV0-eKDa1__dNV3Fj7UgLlUti51Tm-JxugXUFh88e-JmTN0IFyzUAGF3xUtc1aR-D45_8gGF-i7skkNZ9vfJToc_p=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxEtj9NhrukurrYpHvkyQjafpNmsqZJ5oJ4m6XPQOngkpy9Vdrpgh1GDzybtzbrXxZE9F7HJilmjrwE_iUThF9o7TJIRDFe0aD0AY89ZExEj8_Slp8fEZazT8-5iaz4rpWT3jXFgg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy1XBGxHLVG7xh2_kJWMVK5HmroHAi99yjMVKIIIgRWK03tH8NxiLr3HE3jea5ileAgMGj0jo_OO_Ua3UiGzScSbXfcsz343ByG-YJiXIU6ATeDEPnr6_eGybJTwnV2ekysp_k_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkrJLA7lwYTnTMYYcntxVhj8Wo8Wz9VE8_3j03CT0Yxp4KsZ3Av9UrCs8dhOMdZDRbdOZ8rCWBk3PzywGA-Ajj6eTy68aTqkEIo43cICmHd3YjACBLK6ewitiS08ys0RmslGxE6A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy3grzqR3r-DjjnDLAGsJtsjqQYgbCev2fQ9uEnbMoC2xo4EqBdL4HkVqL0BCGAR54cmJRKiYzvuYROU8sixITvMN1xgk0_HSGu-_W6CDbVssf_4MIsM2tW4Waf2Tn0h3XsOAg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxK0KCgnU7eRCLqRI_XSABCzTsk4RJ0UJUR_K393HHXhnnbquPx3Q8QJ8BUqFLQOJhBWSDIRxgWDx6vAM8kDhut9RhCCjo_MrykDooFy0khhrZBULVjc96JZ4J92tksAttOHea1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxQNOkVe0ZU1dlajcA0osFkORrX4N2_5U8A5d2h-HKOXnf-s6C5f8MHnFzJF93vWu4Hj8ZKEesk52Bixv-IpLxVLQ69fSOTE1Do8LOtRxW1p95dTUfvj906a76RqWXmtH4IYPM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwk1VCOncRkbrs9IM6LbIU_tkV3rn1lWDPghIQ6-jGKYg7PHVZm710Oa57LUOYn4mQXwBYPmbxpJgkMtH4IKfbIaY_URWCqPorQ2peD6yH1Xda-XZPDWiQFRV_kRerC7R1utE-ovQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw-hDFQgnPQpIJb2i0QVVvolIyCXF5kVHIsKWkf28vVUXn-qF9Oi2oGLgX5Ar2WufnEzXGHmkD_KrF5uct3KqYSOpilvbOxtbQwcrv3JPHLz8XDu6fuXjrSse4n8VJ-0b9E26zt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxWr0iLTerWp2AXVZTvwT6pobcvQeJ24zWT5M9bgdspLQhN9a-Cdyy_9hAnOA5fc7KeZDRz5Hkrajlbxt1qmSO_OKCy4CWcshWeeB_CEBH0TC4WhXvzUfqYu-kWDF4qpi5aeLpC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYKErfPuWfV4egCrh40a--bdeK54rzkgPopIVlmq3B6he7re_01LcVFSxPAuuhkCrkymdpsyI2YqmGHypdp7Qqa7Tuu_VK1DrztN045NgpRb4kmb5eP8k7d-kHMeuv5pHn-onYiTVqgGYJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5sMLDYn3DhNpvd9OLWI2BE9fjUfiSjKJoc80Ave3qls7Ct_vuj_5REHWgfUO0d2jWCk_ttGfvGs4jlYaIVZcFP5pdQL3kU_H9tJoA1mhlxRm6nA-7NUjMzm0mY6OEiagBfrD_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwxVWaaLBATUPFF8M42oeGRI6Xw-hhjzAk24pXOt0ZLh_YdPmpPwYBTu1rhJeC40g7nWbygmwI-6B-kmHMYPbaG6UrKEx336Al1LT37bLZeZWmMg_Eni2b5Nf9uz_6mpGCsU93K=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYJpELpIQOUl0ieEBo76GyhfPgqMIdSIx25KvPQUYrAXIln5eIVOdEeVcGW9y-HLBEuWx3tBA639EcFaQzPLyX0BULwjA1QNHM-1fJUl8UBqHfkeC4YYtMVshj02t55HAb5ls=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxv2fBgn4qTa7ADRAoqSqcaAfrLswlCLNXpnWc3S53Q2YpkAoLoTLVpRBotRP-_q3WnFmyH7gKQm-W-yGFxrXm9DF48s_RYtE72xJsXUuzCzjYj3MsujzK159oyzWSHJRraZJfi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxRUeq2cLEun4I5PW5A2Qpox7v4qKFu6hzBJ-f-JY3Kz_Oh-UH24ELjuITbYFl_rdKWoNSmJEIipZnfZCVFMIs_oypnHeMkP-ervRx88cvaQ7r5lhTAO6LOIj6uAgR22gpiGlzmyQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxR_i5JRtINTLHIMHzUUviSFaMtEnptgs6-1Ibi06CHqPNjNwpHIPG4pydABuG5yP7gkTnPYpJ9dUorARtXB9T1Rd4OgXILFAcO8oW2gGipof8cG3Gm_s9OTaD4bLBhAcARPjI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw-N-vJuU36_ih4Vww2GOgekBTcLgQvX_j8wycmKWVddi0utYRTVaYKNOcHFXQAcsL7eDW-Xuc-jdo0kWMSBxjYQz89guatfgNfZ-J2lPO9AXiPEwnoSIdXBZDTBvmEoZvYaTI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxGmzdqOgR04sl5TUwGoj__5i0yQSLuh-20-h-4s3JU3DbfdOYbCv80tUpZfQlD4Zfm6_BUEttbfPzF1VNTBbFXDgEYxLg92UOIzsxRzWrAxyHfyMozoGfCYSxQctlGYog8Wi7PaQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy0ejK-KQexYboBFjiW8nlQGieEIb2tGzC2HBd8Fv7uFxLHeWz0_Hx_j6BeNsZHnLyZ-HhVHO74sCkON6I-iX5VxQr0y18hw-EYVVwHWgiA1BFOR4AduSAf6xC3k1W_yuYZ5w1r=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxz2HOlybJJttzRd8ziROnOX1G8BIIPSa5B_EElY-yVMvrfqOu1uQ1R9fF7yT3DtOVRPPM_oCMr1CHZc8OsDQP0BC2lHeTg3odnRy0s9KM2Ygk9wI3mcQg7bwRe6NN2rXKaLLo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzQtxCTEtCf7mmUf2T6nC23DZYex_CZsbV3Di51yCSromvNfHjnG7BOJF0qqvf5gfQPRCgXh4ZKZUrzFkb6613anwKb42e9cyWMqieS5RWONrq_nNEIFe7-BQjfSoOVsw69G0vN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7AQDcuugBh3JzD_OY9lI9f0_Pugt2Tx3D9tRh1tdS0OwOH4hED3_x7S93YP_3U5SQw4RJ-hPRAiyKXHmKbkAP5velvfDk13uNuF56LgBX0jEdRBZ4mlyDKG9qo__rF3rt76Uh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzfOreuX0WvITPVUw4QaCwZMSn2Y2ARiXPEqD5nfPFwRVP0zQedsDB8SSACX76ZRlA8JiD2UGuSkhhJHRj3QbFXm-wAxluh0RhT-egj57EsdmSWTMbsvKz8F1immsnyayVYI0bVaA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyI6wU3Y2wczjplHAqWrD669SnTzlknGxgQXUoz6ZjOjnx9Lffhwkv7QQ5Txoi0OLWMqj-QXRAiyaEw77SP3zXS5-gqLMzn7emrfqDaV6ctrS-CyVqoHeL21YI-60atWljBqNM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzp3VEJtWf8aTRhcUhwsSJEcp9SukuQ8PbS3ngiXVWupdAfiyQ0P15zlxd_AxVgN7KcpdnhMQR8bMBaj5w4wT6LCYtR_nbDF-BQcH4JRyipcuHj1FXn-cRGrWWGeJkjkW4HeiXt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz4Newmf2jq0a7jrdhpHwONtZi2GXtrzSc9Boc-KWlsAmpOHnucUHhrfrnfSlZqqQN75Y3Mb6xzILRjKv0bfYDoE9BwIQcJIVHt6bGa56fpS8YbKuruT2NTE1IFIEsZb87VCOw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwY1tpUEXe5PAqhsE6DA8KCk7u7djV1mlsCgypFEthGgiCFfkWdZqRhd5bJqQ3mIAb10W7mxMcyA0qFDz4obB7-YN9dw54mab0uWJqkBM2GV4p2eBxSIZLbPCt5dUrD20tzteKZFw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxqYMTqN1aZ8R8nGEwq6cR0gjZshgsVqt1WmNd232lYVqSKdlUZuON_iGcfxUVB-_blxGYPgWEvytmOA6ItN6I8aejbvl-EZ7EeY9H5KD8FYEsxEUiBOGXWxcqJUl50sNVFV_JWYLp4Ic6a=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzTV5haReBVVfpbG75GyUF5EOm44NHcGAkCEmkteGfPz8cZwdZpiw8QGwXZDeexXrQe19ZpdZIKO1-tkcQdnmsv2mLTTr2SFNHG2nJl7gnUPJ_FVNvbzCdH3wlh7cFZl_xXf3c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyYEgtBFPCk171tzzT0I6ZF8fCMDeRUSyK0BOWuvpb1FCgd9tUWr_OsUVvvOX_9oj4_TcyJ1bWNJhK7wBB7L1_eHxQWs6hRwwiuvVsS7hdwkMSU3Ojl7OFt_4ZnXM6mLOejAzje=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUFUYqylEYoV_vtyDg9UV0DwT3v2u5OEQR-uj1fsAsM-ioEsLOqYhYKfg7CFIdEcWigDePgbe4mg_z0eYVJmwJ_-_5C-gKfVe-Ha1dF5uT4HyRgx4Z5DULaj1GDCM02MJw8neO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUcFPFTg-GeUhCZsPA5jmM2DApqXlvvASHaKmD22-xneAKuXdKGtBpOtE95IFk2MlN00TQ291TbxOKasUZ99tjQBKp3ULNip40wO2j_-qAZrLa7RciAigjYhKuANphs-bkICV9ww=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVDH67Syp0pbqvwahwgeXmpttWvCYwA8BltH7gT3-G00yZLZHrVfe8LdgK1xpKq5rsG_QUb34I4EOCI4tleVcNM4MOCsROgpl5NRF9OxiguJ_XASb9qGa2MbfFTlCAH5FuOddeRA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx1JegxpBrJ-If6szabsIX1gNVm_LUs88pJ-ImbgBXNNO2IQnKYDIKcBRO5i74M4puzqrDN4xi1AjuDbKYSplElCQ5N6833Wv14Trt9pnzYEBG-TUjsGPJctjAaoyBRn87t1P-V=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxcQGC6JeuomlBMq-zu-eov2RvbwXZ-g-nROB7qeAC9SlmrbqKiMozJBtyxQRO0Te4yOcLxmL1x6SgXI3m6cAMBOK-aoL4kXKz1uUMB72l-sA1jDqXPr1RiU6gCAa_8d7GjvmuSDA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzDA2nN6tSteBrHalKJ_KxGeJvqHFfhy86aYVgiaiJpr1BoCR_ArYjyD8mJd6HE3ZRAbUtN_u1Moza6qeBa8DMFaqboZnhkd_hKLFazSKb1wxGqtPoD17FjGz0XVdkJtEdT1gz1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzRdrGK3o5hApmHKR1qmTGV4AWuIPVV51eNLQruvFUoSOW49FfcIoxXAwggxph1GfZke0vrIh3nKrfbYwZF-Po0rbcnvCH1irzMa4mj3SaFUH4uj4RKmnQ9dTvqaESMB5gmIPE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy80kRJAiEHYtbSk-c0qx5rtIK5lSvc66u1MHaliLG6IgY9orH8G2xBf7HqLRmMYRq3ivDIfLPBV3qjXzso5BHofnQVA-pUvpJ3CARHgcc3LoJ79cWjAnJQFo7GPTa6auPyghJo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5PPGliSU6dBwtved8KI2dGzXpzvwXyHNeEnMBfeFgtTPnffcDpqfxpHGKDCt8WCYo9_8T7CdMqAVApHC9mpISJxyVU-LGGPP4GuFz7Js_WKNjgcE1zTK6Pjguo35mRKarY3E=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Paola Alvarez",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Super professional and friendly trainers who genuinely care about your health and progress. It’s a no-frills gym that focuses on posture, strength, and real results. I love that they include sport stretching after every session, which helps so much with recovery. You can also mix things up with kickboxing sessions when you want something different.\n\nEveryone is super supportive and knows how to keep you motivated throughout.\n\nReally recommend for both pros and beginners alike! 💪🏻"
+    },
+    {
+      "author": "Riana Beyers",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I’m so glad I finally joined The Saigon Private Fitness Gym after Tony’s constant encouragement that I could do it — even when I wasn’t so sure myself!\n\nA few months in, I honestly can’t believe how much stronger, more flexible, and more confident I’ve become. From the warm-ups to lifting weights (and doing moves I didn’t even know the names of!), Tony and the amazing coaches have been there every step of the way — motivating, correcting, and cheering me on.\n\nI love that the gym is small and personal — it really feels like a family. Everyone genuinely cares about your progress, your health, and your well-being. The atmosphere is super positive, and the support makes it so much easier to stay consistent.\n\nHuge thanks to Tony and the team for your energy, patience, and for always pushing me (in the best way!) to keep improving. Joining this gym has been one of the best decisions I’ve made for myself 💪✨"
+    },
+    {
+      "author": "Laura Francois",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Best personal training experience I’ve ever had. Tony and his team are so kind, so approachable, and really care about your fitness journey. We have so much fun every time we go. I look forward to it every time we go. Highly recommend."
+    },
+    {
+      "author": "tran trong",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Pt nhiệt tình kiến thức và chuyên môn cao. Phòng tập thì sạch sẽ máy móc hiện đại nha."
+    },
+    {
+      "author": "Thời trang nam cao cấp Celica",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Phòng tập đẹp đầy đủ máy móc. PT chuyên môn cao tận tình lắm nha mấy bà"
+    },
+    {
+      "author": "Nga Huỳnh",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Loan Chung (Pikaloan)",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "I highly recommend Saigon Private Fitness to anyone looking to start or broaden their fitness journey. The trainers here get right to business as soon as you step through the door and does not waste a single second of your time. As someone who is usually anxious about working out, I found SPF to be a comfortable and engaging space. Training here took away all the guess work (which muscle, what exercise, how many times, etc) of strength training and allowed me to focus on myself more. While I primarily worked with one trainer, Quân Anh, all the other trainers I met in passing were so friendly and welcoming."
+    },
+    {
+      "author": "Nhung To",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "It's more than a gym, it's a family!\nSo sad to say goodbye after two incredible years filled with so much energy, fun, and happiness here. Moving to District 6 and still can't find any place that feels quite the same (or even 2/3).\nAny chance of a new SPF branch opening in District 6? Asking for a friend (who is me hehe). Miss u so much guys"
+    },
+    {
+      "author": "Bradley",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "I consider myself lucky to have found Saigon Private Fitness. The \"Private\" in its name is accurate: it's a nice, quiet fitness studio where you can train without distraction and the trainers can give you their full attention.\nMr Tony and Mr Andy have been amazing, offering me personalized support and pushing me to my limit. Cảm ơn nhiều!"
+    },
+    {
+      "author": "Ban Ngo Thi",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Mua gói HLV cá nhân đc tặng membership free ! Tuy nhiên tư vấn dinh dưỡng và tập luyện còn chưa chuyên nghiệp! Không cho khách ngủ trên sofa..."
+    }
+  ]
+}

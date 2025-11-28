@@ -1,0 +1,77 @@
+{
+  "url": "https://www.google.com/maps/place/Ti%E1%BB%87m+C%E1%BA%AFt+T%C3%B3c+Ho%C3%A0ng+Long/data=!4m7!3m6!1s0x31752f2d5a338be3:0xa0181548bc036cac!8m2!3d10.7897052!4d106.6868035!16s%2Fg%2F11b67lzw1k!19sChIJ44szWi0vdTERrGwDvEgVGKA?authuser=0&hl=en&rclk=1",
+  "name": "Tiệm Cắt Tóc Hoàng Long",
+  "address": "73 Huỳnh Tịnh Của, Phường Võ Thị Sáu, Quận 3, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.2,
+  "total_reviews": 14,
+  "phone": null,
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7897052,
+    "longitude": 106.6868035
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxjtkfEAAqbI68S_FCEli1GiWuV5BA_qeNRa3viYn94UDya-BIE7zkSMK-3v_EF5Qbh4AvaRu9mdfm0VUhET05EUwjJTECe-h9ii3s76wNiGO1fb7wLVquZjB3Jody7ovcury6PsA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkCPIZWywR5FX_Ne6dLWnGiGjppoWY7lA-v004OWJYPxk6KBX1_iYav9SiZQCj0V1kfnDMgEFcXPM9IVk9B31JCdZzVmcGJMrkdePZN7KA80aGzOLHJUtQUsrIC-IGFXlhiisl=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "im ak",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "Mỹ Tất",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Tiệm đẹp,không gian thoáng mát,nhân viên chuyên nghiệp,đáng để trải nghiệm"
+    },
+    {
+      "author": "Thị sang Nguyễn",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Nhân viên thân thiện,dễ thương,làm nhiệt tình,chuyên nghiệp.tiệm đẹp\nỦng hộ lâu dài"
+    },
+    {
+      "author": "Bảo Quyên Nguyễn Võ",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "gia đình mình hay cắt tóc ở đây, giá rẻ hơn chỗ khác, phục vụ nhiệt tình, lấy ráy tai rất êm, tiệm rộng sạch sẽ. mình rất hài lòng, sẽ ghé đến nhiều lần nữa"
+    },
+    {
+      "author": "PHUONG PHAM",
+      "rating": 5,
+      "time": "2 years ago"
+    },
+    {
+      "author": "35-Trịnh Hoàng Phúc",
+      "rating": 4,
+      "time": "2 years ago"
+    },
+    {
+      "author": "LE KHANH BINH",
+      "rating": 1,
+      "time": "2 years ago",
+      "text": "Ngoài thiếu kỹ năng ra thì thợ còn thiếu chuyên nghiệp\nXem khách hàng như rác\nThợ cắt tóc tệ nhất trong đời mình từng gặp\n1 sao, lưu ý"
+    },
+    {
+      "author": "Quang Linh Quách",
+      "rating": 1,
+      "time": "2 years ago",
+      "text": "Thái độ phục vụ rất tệ, tệ hơn ngoài chợ\nThợ rất nghiệp dư, không có kỹ năng\nHớt tóc xong không phủi không sấy ko cạo, coi khách như rác\n1 sao"
+    },
+    {
+      "author": "DP Channel",
+      "rating": 5,
+      "time": "3 years ago",
+      "text": "Cắt đẹp. Chuyển địa chỉ sang số 73 rồi. Làm lại mới tinh"
+    },
+    {
+      "author": "Steven Nguyen",
+      "rating": 5,
+      "time": "3 years ago"
+    }
+  ]
+}

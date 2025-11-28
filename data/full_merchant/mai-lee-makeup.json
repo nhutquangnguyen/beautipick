@@ -1,0 +1,96 @@
+{
+  "url": "https://www.google.com/maps/place/Mai+Lee+Makeup/data=!4m7!3m6!1s0x31752f2fcacc7133:0xb9090d060fce2a59!8m2!3d10.7610199!4d106.7012114!16s%2Fg%2F11zk44n73s!19sChIJM3HMyi8vdTERWSrODwYNCbk?authuser=0&hl=en&rclk=1",
+  "name": "Mai Lee Makeup",
+  "address": "129/16/2 Nguyễn Hữu Hào, Phường 9, Quận 4, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 18,
+  "phone": "+84 866 557 845",
+  "website": null,
+  "category": "Make-up artist",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7610199,
+    "longitude": 106.7012114
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipNByDRkMFGPTrvwEFud9wwx8Y1onKg6jlpKZ-_Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNzfvafVqC1X0x2JKU4m2Ss9Jie4tKoqnr_n0Ch=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzHXno4YiGQ1zk65l0MUTDhrrvV-jSIv67ofBNPZWBMdz5XPANUAz7Pj3l8e7k_iPsBR11O2Lwe3kOtpKQZvFBtB5DDTK5yDmPfz2BECR6zH8SyoUDrd_n-mQ9a2HtxKXASt4u5i_B3me0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzLh9S2BHfcNKGqe4030AwmwaVm7Bx3Ps78g8-J2pimkIdCjx1pUiFEDQTNK6dX85S2NabknzV1PjUlUv5bJpFnlXSrvNyVB7Z7RDiikWwzeqsXZ3eYfU2qzRZKE1YjvoZP62zAE5MHw2ua=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy2qYdMVzD5_UIlosWD6ElAaZ31DP4Rq5xa35ECTnMapkgdd7dYPTOmkAIaPtbpciKbE-5ANU8RrSWNx6PIqSwhbvHdYjpxkUvwCzxtgmJs2MRKVtgFvEkHWw39OtmMAJCSPBBzjQus_Yc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO16Ww7YdykJGCiXZeXxCE4QqrT9WvvzeK9xmzT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMIkLV0BxXjmgl505n8L4cHDvAtWGRr49Ju0kvI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNR7QbJVoeFlPEg2JVKMGiSiBXXuLc8caVIPq0U=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNqKod82hhjVUGsus55HcOkEUlFi2Fa8zilLssP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPl4kxbh1XDEJD5Vxpy3K8bg_2LhdjvBMBfU84P=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNXfqyTQ1WL65epjSzW-O8UF2FJqZHI-0HaW26b=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUJBw8P9UyUTltY_eUQ8tjHEyBY6rYJooqU2DYuWiPfNz49upZXdIfoXPSL_Y0NlKZGFAvDACbgSQGHtLFuhXYhHO2cjD89aUKMewyUDjlE1F_JTriD8XCRawcL9Zy-YWJVu5-axZb9Q-b=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPxZlHsiFEsPKJ0PkJG0tiUEncEwcXoK65wC4ne=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMPYTv6fFnJ5dmpiol4wNCem-Vupb55ONyDh2jB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO4l8vX9e7k3kEEifOKGgPp6LYWDvrXjCiM_IcE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPNi5c_YUoWHVZ-idSLvxSvT3vNkkhxLSxAxMhW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPG-IQab8d_xoavN5eMg10ZFkKDxmoT2qkuLnaA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMOv2s7PftSHcnHbn0YhqCIeQM5M7ejJHVNvrAS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxRNdG1zYIpEh_o0gbRrjFZ1jqvSs7YKWIkYfpsPk-r0zIpFXh6562YKBOdZjrPm5nN9tBbjwuzwZq-eapWsf0pXQ2diuD76vpihEC9Su0PDzPd2aTPoDBdyEvOEyg-RHmdoeZcJBuF4Ak=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Huyền Đinh Thị Thu",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "makeup lớp nền bền lần sau mình sẽ quay lại tiếp"
+    },
+    {
+      "author": "Nguyễn Đạt",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Tuyệt vời"
+    },
+    {
+      "author": "Trang Nhật",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Mình có dịp makeup bên Mai Lee rồi, tv nhiệt tình,bên này làm việc dễ thương, make nền kỹ, che khuyết điểm kỹ,....tổng thể make xinh. Mình rất ưng lần sau mình sẽ quay lại nè😍 …"
+    },
+    {
+      "author": "minh dat",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Makeup đẹp, lên hình ăn ảnh. Chị chủ dễ thương, tư vấn tận tình. Sẽ quay lại lần sau"
+    },
+    {
+      "author": "Nhật Anh",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "makeup reasonable price beautiful and classy"
+    },
+    {
+      "author": "Mai Hương",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "dedicated professional makeup service"
+    },
+    {
+      "author": "Tú 34. Thanh",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I am very satisfied with the service at MaiLee! The makeup is beautiful, natural and long lasting, the staff is extremely cute and professional. The space is clean, comfortable, reasonable price. I will definitely come back and recommend it to my friends! 💄 …"
+    },
+    {
+      "author": "Phuc Nguyen",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "Nguyễn Vũ Hoàng Phúc",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "0304_Nguyễn Xuân Khanh",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Good job, very enthusiastic"
+    }
+  ]
+}

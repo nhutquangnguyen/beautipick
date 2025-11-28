@@ -1,0 +1,89 @@
+{
+  "url": "https://www.google.com/maps/place/Ti%E1%BB%87m+H%E1%BB%9Bt+T%C3%B3c+L%C3%AA+H%E1%BB%95/data=!4m7!3m6!1s0x317528ca52f6051d:0xb434904cd7bd466a!8m2!3d10.7927835!4d106.6970122!16s%2Fg%2F11xfkr17f!19sChIJHQX2UsoodTERaka910yQNLQ?authuser=0&hl=en&rclk=1",
+  "name": "Tiệm Hớt Tóc Lê Hổ",
+  "address": "14 Nguyễn Huy Tự, Đa Kao, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.1,
+  "total_reviews": 22,
+  "phone": "+84 903 166 620",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7927835,
+    "longitude": 106.6970122
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwU_RXS63mcwXHnyf8fuxXKwTL3pdt15jrzdH9zt3rmpnZfwr9MM2G5SN4uh36paGp36wWCcOga68WjIjU3c67ya6wSjNmypmstsfyFpoAwu8faMC4OWFX7xGgbL19rjyCHrIrNCEBxmWL-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwL_5PtrpHPG9CWBMaKn9W_hxvG2iHwYkRg0uhUJk_CXdxFJKTFm40yrNrmg9yxC7v4hj0KHGdl6fWS5AoC1N3xs5DOKjngHQRpMGLTO6lcVX5SX0Tw-t0fEkXSj5MnwtI7cX4kO_CHc4eC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6ERqJYk3435E_ZUZxvm7PCH2a2h-BbuOf1KM_Vey727MSYxOjU2YCjF3vg8EKRXcleFIYVmpxJAll4Le0igYzdYCiR9Rxx0Q5SQMtYl5ullUfvZgPCyolfhfBLQn8odWhGcI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzxSblemF5IG7-YyCBaLCSl7AJNtswCSbhkWQdDa1Xl7b_UpQbflHZ5pfRAl-GqXnOZOQNV_wjNr3pGRVC_TCo8HjEQve-6mB1hmeRF7ucrxJtQM7Ws8WnSUR90zdhoocNoqyxzzyeEjETU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkwGnBSWrG-Avw06z9BTQVlzNdO8Ro-tcRp-lBj0T4yotgUoSmUBrAv7QzlvT9YgrmwPqxly3wSAzuWBnOJIGjMop0sOvE-TPg27CXs9H1WxmV2Sb7ZSza-FmciDR9heqYpAzrL_rFC3FQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxDR5mzFcEoISkYUIz9basz01b2jfZCgJ3kQrs9rho5kRQZFeK4VbXE0sVM8ZKW9Jk0uX_SJdnUFjO7hxHch92walqC5ILCygL0kZjvwpjWmOwky6gxFgYcaHgGs7ecmXR2FJQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySFI1mGvQhB8SHKU48M4vQavQdv_gZZz5IJmeZWTTBb4Oi5_F4tf6Y2M-JgyR-GH_ouHPIvuif3x3WKjdClTsl1A0UUlHCSFpr5-8t9pTvbfwx0AsnJHfbGILvZVFWfECM2MX2Q2GEOVSo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwymCJqetSapiIdg3w1s7Eu_XZQ3FgsOK30UCdh1DQCveX6H9YOVcK9k9m-w8yVpucN1nbWrQgdLv-mgWvf46nZ_zvfjQv7sxF_k-N5cbs6sV10Jt4vekCJzhQ_pPCfJoh2wV60QA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzgVfBdfj5XmG2SdiqfYePwsDGrXDXDvwu8Q_z8hUjtYuXpfOqp_GPUxUHKC3Vl82kWHzT0SL34q76R6eSFRgOomuguHgE_feAuoexhF5UuMLBejL7hHscJmbtMgmQKbR6rVuo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyF0gyiXnC-KxxfmlkuRXtmbc8EVFAG9I2YCgegCk3xjK3yiYq-Z7iw_kLf0VAb_6oKQnJjAwoRj0ySQBpAGd6m7kYgbN1fHglc-aUCbgI-BMAxi0hNJ6uuiu2EBMYY_CK4QBda=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUVJ0AmjmauDXtzyshgNgPoJmxIQTiUtHKrNjH4Z_1fR2vhjH_4WZf7yY6LWVDkXpW4tYmDWx5G6A4tXYjP98uuFWz-us3frmA0lpDbL6xBdJdQdFyOhY9TjqL2wyk0bK8zH0K=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxiph5nXPqBwSUsOGwxzkeqJ7J-kjlS8X9G-VycjrNd3VenXwQSvr4ItYVb8r0Q1_6DtkUzvIgQYVv9c-uCH393g5d-vWJIZMG6u_dns-asqLN2J9qzVXvuVgYbUhiTiO2mzWEB-NbYX8Kj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxtft7KC6PUGXFE9muAD-gKPrJkXdQ8ue7xO4hhIApGzxsuWqVH3No6iz41VZ1E1C9hU6uNTceEIdruk1XRyvu7EAn1cxezYribReHLmWXfgZthOIk2Bj2xwHF8xZ_wdGN93JrxxQ=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Ash K",
+      "rating": 4,
+      "time": "3 months ago",
+      "text": "Budget friendly, nice, clean, well maintained Barber Shop in Ho Chi Minh city. Well trained friendly staff. Haircut, shave, facial, earwax, shampoo with head massage - all for 320K VND ($12). Great deal & service."
+    },
+    {
+      "author": "IQ Mr",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Phục vụ tốt"
+    },
+    {
+      "author": "Don Ho",
+      "rating": 4,
+      "time": "a year ago",
+      "text": "Nice, friendly,  AC, reasonable price."
+    },
+    {
+      "author": "Vv vietnammm",
+      "rating": 3,
+      "time": "2 years ago",
+      "text": "Hơi đau một chút"
+    },
+    {
+      "author": "Khanh Hồ",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Ok"
+    },
+    {
+      "author": "Nướng Gà",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "thợ đẹp gái, nhân viên nhiệt tình, tiệm cắt đẹp, sạch sẽ, siêu mát mẻ"
+    },
+    {
+      "author": "Vu Rainy",
+      "rating": 4,
+      "time": "3 years ago"
+    },
+    {
+      "author": "Trung Huynh",
+      "rating": 5,
+      "time": "3 years ago"
+    },
+    {
+      "author": "Hung Cao",
+      "rating": 5,
+      "time": "3 years ago"
+    },
+    {
+      "author": "MộcAnh",
+      "rating": 5,
+      "time": "3 years ago",
+      "text": "Nhân viên làm rất ok"
+    }
+  ]
+}

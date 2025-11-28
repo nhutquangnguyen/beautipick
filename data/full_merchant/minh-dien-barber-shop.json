@@ -1,0 +1,87 @@
+{
+  "url": "https://www.google.com/maps/place/Minh+Dien+Barber+Shop/data=!4m7!3m6!1s0x31752f230abf41ad:0x6b946e33c220c3a9!8m2!3d10.771249!4d106.6859525!16s%2Fg%2F1hf38_fcz!19sChIJrUG_CiMvdTERqcMgwjNulGs?authuser=0&hl=en&rclk=1",
+  "name": "Minh Dien Barber Shop",
+  "address": "46 Đường Nguyễn Thượng Hiền, Phường 5, Quận 3, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.2,
+  "total_reviews": 38,
+  "phone": "+84 903 677 708",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.771249,
+    "longitude": 106.6859525
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx-l4BATEmz81QUm6IKcjn2HoCHy4N9U4qrxH4qP-_IWl2KdlhUCP9EAwAq2xQwrocZabkt1gghL-TdJQK_WPqD7jQhGmeGHAjT8VgrteljrnU_7HjG-r3_O28pEK48Zcl6HPS5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx9eQjR1tnLRABtA7VHdosIP40_ETpLtUL-a_YvCkQGdPBnJUAtThcYi8UtL6Y5C2OodtzlLQ9Qi1lr80AvPbRV32YOLbZVhsWQ45OrQTjdjP9nfjRolsFCmLYBMiZ23rt8dDDz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVr4otS_jadc20S60dJ4fRnrliN0nGVdRQiWSRu7sxAFfVsuNXMU_9Jpg07g0vHY99z0lNc_deMWqarcEq5YBVu-trMRzz85VPCL07WFPH0f8ugHFy3J1aYNKSfwBc5knTejx1GVIGd1do=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxfoqFMJCuaFZJXRf3SIPdOCxQgVglX6QIBUfh7A3OLICJ_icZQuHIlcyqydtrsevCEpCbEMi9wq4OdPw9-OIcA-32CI57OdEPQ4IaxOeb3q2ZRBLD2NPb2bYiIMn3ISoBE7no_Wg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3efNIS8iGAgO_zgErrwcchW56mXM0nXFn8MOs1dkwqhTjedDhw7eI7mvruAHJJkwer6UczBsjto4PrWL-Bb435X5C87DwOKCYgIq_nyGKdprw1N_8yEf67Xyu043CLGFKRJw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYeXJ4F4i9LoMKcuuLNbEEGc5wllB0zA2p9BqICRYxyzHVbXVHE9YhDT1W-fPACmvSWdoXWmHtOr8e73PQ6Q_udxhz0-TIwFsP_apRUORx8nPHUOp4dE4ChG_eYHShhsc7AYl4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxldne6hAiksQ0V61KuuqUiiBH6gnWVTtrwCLMGq10kgl0VxVJGI_2W47n6PBdBef0bnuQbbefxkVofDdfxROCO9EsjZLCRh84XvbvnPrECAotI7kMyFErjI0L4flMUXIeZtBgv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz-aDFK2AgUfxLAtWhIA_gTlA5ENJSl6ccFtcqf7RQTvj7yiKV0ikB8ONJXolT9_Fv38n-cZNiYZNGQamErGtoVi_iKlFqSzzr46FzKR5tVQVRNBi2a9eu_0Uzxdvgj-zKWlZA0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxL08pbAyDp5Sg6a3G9vSKj4o33b1TXwSASL7h52k24TblJ2XB6eDvt2MGtaVCmdfZ96AX0YK_9pvGcD9eSecZWqq2Jbn84N6jlvN6PrfZHDjMbgSuLxvZMIyzmisGZt1qOr9M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyndGF1PgC0utpTH7SuQ3gZjD6aKBt56jjDdztZaxpBZVoIZ5tbIwah8jgR8VVSNSiGGdb7-nLE_ooeyqYDoTT-NRM_X4czKhjcnQO7MVqpbwyRVTyyTE03fgB8Q8n-FqtWEgI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmvRQXVVmpod_Hx-qbtB2NJ-ZUstC_JBIqrKu6ZzJFvlAxXe6sFEzmbLsLmQP2T7P6LpcMQM6yz8YSM8ExaBRi1gZIU2xNHT50XgQ-bueljq_4YSxgSTPy1TgbxHF4a0qDS4P5Pg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwr2C4nfLHxjfZ8SIb_DGqxvt6cSZqDZade0_YIZI7uwLfIhlonsI-OipGyTPn-3ZMELHguJ0SKKRybZ1DBcWN_Gq41RHAOVN7HVdETDy5nYnPmKUL-xZox9sBBS-WX3IM4Zfr0MA=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Hai Nguyen",
+      "rating": 5,
+      "time": "3 months ago"
+    },
+    {
+      "author": "1977 Nguyenvandien",
+      "rating": 5,
+      "time": "7 months ago"
+    },
+    {
+      "author": "yqtl Yohan",
+      "rating": 5,
+      "time": "7 months ago"
+    },
+    {
+      "author": "Bill Ellis",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Great cut, great barber"
+    },
+    {
+      "author": "Miguel",
+      "rating": 1,
+      "time": "10 months ago",
+      "text": "Do not go. Boomers run this place. They will give you the worst haircut of your life. Steer clear of this sorry excuse for a barbershop."
+    },
+    {
+      "author": "Edward Parkinson",
+      "rating": 5,
+      "time": "11 months ago",
+      "text": "Just as good, if not better, than A$40 cuts back in Australia"
+    },
+    {
+      "author": "Luan Nguyen",
+      "rating": 5,
+      "time": "Edited a year ago"
+    },
+    {
+      "author": "minh phúc đồng",
+      "rating": 4,
+      "time": "a year ago",
+      "text": "Chuẩn xử lý theo yêu cầu khách hàng"
+    },
+    {
+      "author": "Roderick Macdonald",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Good. Fast. Good price."
+    },
+    {
+      "author": "tran anhthu",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Mình thích sự phục vụ ở tiệm, giá cả OK 60 k tất cả dịch vụ khác cũng hạt dẻ"
+    }
+  ]
+}

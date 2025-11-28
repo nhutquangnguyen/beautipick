@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/H%E1%BB%9Bt+T%C3%B3c+Xuy%E1%BA%BFn+R%C3%A2u/data=!4m7!3m6!1s0x31752f19cbb2dd57:0x1d37399768aecc96!8m2!3d10.7654308!4d106.6868046!16s%2Fg%2F11d_wz9jd2!19sChIJV92yyxkvdTERlsyuaJc5Nx0?authuser=0&hl=en&rclk=1",
+  "name": "Hớt Tóc Xuyến Râu",
+  "address": "212B/38 Nguyễn Trãi, Phường Nguyễn Cư Trinh, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.7,
+  "total_reviews": 30,
+  "phone": "+84 909 119 429",
+  "website": null,
+  "category": "Hair salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7654308,
+    "longitude": 106.6868046
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipOLYzBhI0D2XWswScsYObhtDUbf7gVUWUFDjta_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzyzB72_aJB-5KSX0PVTyllkwb1abXdoF7s4kAQLOiiFuh42VZHuhbZu58d4CYbfCPsTKBwRhwGQK8-Kxu3ed_K9G9-Urhd-dH3DxZdHB9-_T0jWCHy3c7Cdu4fjEjN3aPz7I56=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMaSRwl3wqpdKjwDnk4uip9oYNNZ-shT50Dlm6g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOs5vBrzGlipxXRi3M8YvQmEdUp-0cXxIiYV5Na=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPbLUuDVlSXLW4wEWbywQ4YvjS_39zig0f0GUuy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO_seRgtvXE6Tbxrh1LEAhYwS_uHuF74l0MFTFR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNJI0BoLjvDCejwsy3NJtw5IuJRvZC9lpEa5VgL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzEg-lxawha_G3VD8eTdDlLnvoACGzvvwFQP5quOZfCP72YCR9DhMZ9Xu_boP2fn8-lxTmeIlZ79KkL0c_t3SL9zB0OhPqpDwQ5GebEm1deVO28h7uQ2ToSMq7TXI0c0oZSkI_IXw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzi30D2k5GQMLikeq6JabC1TgUXs_pRiz7LSLuN6x500pipaGmSV5jQ-29D8hP5NW-ptqiPNLaRW8utFj7iZNgHtX-An0NskLyzaeHG-sa3s0rvnBtCnk3NOu1XqYYBHNrZ2RU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwg46Mkx4svpAW4LXwhDR3gHOqLb9QdFCtJatvHBfOdtbVHKvL57XZYP9w5QUIOnZzyd3JeqfIp_bDS3v_4XAn99maGxXuR3nbmfDlS8GIw97_21gsOttchoMt-KJ6537E3RYV4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPIlLMZu8JfmnfKzx5apK79DtLQQLc86cRVWJFF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy8Ki2A2Aq1ZYdRD6pEBNbkUpiyxChsKJEtFlsE6SZFj_B-zFEi8pA_XhoANd_rBipFFQVMEkQ_AnUyxbngS0SlgJJSh9avHoJCiuRBQ8OFP25vtV7iZN9c9OWOYWnVzjTBh3fk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSweLysxl2SrH_5f2xKlhLqCxvvs9wMJcUWmpMf-8z1fQyxRItgygDCFKfzcSKQ32tWbiOaOfazrZmzMoa4Y3pPwQqV65cpxyyEhUQRgvkmJo-tt2V7z1vDWyH6IHV0Hh1lKKobt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPTAr8nzw7AP2M63S3bNOD0uPpDHrcTFUVu_vLS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMwajpdCvIiQD9yEXPZV-SA6jMb58tooGCohvtO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwfol6HUVTOH3YQPeOMChcrqEj06uCOfbSIfMy1-S2QCM4z2MB4NJ4srsFpLgu9Y-HdSg4kWTqF2rT_4HVjFaqJft_okIx74swnzcVljGfs0B-uLse2PN4fs5REUb7_2DDpbyo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPorCIthfNsUx4uPlEn5hKZv6pSaQ2YOaXG_RrF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSytJsN-yx-CDkYFryfg1Ck2oupLu7mKqjIl2rSNn65ZDlIfRFWnBbj8Kt-TMjj2tmtypGHBK1TDgVDj30fELDEdNnwSJ5hh6_EUJTHR9JLKC3GvG2wc8EyfbdythuAZfAUiEbai=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNehZr8HVvLSobKr7IVTMFcf8cv5lY_8NQfowVX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzuYJmjZMfVzfEiIV51SUd4M6L_TYqLGAGeeL6oDL7GlYVpJR_GJle5YozogWcpdtKWfqLBI-dBM6mL7qWs7w2AczMlQyN-iGBJIUm2o9SPqLkdz_kaA39MM5EteZ4xqTLAlic=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOE2WY3Hwovu0EZ1EIfoRkttIT2N4k9Y_Lg96L0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOyKOUcprio1t5PD8lQl0wkAEq9RhLE7aKGBnc2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxOh1RVE6ejlLTGEu55P6e-GYfLb7FhKr_9z_No80VwSbX2DCx7tjcit1eE8V9nX-a5ZAc8dkxCubL5__3kc6jCF3uRiDJG3jrGEOcGAgUTltPKxspo15epQkR5HFH6tyvvNjGH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyDaD3xejJw7AB7p7MZgxibdsi8EFPSZTA7hJlJ-bO5ULUYi-X87-zQkKojLjyl705epnETE5IuIymyf1h7Odq377Tyo6t8c3OyX0Py0ZwHRN-comv3oDAC4lhblaj04rHX_Dck=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7tuuBXr8avYMK9kUc-iWteosyVADqYLYZJf9esflRHCjhSWWTZK5kmG1TCN_zXxHaPMPGblx-90q_smBNGwdRn9nhQlMNu78gL9zNCcf597FQTeybCT77xDnimtJ4PWFFPeU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNsGydKjMEwaoi1C8D9_0W70a3CFBFLP_J35shL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyyYzCD2qB4fwO2JBhcd1qTIFy5583_QifEYwdfxi7XdkxWwDpRe5kBRAZOo9Q9NLBVEedIhBrnFtE5dIj-yXI0f6XN0EE6rz6_aQkeXEvpI5ebaKAboHhyG9eL7DMz_SDgZCVf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOLB8yaVMjm8R_OeMuFrpVFN9a70Z7qgmDMc6q9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyyJqx-ZvynubEWdPTCjeKvaBoLkSvGbcr1elRjeo4h_e9MvlQmL2iq5kH8R1tU2OPV3IMH4nhoZ-qdOY_APttCkBSNenXPzXiuu03k10fX6ovkFVMjYAFym32WkKEoUA3ngFu3cw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMVSvohQbIreTwUlQ65aIQh-LhOoYIz5F21upPs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzTaqM5aPVFnxPCoXefrnuvSeUDV2m2DYEdur3GYDCqDwgco_P2Nb3SrF1GXjB_WOJv7ebUeYvpCd4C__z5XVLGlOw-VoZhS3495Au8m40mi8n0tT10KAXzgmupVyBrpnol8160Dw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxoOJrBwPZRL3rG8AdSheC9ET20KNzIVShd5_z2hMrK4pZ_RLYZNNCW4sRnCU_3oqW2hzHAbpAaCZL9XeJazO0fNBixvAdn9S0lXFhz9BLk4q7QMFXEttnETfoH8LRUZkET-Cn4rQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUtrcYNuXW69e_rR7kpTKRb-Yp2RwE0iywAam6YbgSR6P2l_IJ4_e_ow58WFdRB1DoSy8oVoIzmInqvX-n37_jyb0R4DJOkuMLyhykXVzT3SAORSVjxqio64fLHVYbAGQ496qubQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzV1O3HSR_JWboDWC1mvy0qHaXIv8mpxLsB_0VV4TpsubLuLZ7z8iAwHqItLz3PM_ESrQUtfHQnuU7_l86KTDnSmRXTInywYKOnN_yOZj705ORpQTXpOQVjp1h3bNSgvsQNLker7g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzGSLT3UcOAj7AhTblferuSkbyVklhoov5M2mBCUN0-9UL95cBDanVmy8kTTohlkkXP4HcKjvPul49A5P5uvPaVugBmmrHwA-FtF3OiZCRz87EpzZxBeID8i_xAV_tKNXhCvCjB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz6yBV9TCHZmYhRl2KMKsYZ1Jp-dYT9tzY0MepCQBBQuTYYP8zN-ZtYqvEPhAz-J8oWQfirFrNtUqd2y8KTh8SWNcYi8wTzgTzFRLvnZ21F50iinGfAgiGvYmWMeH-48Ufb7K_yuA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOK6Knb3CFKebgLXuX2Cr4bBOHEZa5w9CRns0mv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNmML617c69VnO24oC6oH0RZrkX_csiUV1Wy75c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwXeZq-0O_MmrzRb4zHFJuQM3fJTAUOKmv7CvY0aLfs0rSzHoLGYMnFfITJLaRZlMxcrOF_7Oc6tYFzPKq1PBulfDCyyCu6Lo0nvA0M38E7wGpxnh8tifFwvRTgHpdAdRA13IjX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNZfbmHlICkZiUMCa5zqi43pV0w0ZorQw4ODcis=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Đức Lê Văn",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "60k cho hớt tóc, tiệm có 2 ghế thôi, đợi tầm 15 phút, hớt tóc đẹp nhanh rẻ ở q1"
+    },
+    {
+      "author": "Xuân Sang",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Thành Đạt",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Mik cắt tóc ở đây từ hôm lên SG đến giờ và mới cắt gần nhất để thi học kì, tóc rất ưng ý ạ. Giá cả cũng ở mức ổn. Sẽ tiếp tục quay lại ạ"
+    },
+    {
+      "author": "Vy Đặng",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "cắt nhanh, đẹp, giá rẻ"
+    },
+    {
+      "author": "Bruno Ray",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Really good haircut!! Thank you so much from the Spanish!"
+    },
+    {
+      "author": "Pop",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Cắt tóc đẹp nhe. Anh chủ với mấy bạn dễ thương, chiều khách. 50k rất hợp lý"
+    },
+    {
+      "author": "HẢI ĐĂNG NGUYỄN",
+      "rating": 5,
+      "time": "9 months ago"
+    },
+    {
+      "author": "Binn Binn",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Cắt tóc đúng đẹp’ quá rẻ khi giữa lòng q1 chỉ có 50k’ ráy taii siêu siêu nhẹ nhàng/10 điểmmm"
+    },
+    {
+      "author": "Thúc Vương Hà",
+      "rating": 5,
+      "time": "11 months ago",
+      "text": "Quá tuyệt vời 🙌 😭 …"
+    },
+    {
+      "author": "Keith Hogg",
+      "rating": 5,
+      "time": "11 months ago",
+      "text": "My favorite barber. Very good , always busy . 2usd"
+    }
+  ]
+}

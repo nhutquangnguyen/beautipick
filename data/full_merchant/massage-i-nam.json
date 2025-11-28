@@ -1,0 +1,77 @@
+{
+  "url": "https://www.google.com/maps/place/MASSAGE+%C4%90%E1%BA%A0I+NAM/data=!4m7!3m6!1s0x31752f3e3a140001:0x1abc3643f52e1071!8m2!3d10.7685472!4d106.6961223!16s%2Fg%2F11hdsq2584!19sChIJAQAUOj4vdTERcRAu9UM2vBo?authuser=0&hl=en&rclk=1",
+  "name": "MASSAGE ĐẠI NAM",
+  "address": "79 Trần Hưng Đạo, Phường Cầu Ông Lãnh, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.1,
+  "total_reviews": 16,
+  "phone": "+84 28 3821 7553",
+  "website": null,
+  "category": "Massage spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7685472,
+    "longitude": 106.6961223
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwAkL5aMSqhR5dLe_s1Smdf08BQT6qAZJBTxrG-Sez4LBGPhFoEluvjlXWFccpKc_mzZzkQt_lWsJPPnvNCAPn8oRyahKJwUu1oei0WFEY4IrM9bVukjLHH0e2RmFCsUX-nYZI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyDNTIlqMU0lPNFM_piwprC4FNJCJLbwyoqm2L1ROh2-I27-a3vegBw6qCUBjFs93eQMR_2IMz6Bbn5Av0Vz8CkbsU95v9drU8tY1IWxCxbx7-tuFpDh1E1As2zoReenhJJsrnV5A=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Young Park",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "No. 12 Great Service.Very good👍 …"
+    },
+    {
+      "author": "최지환",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "깨끗함, 위치가 좋음, 서비스 훌륭, 가격 좋음\n완벽한 숙소"
+    },
+    {
+      "author": "Đạt",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Tốt\n10 điểm không có nhưng"
+    },
+    {
+      "author": "Jaipuria Estate Agency",
+      "rating": 5,
+      "time": "2 years ago"
+    },
+    {
+      "author": "Đức Thịnh Bùi",
+      "rating": 3,
+      "time": "2 years ago",
+      "text": "Cũng bình thường thôi"
+    },
+    {
+      "author": "maulana wijaya",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Comfortable place, located the heart of Saigon"
+    },
+    {
+      "author": "Luong Hoang Thi",
+      "rating": 3,
+      "time": "2 years ago"
+    },
+    {
+      "author": "THƯƠNG NGUYỄN",
+      "rating": 5,
+      "time": "2 years ago"
+    },
+    {
+      "author": "Tram Cherry",
+      "rating": 1,
+      "time": "3 years ago"
+    },
+    {
+      "author": "Long Đoàn Minh",
+      "rating": 3,
+      "time": "3 years ago",
+      "text": "Famous massage service"
+    }
+  ]
+}

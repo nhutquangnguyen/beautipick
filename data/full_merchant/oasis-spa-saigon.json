@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Oasis+Spa+Saigon/data=!4m7!3m6!1s0x31752fe9eea689b9:0xb6151d2c78dbc60b!8m2!3d10.7743417!4d106.7003949!16s%2Fg%2F11tjm8pbt9!19sChIJuYmm7ukvdTERC8bbeCwdFbY?authuser=0&hl=en&rclk=1",
+  "name": "Oasis Spa Saigon",
+  "address": "Hem 36 Lê Lợi, Bến Nghé, Quận 1, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.7,
+  "total_reviews": 141,
+  "phone": "+84 907 102 382",
+  "website": null,
+  "category": "Health spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7743417,
+    "longitude": 106.7003949
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMQWQw51kCXLz1lF_zqsgRP71iLaPztJ7ZAgnCX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNjCGdlI--FP1JmG1T08o1s-ttK-EvWx5c-YcD5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOVV_J68C3T35I7wlBowLIOwVbPHRcSXUvQjVAA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkQHeDw7RkfHsABXHBaK-Q8l9BXuUR2T2aEGYRw7cwPNhCQKBrtjjsy9CZsIZ_YU1D2iO8CV9weIOTG7UfIqtfDvMFZgmUvwCbFOY81ygzLVNguUcn31RFYvdfmsxfJYHr9TX1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM5WaneDFhWagkkS-lGwlSWtxH0ZXDap38yEDSq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOiXrdICy0q-MKFCupMcsxDAHvyUy2SLqNK8wHd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOfSVcj_H8XG-m1ZlXoUGTjbIthRris-paiEQP2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNV7Ji1y5aNRcBnCA4V4qZkYiBmkeBY7xNItVCK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN8tWmUWDdjklz8t_m_Dfe3DzIkX9ObD5iGPC_d=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMApnV4bJ8GNtg_tcUNVVE_F3XyHZi9sLNCNhwl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyCfyEEkvUgf7seHN9jRLYO1lY0yZ2FRdvk4LGBbUDRGot-cmwyL-tzDFRRJ4CWrsJs2E9yFZd-FeBNKRQR7UrG6LpIP-5MGNzyH0zRC8zvfS-NCCE2ISonpjkrFOTGWB4v-t2L=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwvOVYazWr6QQa4BIC4RpK9C-vSfi1eXV2IZq83P8_2w6B4xKOvtZJluTD7biODiMwoZYYe_QJ4zrVcH8rHZH-Dpn3EK_SVJeqgrONV_uz1KNPf2VM9tdx-lp4-kGjueugwMRCO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzja0_ilbl2GgqY_8BTDvIuUqLunV2_p83QPPTQuN5p3Ih2RE2NiUQYHHoV_3WPUuUPFRDhowG_lgMARwYOuEe0ufH8PARWmNqCBSiCEaWulVTXS08n2qVM7OsHtZklH7Hbz1Eu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxKBJng83Hfa9kvf0zBtDUjwOaVb5HVhRtJ7LIhfYqwjYK7cyCQLfF-lJRe-IhtwP5lxs8qELsWP_yE3FSofCWlWjiAZqQSXR9S05wcPmk4p-t10IWEy18mx7BwV4ZCcL6mAoM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyd1x9NKHf_0Ej5jyMSmNTcFYEjLqzBSuwrJIzIoivS2Ld67CduohtMdNAHqXjB9ya_Rrz9bQpTQ0ZyMLuwliGUmN8l6m9YuufK6G-WjmVNzCz8mKizcwSzL3H4x_59-goPvEbC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxmYLgg1RAKMYzGLtfOBFeVG1x33oxCs9wI2KnC4V20LgqE7FEwDxwQ-2HLaod07z8U0JnPnNzFhlyFUds8413dSa5MWGoRMFSa2w6LWTgD76fW6pR_q3oaIMyRSEBzsBLg5pCP7g9DAuuj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPQEZYx-vOvVHZbNj2cB-x3IOwcQw1aBDPwSvBq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM7SuHo5vbBdYUu6H7R-vBsPfijbsxV9b9_F7n2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx3ZJpKc9Fc11CwEPLGAM5rqtg2ZKOR-yI0-TTZxO-k-PfgpWvlj7cHjAMLqqc8FugJwzYYY6dB_kQI1GQeZAp1E8JOQlofmryA6PM1QmR8I5zXyH9nBUI8pzJOPVJIBmoJ2rb8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSypjZKzBr9yH3tWD-SP5c5Z2XYWh8h0VtXKgycGU3n2Segw0n6s-hKgYWYmvOZqZp90cHjI42-3DkC2CuNYnqMLGutk-_uhS2Tb6AIsDY4IRatqwCgNQj6GDY7urCm4M7prJK2MJA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOQAtqTtfRIFkYj5Rd_gSmbjNGjldV_kCTvU3XJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP2kmj6eRFyOXH38OT9BTmpELPl1C8UK3aEsABz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMvbBbcjRoJQ2At0HyD12Re5BYeQekx3W6Q3f24=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOwFOQEV-VHe32QUwTkIker7aYZrAw-GoLy41Q6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNr3rdHqw1LCkPnP1lv0mOEHgn-Tp9zEqym5rcw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNN2pYRzbGOfu_ac9PD489rqLUG5wEI8bsZiLQe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSznFK3bcGrA2kXIxAjsdpCLl3baqcga_BNdMRNFQ9ai0JzA2DvrEmclDWmYwbSoE95ydfAP1Ig7cLhmVJVGQYnqIe1YmCDEFe22bRtalScsDRg5co1PUAeHihuQMyYboR2TNmU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNHXE99m_NoFKSn8r_gNtlp2U2bSXILI2qGFzuK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNwOUDM1wkeZQrWGuqdjmj9mMwQqTTFw9ktlemQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPdgs9MUM-dZlp2LmCBqDfPls1YXVS98bJPTscx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzN7LigUGLtWmWFDO0GGj01t7VNy-D3JA6d90j-cvJuYzqMoMewvV1-cQ8ZCadOdakv-9vLgxhpgMvZ76zg1WWJcSxuJ5AsCxat3BWt9ig1I3YaMhI0AVw5n0XqkGcxiD28i0D6BUeFAl8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSDaydkI_PoBn9lL18B9Rkg4T6LXabWpVL7E1xfrKTz_pBan2XJvImcoEALiyVzSoZWl3g4IcMBjCS3fMHSTUeiyEJQDbnYMm65Kbpudwy4DRhuUP_avEJMTSEdUsOgPeGv6fIQw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9OAZzWTipUsTApU4ibVk7eYngg8tRTSVS-r2cvuPHdC2w5tYHyPCMOXqUXG_21qSbEGGt28YmT_QKadaH0D_sXvrr5m0jleL3j-qqJRWiC4d2D1du4KxAWSoSZZ_QEN23ywRH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwA4ZVb_uhTzjist7f1TXiJt8POl7MxhEIK-lIp4YvRGsHCXzUGsWI9w6-CLQqroW8EhGJmqT2F1XfQ6jDaRY1WSrPTAbiu_xvMLHhOro72N78khdZ9aO6IjsgDEEIUAGwXN_-3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMXIU4D-Rx1cKRiBHXffmzr5p9jl3LaYkaoOcEM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNWUPP3ajYvO5xPhlTMPVwBXNtQVXXMtHCIMi_8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNrRQMOwc45-qk_SF5UGdnMItZTxlcO3WYq7lnT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzdkcnP-9k6J6nt_Lw9_rg_fcjkVWoTjkno-KG9-rbW2WfekeDiFTsAn1JihZKW4RAS80r9TEXdVqgAz8NvoHXBaiRqeo8af2qWRM270h7OHTqCDfXyLyiNqQkG4yQl8ZxDt-RT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx26lXgVymZnaqzbneODwEvpMqemeKken_JrWyYnfPi9Sd-o_KrYvgPDBzareE9F7GAOYvIR3mayidkiN-JFTaLVKmCP_1ZBD0sVuow_lBqmc35O-Z7HDIMHaRu5kjg3Sz9BPxZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPZu0y9F2bbEoDdMl9A6JmTbYa57uL7aST_Gt9T=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Priyanka Ray",
+      "rating": 5,
+      "time": "20 hours ago",
+      "text": "This is such a homely and cozy place either amazing people. They are kind, polite, professional and so honest. I strongly recommend them and hope to come back. Lovely service and great hospitality"
+    },
+    {
+      "author": "Ines B",
+      "rating": 5,
+      "time": "3 days ago"
+    },
+    {
+      "author": "kiki chang",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "很棒又便宜，下次再來"
+    },
+    {
+      "author": "jenny wu",
+      "rating": 1,
+      "time": "2 weeks ago",
+      "text": "環境窄小不是很優"
+    },
+    {
+      "author": "Hassen Ayalew",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Very good massage, staff friendly and kind. I feel better after, thank you!"
+    },
+    {
+      "author": "政次",
+      "rating": 4,
+      "time": "3 weeks ago",
+      "text": "まぁまぁ上手です。\n他の人のクチコミで｢チップは要求されない｣とありましたが、しっかりと要求されました。"
+    },
+    {
+      "author": "Hidekazu O",
+      "rating": 1,
+      "time": "3 weeks ago",
+      "text": "高評価の口コミを見てフットマッサージを受けました。\nかなり力強くやってくれたので終始痛かったし、爪が引っかかって傷ができました。\nホテルに帰ってシャワーを浴びた時も痛かったです。\nプロの仕事ではなくド素人が見様見真似でやっている感じです。\nお金を払う価値はありません。"
+    },
+    {
+      "author": "Terry Tang",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Went in for the Thai shiatsu and ear candling. I have to say the Thai Shiatsu was awesome if you like being stretched and hitting knots, not for the people looking for a soft touch. The ear candling was a unique experience, first time seeing so many ear boogers come out. Great hospitality and service would come back again for other services."
+    },
+    {
+      "author": "曹美人庭瑜",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "空間稍嫌小但氣氛好\n而且途中有其他客人經過啊啊啊\n雖然有毛巾蓋住\n但還是有點尷尬\n\n點了草本洗頭跟油壓\n\n油壓部分\n舒服，力道夠👍🏼👍🏼\n\n草本洗頭我非常滿意\n除了洗頭之外\n還有頭皮跟肩頸按摩\n真的很舒服\n\n店員可以英文溝通"
+    },
+    {
+      "author": "ondrej kocisko",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Best massage in Saigon"
+    }
+  ]
+}

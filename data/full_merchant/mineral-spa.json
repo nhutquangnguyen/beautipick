@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Mineral+Spa/data=!4m7!3m6!1s0x31752f3fda4c70ff:0xb3e8118785ea3253!8m2!3d10.7680239!4d106.6977984!16s%2Fg%2F11btrs62dd!19sChIJ_3BM2j8vdTERUzLqhYcR6LM?authuser=0&hl=en&rclk=1",
+  "name": "Mineral Spa",
+  "address": "140 Ký Con, Phường Nguyễn Thái Bình, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 209,
+  "phone": "+84 28 3914 2931",
+  "website": null,
+  "category": "Massage spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7680239,
+    "longitude": 106.6977984
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipPGOS9p11-VxpHzoI-Cd6SDBrLArIGayeWltNGz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNnw3AtqI6ch6VaZ5Pf6F5Fh_7XOku8XkwUHLVR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwlzXSiRYZ72XvyhxOcTgG4F3k06UlDC1hN4t2cfXZzbQ88bsTzza1EqJf2D-rYLdN7tXRThgIB05YKh2UERKzGc0KpwWDoJHppAeM5UjAUXjoNJ0_hgK9AHSw02xRgfBaqwqp4UQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxekomt40ML5XxWIwDNn420QWeVOSwGmujk6VMS1AUVGDAkiFDM4RPJVPeHXLtGg-6RGG4Q5uJyxhggJb4y7Q9yjg9iZL4FVZL1s27DDsRbCT62mPrF38aGSE7GguyycNE0zVaPtQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN0IXi2xuSnh-nCt1A2Wn8Go0cQ-2PGQk8mEwnX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzPhojymRWlflftsupS9M_2GdbnQzbB7fS_J0VDi7ppatFRM6ODt_x9cK3dCMzTpvGoUnEkz9s-Y5tk80oOztNKSL8oPmKX0xYWmJ2Q-tTpu5mOVov_WM6qB-1X1XTu6Ny7zBTMmRh5i4in=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzzlR3YNcknSw9P35zSXqA9EyIcjlTpdtbJP7Vaait1b-wLjI4ehVnmEnnB54gK7veMsKEivhcQ8lrf53eumiESRMTrQvtp4JYWF7AmnxsUKQZqAFUM_xVGtJmUmkj0rBxsUfVRpsl1e0Ue=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMxPI-lqOSk8YWyBmqc1QBpXDJ5bgAv6mtr-W2t=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyAFLHMyS9w7a31OvR2ZcN1dTgxaurFBM_7lyemDr8WsXwr1hzoP2E3dLzyyjB5vFR-9PWq1JtS7IIlufOXgcpuCaPAwNHgoKA7QCBCCHIylOwN71sTa_8YfEXXF0W56L3JKPDizg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMN3_vtWk19e20xCad-7gGEBzgWcmaf83Kz6Ebl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwvW2PPNPNgycdfhnIR8SrKkYYlKxGoBXXB9Xtpir1VW148ZjmySXJgq5AXicxfVeg_D3KOLbVfswDaYH7wLnHTijgNx-0PAQvndrFCVo6g5qUe0a8ACzlTST37coR7tr965yD41A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOHZDgde0wGWv3xYh43oT-9UWp6uUyJzitqYbTu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO1zln3VfMvV-J_yi8Eoi-7FGCwQl2nIOCi1xjM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwio90lheh8pPiXddhqCUVSpOpmjB-gGnKNOeTJQl3Jfvtx5xz_6yfOA2fOPyIFZupU-m5hTos-udmlkps1aSrAE2gOY9PPnMN2gLw_hP8Aao-gx3uHets4v7thyA9EIUIy_BA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyJyxv3aXjn_dfAejQghBe3xgA1x7TfqpFvgBHzt0wBKXJzIzc05LnmKPrjcZxwk0Mgp7L877_QKIcoouadsCVvHvmQN6DfNO6C4QNT1FkkxShKXQx0_r4ah9lqfXBZgyk8RwJIng=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSygZDF0FR3v97BCsKEvjgZipp4kMLZDl50-cO5nR8u5Rcn0TYf0IcEprZRuTsNNb9LsFPDiqh3DAjEz3Vk4fCuWxzW9gLV3HnTF6-jbFyYTq647wx2j40CrMEE6QUDIvUpQ_QHxYg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwWHDGsPJb2NHM-hoBcnUiVM__fZ-YuCRbUch993XZfxttuKLA4f_ftVlW1zsNnCiw96mGiqnwON-Hd8Ao7YYkEPthdozjacxJRX-6t_021f5QcwOvPDYYPeqp5xR8YBYJ9wTTblC0bmrsX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMBOWWRnYJlAMCv1TL6O__utuul38cU_TgajCJS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy_VTSRIkmfYY8MRDz79MCcYJMm14308QPx6DdeP1SOFexR7v-sa70jckRArL4zY8Mxk4D4RhOdmzxIPyEMdHjhlltGhrqTu1x7E-tNtarD6DTE3fT0CW2Yan98PMiBw_ZbJrA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwAtzeEJKdjs9EGAsArLkyNUCuoNlA9ZI9UwCZDTQYpV29_r913JsHVpDIhtV4L15d_y0wVQUH-PZh5NHCUbgjyeuhqyLEndDzOa-1fhu1zyJkLQHlRm5hxJl7hb8kLLokPDGLE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZ0UXirkR6k0gxJgJTQ9N41GADJ25E4rcxgHoDtnS3vhs13DRV6i4iIiGT47J38GQtQ-mUEezIgMwnmy1rVBEPzXuXhb2uMeBy2AAq8vALR-kITut-HcMHcAlEmILi9EKy734w29H_Gd8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwcV6AabFqFyI5avP8ALKuUb34OaO2REMyBK12aq6VhYKzquNZ3olDZqKc68xr3fNFs1fcDtZLGYld_IoHaSp_x_S6Uqfyxwbp8J3UQi4x6DxAytgs-mBQoXw6ez9E8tK6wWxkP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwzHZiiZSqBq8FZ6CbXTHVhpPCPsEhXcogzEmVJRndkYansP7cpVBzCKymWYKsjvJy91hZ1hL_yUnL90R1EejYOQ91t2qauFUgVGTggsymTmgLxgt6hX5fZLsDEyLnek5taxqk4-T719Xc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyCFw2cKHSGii2C-kJzaY5AQ-2W_KJjXieOcaoZujHB2WJr0Ue9fHFl_nfR4ODIveXdxQHdoKROLpAm7cHETjiYMmnms5NcNmLmz0JfY4ztiEoP_m-8gdZAG5OKRfTpcgVkNlw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzYNWpsJMTAamAYBr_2IClaDEq0UuJYFCcNOh2J4PMtBnZrHjqKDcokd-9MBvVWdRVGtS5JBRsFBcH4T3MQ8oN12HRAU-lh3Sc62II6jDR6dG8oO7k4Mc6iNmxJL7r3A5OW5pgb8Z8TYZY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwC01zsdKrwXKW3yapQ2hBx_O3rPWcVc-T5jhJAt-CtiyCbE-9zZxh_jYIOkG_jPc1WU0__PGKHDDZMtp2YwUVIz9BHP6JxxxdKTEsLmshN4ELMWzgzHFQqyIZg7oHPWeMKBXI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNpVELUDdEEEHtS3qe-OaBHVPPi6LmSAIeQaUgm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyi6bVRbf2oyEimf7vnRbpcV0F1xvYVPigR8XSPVKB7zmo_sRyedP9Lq8ERmDGlQ2rvLHFkUt7kB3riHqnyB8IPaHEW7RfJVq0vnOUDFLKQVUeZ-9fSjaEUd_ng-gAOdLamCmAq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyi-hKoj8xAZ3oX7Fry9IaTzP8rWE5xvIuwZjH8rG2Q-C241MpONBMqPu9qwsjUepL-1L_s7NqwHrZ3D_V1M4IRprD19baOI1D_IMe5RVRJrlWqLyqF9g9GK7AGYk7NXcbu2qzMkQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy_6qdi5J3T_5O6rLupk2YiCUENIqqOEqj5T7--A1Zrqm9EIoXP3KSjVS4EH21TXSxqZ3YybDm3HMzfSBdya8e2eZ7yjIToIEVT4F7qrp8C_dXzOP092ptUwbuzAP5HRvATrwE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzeEsEmuJYphPAp14II4_LdgTETH5gPu3qJ4MSQOk2WeaWsdqs-3W0XWB-OV6Db8stRW8UFz0MHi3hs4VTc4YECrUvl7CNGNPuU3DA9ZdU5M0TmWJaJT3gxBxL7m4yEoZY_xDhb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSykGOKTs3qDDFZYEoxYpEJ7LDK4VXF6ZA-dLwAnVeyguN4B2zMEvfdlvJTreubwutf73ydncQu18-gu88IB7KpOjpwv8uirZkm-0oUZWgya58Z-CDNhA-vieR9batItP0soWl7ERg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPaZvfiWFOIf15g1yD81M5Dss4TzlmfRfrei9Fa=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHtc6GcOBRRlYPyUTnctA5-ki3A0va7s5qhRixmW6jl-DiOunzG6S5pjRiQlNmqiatlXvOFjfOv7b8ahJ83A_ngqRxnpL_Tj2FS-iDCBP0yekYiD3pDHYPEMsHKULjarHcJoHZMw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwgOHqPP1mjgxs09l32HVXm1ZQMvBi_F2BLpEUQexAvqjFF9ehhcld5TdhEeUdsOYJovpwrHqN5WF1hsEMjeWlmORQDl5aD2ulwTNicGcoC1QK9XaHiIEYITK4B5rkKCZFBpCv_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGCFkj4E4-BfTsVLSMQwL2zlz-qPKkLDYZq30QTv-JmXWbW8I4sEnec6hD0rwlarxgcYvPjpBHXdXliaSgndDCIml6SLjc554fvecJmWzn2UJYP1I2DAUqIoFCDIcqVnoacQmZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz7OX27Y653_TqDKpwRF0l60ohG0oEpyzI9iYdWmnph6IiKgybkWmqOxzK65TmPe23FwQvYElfqg9cz2nq2eldFmcbWXGGYlJ_RkXBS8JufzAKiD-sR5acCRtzR_jhNYy0P3atV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmOhvK6ZIMNFWx89pgNR9FicBh-O4feNaLuLFwZL-XSGIpIcJCwihpR6KW1eK4cgs9AecZbb7EHcyfY8wgLJ4Alk8z2AZdgSahywVp3_eF4TKjzo7EDEnxvWUWg_-PfS-fI1lp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx_O2YFqOuBjdhGiTDjfm2Ecpw3lJLI15-W3wrImuxnDp7000Roz3z2IxOl1jhy3gQgQy1jx5vlrsPuvxQJAOjA95mv_Au9nJZQPLgIBzJBejaFcV7Z0aQ8DmIwvVabY8N8Z-yn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMqM3VJG-fw7BJrqIonbazsw_x3c7AKbEfMVIW7=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "hung nguyen",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Chị Uyên làm oke. Đáng ghé để thư giãn."
+    },
+    {
+      "author": "Việt Nguyễn",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "Nguyên Khang Lê",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "chất lượng cao, nhân viên nhiệt tình, chăm sóc da tốt, nặn mụn ko đau, thư giãn"
+    },
+    {
+      "author": "Tyla TV",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "I love this place! Tôi đã chăm sóc da, làm chân mày, môi. Đã gắn bó với Minerals 11 năm từ khi khai trương"
+    },
+    {
+      "author": "Đoan Trang Ngô",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "chăm sóc da hiểu quả tất thì rất ưng ý và lần sao lại làm tiếp"
+    },
+    {
+      "author": "Chau Nguyen Ngoc Minh",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Shop tư vấn tận tình, chu đáo. Dịch vụ chăm sóc khánh hàng tốt!! ☺️☺️"
+    },
+    {
+      "author": "kazumi furuta",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "めっちゃ気持ち良くて眠ってしまいました♡\nスタッフの方も親切で優しく全くベトナム語は話せませんが大丈夫でした！\nありがとうございました😊 …"
+    },
+    {
+      "author": "mayu 22",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "The treatment was so thorough that I slept so soundly and comfortably ✨I'll definitely make a reservation again when I come to Vietnam! \nThank you for the healing time♡"
+    },
+    {
+      "author": "だり",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Microblading, lip tattoos, and massages are all high quality and the staff are friendly 🫶🏻 …"
+    },
+    {
+      "author": "濵田貴音",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "The atmosphere was calm and relaxing. They used translations for the parts where I couldn't communicate, which made me feel at ease."
+    }
+  ]
+}

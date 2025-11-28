@@ -1,0 +1,92 @@
+{
+  "url": "https://www.google.com/maps/place/Hustle+Tan+Dinh+-+Boutique+Fitness/data=!4m7!3m6!1s0x31752faedd09ca85:0x917835b9965a941!8m2!3d10.7895701!4d106.6896089!16s%2Fg%2F11xspzh6lw!19sChIJhcoJ3a4vdTERQallmVuDFwk?authuser=0&hl=en&rclk=1",
+  "name": "Hustle Tan Dinh - Boutique Fitness",
+  "address": "339 Hai Bà Trưng, Phường Võ Thị Sáu, Quận 3, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 10,
+  "phone": "+84 28 6271 3012",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7895701,
+    "longitude": 106.6896089
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMu3mAYo1WnCuTfmsORc9fmnRRGyYFd2LyiIfk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMFDCVlCrhzNcMCfN8-Z1vECmTJVKke4HUlT3c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyqnp2CFcc2zpy_taS73ock7bveMzaKpzQJq7vhu0sPu3F4v8dIaL6rRDMCdW43K2UFOyPPyuMBY5ixfKOpZYM6QsxwGgl79SRQyVbpqfyEeK9sUnHlf_PoFvOtMYg6L4K0gZbrfX7sQOl6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyeGURxkH45Hhrz9b002mEVzcvY_Hmpv89f5ZyeDBRiMy7TTxISA_6Cu0GDlYEz_Mwo_vxDMuWa0vPjY639nBq1Znsg3dhB6XKLGtVers0z2iaRBCGHoScNVSzPr8o6e642-FqEZ_6rAnUL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwLZAv2R10TrPdYVWuOPPSitdlJP0rv7gzZdDegtx2sf4MsPlNnheDLRndbFGfqVu2VILShoz6VF0SuXDjQpwYqjVk3UnuZROKcN54miVWRpMQaZZEW669oRK9EfzrhbY6QdHIYZid3Ync=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyrhQCKw4h-2qtGmsbseFcZKShAX_gRxpeMGZ6NHsn88wwxDAfC4BbZn_bhUCmk_7XCLgIl7ij3AQKTwQeGpBMI3zhKMITCGZfiz3kiYRv7x5SYUP6707RAC4UTwP7G7FwsO7EMCmU0oiIW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzLvVtBApJM_eV_z57I1bsLqXxJuVntrVA2IhaMdFYgEuWHGHjglyQSV07nL5lFd-DaO_GrCZnyhigAvPc4NcwGmLFkQRTg3lRcpe5-N9nezBtGKCzDYOXJbCHk6fU8BAnGF3mv6uBKaFo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyus6oOOz4HPQ36B0EkCICqwSljQTR7qWI0vRdnp1JbXlNeIamIHXW5TJAKoQH0pZfLjgAuB2IweX3jxu0LPjaX87567L25W9W2tRa9ukgko44FWT-WQjzpIMpODK8vyNlpNC-AhNqNJrm6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyl9ovx5QHMAYqVlCDqmt_lpjDQcOGCcVPEOH3eUyjA1kEF-fAn--h5focOpXr4U_XiRkvb7hrYvIW7a2GFbZ4Krkd5BH2d1Ej79iHEQYBcH_MLjzqG4qXooDaLrIRp5SZvsf-w7bJNFC0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy_OC1Zjz1TW5vW2tmB48Cvp4q_kgFKGhtKmLflVz8CSZY2BuGl7r-soGYULCKn7y9K-dbpXnNoRE02tVbOCLiq1ZGjHT1Aa7hGogjvxE3ZvL1VoY01_HqISk8v4siiFxCYSlFSH2oWNuxx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO9qgBNYQRaAgun_3qs0SnULNcuQ2KCREaxbwA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOlmdxAzIXbwgcEj35OGr9VdGku1lpdJVAGCdE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO50-90LBhgBUDMs8OlKL4eajmCo_50-I8CfHc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNbltFp5j0AnU2T7fM2EmmJtRCsEWsJZlz77tc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPRVutR6sOBy05x5606BG_qKSnvgoivJvSdfx0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzxBydKax6QWr26JtV7J_pAdR8CqwB0RknOneoAHUh-AiOPK_LTfU1IPIjJ0edbFrMVM0PSGHz0VawmhijT1J6WAsLHM4beVmWbBJGQutgRv5GIWCb1_uTNGEvIe-fkr-5X6NYly73PYoMT=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "nguyen son",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "Huyen Doan",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Phòng tập dễ thương, style đúng như tên của phòng tập :v Không gian sạch, nhân viên thân thiện, kiến thức của coach cũng rất tốt. Bài tập dc updated liên tục. Nói chung bác nào hướng tới việc build nền tảng cơ thể khỏe mạnh, tinh thần tích cực thì highly recommend!"
+    },
+    {
+      "author": "Đặng Thanh Thùy",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Mỗi buổi tập rất hiệu quả. Tuy chỉ 1 tiếng thôi nhưng coach hướng dẫn nhiều bài tập full body và bài tập được làm mới liên tục. Các anh chị coach bà nhân viên rất chuyên nghiệp , chu đáo"
+    },
+    {
+      "author": "Học Trương",
+      "rating": 5,
+      "time": "3 weeks ago"
+    },
+    {
+      "author": "J P.",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Brand new gym. Their coaches and staff are great, everything is super clean and organised by them. Nice music and atmosphere. This fitness experience is the best affordable option for beginners because sometimes PT 1:1 is very expensive, better to try in groups and make new friends. Their community is very supportive and funny."
+    },
+    {
+      "author": "Thạch Nguyễn",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "địa điểm tuyệt hảo, kinh nghiệm của bạn Ben rất tốt"
+    },
+    {
+      "author": "Bích Thảo Ngô",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Một địa điểm tập Gym rất tuyệt vời, nhân viên thân thiện, hướng dẫn nhiệt tình, phòng mới mở, thiết bị mới và hiện đại 💪 …"
+    },
+    {
+      "author": "Quynh Nhu Phan Do",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Cơ sở vật chất 5 sao, ấn tượng nhất là không khí tập luyện sôi nổi nhạc rất hay luôn nha nên trải nghiệm"
+    },
+    {
+      "author": "Tấn Lực Nguyễn",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "Jack Nguyễn",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "A boutique and amazing Fitness Center that inspires me to grow phisically & mentally. Best gym in town ❤️‍🔥😎👍 …"
+    }
+  ]
+}

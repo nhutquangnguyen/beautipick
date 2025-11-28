@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/YourFit+Private+Gym+B%C3%ACnh+Th%E1%BA%A1nh/data=!4m7!3m6!1s0x31752f302b5f8677:0xe5f98436c2b438fe!8m2!3d10.7963426!4d106.7026061!16s%2Fg%2F11ssk3d3nw!19sChIJd4ZfKzAvdTER_ji0wjaE-eU?authuser=0&hl=en&rclk=1",
+  "name": "YourFit Private Gym Bình Thạnh",
+  "address": "103 Điện Biên Phủ, Phường 2, Bình Thạnh, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 172,
+  "phone": "+84 902 509 968",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7963426,
+    "longitude": 106.7026061
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipNG5g8IJ7qqrLy28tPpbTYIbuB-KjDj5bCScdtl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwfhlhSz7hpDcqwTTTDta_N4G5kFCspkkGmcPz9WX79Aq_9bIAKHm4YZ5bRoeyhE6-0zUL0YD1aYUZAMgqnyanxSllm9WAbbXJ1Cmk3QMzhsQyPV5Cembgh0B1lmqlOM9L65kq81g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwoEjOBtXOAnqvdH63ctrqByCOxZbUsSLPi59oBaQdtWvWfXPXxMIRFgg_JEm3b5oe9WQ_aSED1b1vPHvM-TrpfoXIhUSA95yrGuzZ-CkrUh7I496fhGMvAAUu_OCupEQLnJo8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM1NUna_ktagdFMEdqHEMBN8q98BPioLbxGFS0w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOPv47EyLbKU6zfgHs10s4h9A1ADYBSu5s8t8PG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPlC_LBYxe3nfVhxhQ99PusBoPj6SjbP299Reag=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOoWrb7_tfrAJp4iL9D_-mSWydb8HpE-e8eTnDL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzplN5j2-ksuE5vkZ2a0l5RehPZtFBLLa3ynemZlFDY0c5-9BJuxBDvrAtthNvwR7AJ8TYK6sEfBCH7MuN0DzI-u7rNexWoO2YV_-eob2LBqCw18WfZRWebfCkh6zKqbNSycDvXdQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyrEhdD4hMAWYmBgDid4q02GQumKpqXjOMYmMEk6lg-S1aRI9scmjNuxTlpDeekcxdHEBZ8QMnWqu8JZYO4FbRC1SKxrEjes01zHlvlMxZjOJNvP4J54Y0RSek55Agc9lQVqAY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSywdeOHeLdMi1FyHEumIc2G8c3YzMxDkNT0GenuLPSR-ej4vEdkthrgoJI16PklPeCqQukSnCvvnnc5S9WSn6Y1yQTc26qT_NCIc2efeqKyBrtDnPwyyrkzHQFHNJT9As_L4_tYeO_01mNC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzBb7jpOB2TRHXY-hrPb7ADqX2wciqQSbl9q1PRuThitch7lsoj1rDLwVcQlVF3ll0ikj9qgQ7M4htXwAenWgLDqIEqx104gkWgLmEztuuF71QlXDC_uTnw0_DeqyH0_dUYMXPP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_1y1wTYX-GgTNZE5oSZ56P3g2c8eVJ5LUBY6yd1bgPdPjOeHwL9f5NXUrOGbTMrfgOtfhkDC3If_6KYeH96a3yTbJI-N3FjhM9w9gccai-3Z5IQ7ON3iJDolMJYDfwOVr2pbuIg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPql0SCttPATYs7TMr07VutjqkV42V6AnbI8nRC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMlnZN_ACOMWvq5Af9wJUNTw-VOp05BU6OqobFZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNbFchufdyQ71J0E8PMsLm3WTmgoyxni8fiPVRd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM2kCvGLqLyveA-dTfRTVwx5KzRlTGWNxiVlKlq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOWNmrcERe7Yd4cO6MDWxlNaJOEuko9BPMoeOcs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPx4UnKxv4Zzi46sCIjbwaTyJ9sB96wnjslh3_R=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOhrVGIdaIpbkFH4p_D0HH8DCQfZlR8NgSHsfyh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPBdnafrAPmx9nzZOqboX2Flh0LKgNTvUGS_sh4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPsBj7nylHoQZBYbNn_0irSn6A20wZ0-_Br95wn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySe1j2i6A7mmyUgrw-cTpZbVgRSenp2mwKHCL42EiZi5LMxkKlP2O9Al95U9A9ak5bme_oXjhpPhQMvomSpPrdV4gZKqqQQbNai3pvIVwTAX8fHbjLGUnZTgTqgVKESEyTElCYiFkSUZA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO3hFvsup77LzjOotpiweVhJuzd1p4WwJ_V4Tuh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNL5VoZvdGVrac188e9x8tg51KJqJYNobFKVO-I=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPRhmN1VuznEilr3qk7aGxVEJsA1kVFDlRcs5rO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOXk1rAbT1XCSoIvyophUctj2G3KLJLRqdBaFf8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPHoTdI0MsIjUDF3FqEiRCvqRKcaHTrWmLZbUZl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPlI3BXDYhAf5bEivXc7gu7L2wHCotU39L2y5RP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxA-cpJTusxoVchiGRX7rflFA6E_tf_NITGOjM35SOqSO9CdTaWIyme-X7DNfNVbPLuNWaW8v6YO60-g_P3XnpbjNflSALdgqd1qtUNB_4MKbaq2B01f4nloTzRGCuJb-3vTRd9z51xh8t-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzzkrBUMN140KoOHG1chH7n1Kd07VTMoKFQWQZs49J92Vy-uqbK2rClcDMOFBEtT6x2Gt6aLhF7JhE862XHAnhLINrGJOzbYlQhwXYU_TXcyWITxwfL4Ch6nY88gHn67zOLpXu5QgE5Vutf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP02lssM5RDgcYjPR7FEipLqJM1ke-Qy1n8NXPo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPYNVsTG3_vYelIbeO58rCJSiLNz5A6dXmbYyen=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNzQggK3ABoYMF6539B3eVc0cWAaFHOzEkAXMVl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNgtxHs8z4L55nLzR0utHZeIb3Ycj1U5RaS8vpT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOTYosT4izci_pJN4zUe05We37rZEe1-BemxgFD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM3y3gbWnTJHm3gCJ8mn3gNgdQCtkfosBXngrQc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPangKi_KTXy4sdsKoj-oHPxnk6_sandAj4uip5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM1uC8Shs1lNYt7FyH6blL_krAy2q80l8IPw-95=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNrBcKmL6j3G6dGIxhZahmDBaRh1CM7zXfQPIrn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMS853woPs9NaDX4lvmH7mdczUG6fwZNN1OI0B5=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "thiện nguyễn",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "cho e hỏi gói ko PT như nào ạ??"
+    },
+    {
+      "author": "Vương Thái Quốc",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "👉 Phòng tập riêng tư, thoải mái sạch sẽ.\n👉 Trang thiết bị đẩy đủ, hiện đại.\n👉 HLV nhiệt tình, vui vẻ, chuyên môn cao, theo sát hội viên.\n\nNếu bạn cần một nơi private để tập luyện thì Yourfit là nơi đáng để bạn trải nghiệm.\n\nPT Tiến hay đếm sai số rep tập 🙅‍♂️ bắt tập nhiều, bắt ăn bánh uống whey free sau tập. Nếu ko thì ko cho về 🤦‍♂️"
+    },
+    {
+      "author": "Anh Lương Vũ Thảo",
+      "rating": 5,
+      "time": "Edited 2 months ago",
+      "text": "Nhân viên từ mkt đến các bạn pt đều dễ thương. Môi trường thân thiện giống bạn bè hằng ngày vậy á 🫶🏻 …"
+    },
+    {
+      "author": "Nhu Ngoc",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Phòng tập sạch sẽ, đầy đủ dụng cụ, nhân viên nhiệt tình dễ thương. Học viên đôi lúc có hơi than nhưng PT Vân rất là cute, kiên nhẫn và hỗ trợ nhiệt tình"
+    },
+    {
+      "author": "Thọ Nguyễn",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Phòng rộng rãi, thoáng mát, ánh sáng đầy đủ.\nCó gương giúp quan sát form tập chuẩn. Máy tập đa dạng nhiều kiểu.\nHuấn luyện viên thân thiện chỉnh form hoặc tư vấn dinh dưỡng nếu cần. Nhất là Bé Duy dễ thương lắm nha mọi người"
+    },
+    {
+      "author": "Trinh Phan",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Phòng gym sạch sẽ, PT nhiệt tình đặc biệt là cô giáo Vân, take care từng bửa ăn 👏🏻. Tới phòng là giảm liền 20kg quá là uy tín 👍👍👍👍 …"
+    },
+    {
+      "author": "Triệu Lam Ảnh",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Excellent service — all the personal trainers are highly proactive, not only with workouts but also in caring for clients’ emotions, planning nutrition strategies, and more. It’s a place where you can truly build your confidence, your shape as you want."
+    },
+    {
+      "author": "Bao Truong",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Lần đầu tập gym nên còn khá nhiều điều bỡ ngỡ nhưng nhờ sự nhiệt tình và theo sát và chỉnh động tác rất kỹ của PT nên tập an toàn, hiệu quả thấy rõ sau vài tuần. Trang thiết bị và máy móc khá đầy đủ để tập, không có hiện tượng chờ máy. Về gói tập và giá cả khá ổn so với mặt bằng chung.\nSau khi tập còn được 1 phần ăn nhẹ"
+    },
+    {
+      "author": "Phúc Nguyễn Hoàng",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Comfortable and airy gym. Enthusiastic and professional PT team. Very satisfied with the experience at the gym."
+    },
+    {
+      "author": "Tee S.",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "I came to exercise with a PT and I set my expectation. The results in my body, strength, and balance were beyond what I expected. That’s more than enough to say I’m satisfied —thanks to my PT, Khoa!"
+    }
+  ]
+}

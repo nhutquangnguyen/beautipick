@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Hair+Salon+Nguy%E1%BB%85n+T%C3%B9ng/data=!4m7!3m6!1s0x31752fab54c96077:0x7c0aa9cd19f32024!8m2!3d10.7783924!4d106.6807559!16s%2Fg%2F11ffn4crtn!19sChIJd2DJVKsvdTERJCDzGc2pCnw?authuser=0&hl=en&rclk=1",
+  "name": "Hair Salon Nguyễn Tùng",
+  "address": "132 Cách Mạng Tháng Tám, Phường 9, Quận 3, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 116,
+  "phone": "+84 938 294 729",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7783924,
+    "longitude": 106.6807559
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipOsUl6C9Bjg0KlffPRiaGJ0GNQAGBa-VfdQq8Pu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOmnFYUPQYzLiVGzwUMukO2r7f69UzERzp4Yvh4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOaTXTtpy5WizEib-AhHScADwepSCjLBG-4XoJ1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPm66NeLYZFA6R2NggS8NDLdE1Mb6tK284o7EaV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMBrSAeoipKMv470D_8uf0PaIj1cfX7PCIfIxj3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw9pdInW9_u5slwsMuohTv2HCs_UnNbcLLEnu9GDpNLPm8nKMWEYDjXIR7sPgClSy6aDI3gqfYvnwRv9O_bsxcsDPvny_sHsDsWU9YubtDY-GENOX75Qnp6CHTj4SoK3SZzEslDh2hrlbjw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO9jT7_T7XN2kW_VlADgBge9KCsdsswkiP7cu8q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNu9GyQK12n4r7r-mouYGkTfK8Y2YcwDulW1s-Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMyEbdNfAdPbdQVrdeCwtOwSv8tL7TLLj1dkgr2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMlPvVQylO6vHhk6yz95HqFjknEusqDXfb7DEhV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMmfbR4htEY6TKPhq71mUF-TFa9hEql8UzBN0ns=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP7hV_UOMGGuu8iN-5ik-rLrdkhffvv8GMGvafx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPz1AyWeSDWvwH84Qck0wZa6XBGZrHWGaEczH53=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMXpTnj_EE1BJBkg5dYfG1lpGRUqVflrw5nQx8D=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMD53eTCHZF5lLA7b2E8Wi48e3FnqMq7RKQnO6q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipObyF5G_Z_DNZo9wIZOIiwXgV9UOXdyvHy52BLc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNryNy86bAC3cgbLe20K8g8zKWTFYJsMG2be8Kr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOsqhUs7c3NRmhokBqprCMeKZ9kbn-3KgdwmhAL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOPhNDN-d4bBtS-M4uaKEOVR5n3AWJAiLiQmMh6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP47wbS0OxCwPIEdFEvohv4SIavGveT-t9f_a9s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOp69cPwvckS3okSoBTAJeN_WDrccAUDYFc-FqP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMLZbuCraWI3pc28hVOD9cc0mhtarwnzPd8lzZt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwiK2HmSGy1j50ozS_AEpKDIqAOeRB43AnW2KhJoJCzgup_6HIQCOv_KC8D4SdYCgPz5-01soN-Qm77pDjZB6SVlXd8bh2LAiqUnTVCiUeZi83YEb81NLkQJOOsTpYYtTvwpTW9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMYzWFjsUS8GdKroL9FViRHJxoou7jLWBqrg-jt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPvfABdh5Hou5ECYlEGnL--LUq4EOIIqEvwtDis=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPKhDvl0FE08tjr0tnr38FoAFQnqIszI69WjRqL1JwmrwX3nrdUtQVcuoJKgzS9-DJ05zX6IKBR8ifMR7OHe_QfG5f5qGozkK5Mi2P7-MlLWZ7LK5PAEnCzr3Szrl36BPaOtSDud0k3Zyk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOULcwhefkzRRFGu-oEd9HAtkw2XppTYUOb3Ov-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNq1Tj4quxN98VPohgXDWb3mS-jOfPXIOlBzeof=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPB9VFfAuh6I5KdgXsvLYe1YXletnsdLKYg2Q3i=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPR7sRstR2YgVbPJeKgeik0rLofx24Pe_PUJ0qy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOFk7uaGg8EHUi9xlkqMF37jDOMCMA8UmOz3BZ2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7V2ER9TeqLfM0QvVOpfnYxBP85rDHvtRtoiWnJsaqzBCJYUu9i6qoRqMxxspHF-1TtfYPue0Fjaq2-ZT3B-TeHumxKM58TQfp7sm3UQQzRbgfJyePjg2qObvS48E3fAywYot5IMiOgRRm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOzcd3jkqlgAaGjjT6UO7JaeS9SZJRH2dv6Du-J=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP7XMHEuSTtSMjwneib-lvIAtdPIpMyPg6wUF03=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy-_eZ5V0LqBFs45hJHtAOLXRKJd5GWQZL2pECJyJ31REpGZtrWXoKgFEQbgIUITg6B9f-74oKo1eBLw9C2XmgqOB_4ZJPoKKwh56iYuurxkAcyUb4kcdp0AIYMH-r2gVw8E7KY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyUdzUSw6UadxHKp2UkpchKvT4dYg6YOTF2stEZuYZkmU5i43yNKKLPHVE2sgi_rhzopPRGd-GvxtJQyklsrvFdX_s94OsvTHbJ6_JS0izVvBZezcB0hRT_eTTJKemg_jYafQn5-ZtCNhAE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNmOpCTKTzC90ksrqv-jUPAuLXq-QItfc9gZFsQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMwNd-RK3vPvyLNdy0N6tmiA3YmPZ8RH0AS2els=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPfRyA7v7GZP0xBo8KCc9w2O2UEM1jGMYvGUiDn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP7CSfVNxhJj73ho7FW69SaFBL1-dLf1xh5oKHE=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "jasmine vu",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "wonderful experience!"
+    },
+    {
+      "author": "Anh Hoang",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Làm tóc ở đây mấy năm rồi. Tuyệt vời!"
+    },
+    {
+      "author": "Hue Nguyen",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Anh tùng nhiệt tình, làm kĩ, tóc xinh."
+    },
+    {
+      "author": "Ken Phạm",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Cảm ơn a Tùng cùng bạn Ngọc và Nhi cho mái tóc của mình"
+    },
+    {
+      "author": "Tran Linh",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Hài lòng"
+    },
+    {
+      "author": "Hoàng Thị Hoàng Anh",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Các bạn siêu nhiệt tình. Tay nghề a Tùng thì miễn bàn ạ"
+    },
+    {
+      "author": "Duong Thuy An",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Ngọc, thảo chăm sóc rất tốt, nhiệt tình, vui vẻ"
+    },
+    {
+      "author": "Quỳnh Nguyễn",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Lần thứ n quay lại salon của a Tùng vẫn thấy ưng ý như lần đầu. Dịch vụ rất ok. Nay được bạn Thảo và bạn Ngọc hỗ trợ nhiệt tình nên cảm thấy rất hài lòng."
+    },
+    {
+      "author": "Trjh Sky",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Beautiful hair curling for children, beautiful haircut and helpful staff"
+    },
+    {
+      "author": "Giáng Hương",
+      "rating": 5,
+      "time": "a month ago"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Liem+Barber+Shop/data=!4m7!3m6!1s0x31752f225c70667f:0x80a1b67feed6e90d!8m2!3d10.76981!4d106.6821069!16s%2Fg%2F11clklc56q!19sChIJf2ZwXCIvdTERDenW7n-2oYA?authuser=0&hl=en&rclk=1",
+  "name": "Liem Barber Shop",
+  "address": "473 Nguyễn Đình Chiểu, Phường 2, Quận 3, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.3,
+  "total_reviews": 927,
+  "phone": "+84 703 370 479",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.76981,
+    "longitude": 106.6821069
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwmhh7CgsJSGFeKPsXkxhMrXWsj__fvyfq7e3HolVweoOuaVHP_ohUSsZ7yDQf20fLag33QB_Qk1YDXrQM42VLwYhtc0Ih0X-808Lakd8ywAF3U9pLjAOxDYQrYPTLg3LtN85uS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy_iI147s971495n9_WOz8jR-mYayfXA7f6a_RpovL0KV0fD33I3K8wiHmg3AqCEyVtuZC0j61lSJpVYmgng72Rol5MTMNJMqTtEwvdxBBU5l8t1qQgMwFz07_Hrp5jwPfVhGA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwbEUXn_vasSbKamJrIr7MiJQfq95kcYbudWFB4BdWnbZbs_0dHr5XaAxV20qSbHGMa1HW5iUoObXjXN_ZDBtr7K1Hpeye6Ha_2obzCSHDUBsDXvHlcLliBs9BcQCgnTkKuKW4d=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw4RA16PUGpr0jtd8TduY76c5ecaAS0V_otuX7xGFMSglM_lOobielpioXCJtVjkkFgabitCno-Tn4sQTZrmextswfkkVdRwkreiqa8R5-gpyN-Y0BcCgaV6qQS5Ttn61Q09-Yr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx9210BfqDalbcm7TPOJl-o1d9Umn0dpPpY6kaKSRYmflThyQajsiwoI7GSF6P5Y96Y89RVQpTvlSCHQ4wbCgGT2wThTwWxnoKXu4EGR-phKmSB0zcO-C-Gr5JaO5gSHQRpHsSS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5CucwgZPczW37OAv8IX56mkHPQslTGW0McU0xfkX56xCnQSElyBK0JK6fwFGEg476Xg1CPIxP8Ul3farGpXGXY1RlSvZGJTYtY3p8SPXsidJ3djI6Yuhft04p1DRjQCQSxpN1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxGXEz7aul0FT5A8wJhR2N5fwELEuZB2H4AF63KVag4hF3a_qhuaDlC3upXapfpNk0_2dZgtiSNzgP1bPXmzTRP-tSeTHgDqbcmGjQmx9svzZthWpY6LGs5yAxGSYJwCF4a-WritA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxhVILuIQvFnzocpwTv3wRujM0dTbwzwUqnbXuuiBuKtjBIlKWK2UJFspGwJ2j84Djx3T-8hxybOCSs0mmbh3qPlDzFP-vJ48VtQldCEc1avowyGq79E0ir4yL2IRu9IFA3vKE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw029QsgSJEI2GUDZCF7FCbRQQYb5t_kI25mvf_qeV5zw6f3MWqI8908v2RhMGdG-xZsLAJ6qFXYeNmh4bg39jCgG7nBJOKvHCaWHsXWtU8tiE08zof0tK75kmBJBzHY63IKXZttQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxgKY_gZH3O4QH95sZJumv9cZ3H0RDNFf_yJsizsr9m0UApecQYMgCS1EQKNLPSPsXpPMKltJV58neEwIZonnvU0sVkrBd8SJRcY4VlpV3HwD8K1mL6DvHpJWlBw2z_exeh36TI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO4BpgNMhpGiBFWtsQo0xVnuqQ6y-cb31hfQ-jR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxAKh6TWg52DtT7d24IoT6rd3cV_iTGrdI9cC3pMddhanidk6KB3La-AfgfilAUU1qzIGAjHeum94mV3OIUY5AoFQHQyu5wWhpqu44eKLsZX5qyBDMjQG-cvb4Qdf3CgCK-uxhV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy2TlAl6S4J-XVAfafCNopZEXbTzV6Lh5klTN-Vt1lkrzyZ1JWHH-Gt_86jhxNFKwGdLllvq5AFaGZ3kiUkFt6wY5ym5bbdH298TzNFtSwmdd3grlnrBtGrmwtplvQd2-gYucXP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzefrgn3RqPGQjo1ARgM61MD3acVBpQbHzQ6w81y-ZlZ9w2rdvcpJBZnxzT10t4N7InDNGHfIuI8c5dQZLO13_IH9UCDStrHxVMutUj6dR3Snxlo8RNmtgjMAQoFnyV4X1f-IA30g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw6gy1eZLRiYuPPmtkWhc07liQI9Z-C2YfIoox6AWX1Prtcu-7Z4V3R2M5dZWWjeJZy7ZSL1KWMy3YgAIPHcxoUY5NU2lHZbshKYt9TKdU_prOuWor4Hn66GckBCeFPx_gfkLK3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxixTOp9vtz0FxRyNSnIDuZYJ5hcf2uuy4VbrtNNh0a8WrKnqZWcBqnm6bRBrlR4MuYLjobChoG5DN2w395bYFmVivVyOKd0n0i8txGHNohSGdjcjFx-vuSCrzzzNesTuH_qf8xTA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzEZGc7iXbhlrPG003FTEGHT6zms34SOf_16q8fPI7hLDUPB5Tvvcdo2H4Cfht3FLYvkm_Syc0NcOI3uGv0eleF85t6JF6EqgdhgwCve2p1HmGU2XzKWZXM6EXt15puqFTVS3Uzaw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzCcDzD7K1csG6wRBWvvNltB8AzzBM4s7WlXZA3XZs_F6f-_cg_iUUjyY3_NGSg47r6rADgo9LY8hTT3S7C-WLBDZ-9wCHt5NS5ZgIPuN-alc3Wy_WyO6Y_-Dwn_B_4BQIP94hp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUePwdRNtkYnYHZwnvAJ8-nYSUthe5KGzQ0NtpzhDY6cSW2ju1qv29yY0KZjvpCUS0spg85LIDdICzlHCRjt0k5GzONHjFd2X2Zh6YPOoym-bGzCOn39KfItkQLm1D8jwC_i2Tog=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSya6NssyUq8R22yBrgZ5R-twJ7_NZ0GzoI45z6hjfe0qZ7YRpl8U1pcOKMndp5bW-c-8veTA1lmOei827dAoPMCwiLQ3M49AwZGCVaN50me6DIHv258XTOkwIF0PScYF2MVA-nl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy09LdWSMbCEef9qV47JnCK4tGfgNluBfikXIsGK_jgOIVfWWvPT8CQ0ZkZR9_PuaR1drjYhX80Yg3Z4kEqJwf7il9tQ27v01prHpnSctBx8Gczra1AOAWPY_hdMs5QhjUGHik=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwDEYcnTm5cTTgY6aVcjuru5QVqCFyt0LrJnw4412B5cWiFvsCWWei_DwjEwF8oMET7GjKs8P236rqSaXeuqWugtzXzgVvS9b0USW-Lf32tIvpeLWKng8SiQslHK589xC02TxA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxvkYMuFuei3g72agcXdfl-iwb37Pv24AAaOK22-0EtKaQMfoJ2J1PPnFo2f89HbUOtyMl14OI0LQC5tNzAuAiy88G6E4j5pV0jZb7lNoBha5SyrFjmrctnTXmLpzsJ4rGTMWi_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwygeGFgsCeUfZz5TKWP_8_hNplepigDWeVDSdY8HgyIi4EmMBe0A0NbX22rWAV4A4CoV4FlFZiP4A_jedMmnrxeuHki42G0XnvecoYVn888hcWlhvIfs1wDDW4esPBwwgpAu1e2w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwhn71w2TznULE7TqbJiuvcKwHdwgoiEnHcbY6s2XulYde1X8sUVli0fHM7LdkgmJGcXChljLDanwqLi5S-TqyKgr4BO7jXgMZDJO3F6XFncySRqHjRhUQlUU6JmwigHJincBbP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzn3jJOK_KNuPc4Nw2HoJRJUI0vDio8LtFYfgZEqsdB6OHgW31eX9NsBw4TY5BXDLDI6ZEyiur1B0I3E6uQJqGOcQ0qNz431SUybO4pwudMp_N705Nzcdq_lkXIXMjeeG0q5loHLg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw-QJzIJLMlCjpE_DB5d48GfbMNDFmxApOQS1dNUwNkxADDcqlpqQ-8cuJQ6TKpHqMBMg9-UxrkKXqoN1s3C0Ff_h0KRJOZBgl5En67qcWWANmN_O21aVHWcSoVboP8_jgrlxk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx6ls5qHp7jJoBGXSHDl1WeRvAWdvG7aP8F3mRG1zFlZ0vk_wd2SLbBA3EatnnW_Xf1YT1TwGUsWYAVELmQr6O0zXAbC1y7o0LHvmnpJyFbM7FIqnMSZ444tuKOwsVcm8oDoLJS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy3zEoyUEGyWKKqaHBkBbDkZpgHmAaC-yQGKTlczMgW8KWL4jCSZWxv8QHOxMH8R_bP1Tuw80sF0Etamf8S0wTT0E11UuAXcD_wygEY_OS3X7dGp18wHlF2BOFCwMxzWkX8rzc5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyw9z0dMmUJJnDzLzZwW_ZfZFyxFEQ6dui18K3Cbg7s2cP9F2y7I17SXr1QSQF_yVL8YhzGBspSbEQcVnjVaN_Jd81yMycZP6-KoNtaufrschfOC4tn0h3pXWECQ-eEx-3xe3I=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx6VnTi3czumkq2kNZcPVbGUDjI9eQ2CxkJcvlT4Jhl6wh1W9kOdayVH0XvbRbneHhBvdoGW-bvO11GSBaka8Ipix9E4X20zcXUHiO2vd25XqcUvboUODd7BiBWSZktvEeA1yoFhw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyrdruWjrVmP_P1SZ4xGL5Vn1E1zLanF8GIIOf2Kpz3hO8CDTwiVwezDJFr93lXlzgxPJckI8wxceDyhw4K3iTUPJ-GtHiSVPMjLpX1lpw3ElGxPfLw2C74LGlyhdUKhV9vPq3nTWupYyvV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyiN9N4FBKWwBGQeY4uLgAwfPZTlxGCQIfTGY2dbiVtjod1YhpsunNOkjWzptEliftjX783rxnFe5GiVrl0q78MdSlMWgzxhFxcxC0ZZ9HAYvzz_4-Sj4ggrc118naN8_t40fGJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzNLoPwUX3BHEXCpISqKTFXsdh8m-P1zYhQJEa-3jr0X-0rxv4gx7RfnIB8P_mYxyUnMoslugDMYVsbWe2wgz_YqD21-4H06Jsuj3RHRtFa3oeV5KxSY3CNdD-9CD4iLIK2Y98=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxGCFyGYT9g_jtqRwjB4YSOC5rKXua0JnKMfu3qx-OKZ7ztKnn69o75cJyVCwM2oG_3-N8Yn2h3gEyQGlEmrOcXgi07hqyz0dVbcL1w4F3D6blhOgUMCaLmqsGw08xqQFgYlCl2ug=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwqUuDW7Vw2papQ6mD55E7U-AYrOQPM5JfoBK2GvOllJw3J1ZUCMmLr4WtYMVPiXs03kWrnLG0sApTsg1fKL429DJQgdEd89XMc3dfihwhMtW4YY6lgsUgqoLJ4YY_dJgaYpyu9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyfnFZG18N_1k4g0yXvyajfY7xhPbIxjVlRY0DIx4XohvDsGAkZmFWddUkGBp2YAcRJVD1Rsz3l11aJ4_GMnnBZBWkp7y-YKqWM_iKo0NyBPFOamzHGFNR-dvCVuzS07YfKQw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzNSdVJB25cDA3jemAqoh7ltupSMYpN9eDbbxqjjzKGZg4pC_b6kUNQCjQHK99g-cvKZXur90qScNJrG5b4Er7yrfBDqZUyZO2miJ_IgWEQQksYXsVk6WQmQtN7zlyr7gKfxqTq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3DAj7QOiVn9PFLcNwilD0IMskBqzJMO_E8jSD9PaMrOn5Y6Lhgj8MvZHPt0Byu2qSdg51nm_pLEUsUsOFHNJDKZ9l1e7WSXkGvDYp84LFwMSBgCLuF7I3Y9G7VuauQTedwIqWYQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyirPw_QYQzarFtNg6rXBpAdNM7gt1sF4GzcEPHkXStNgHAk-M7aDc_Guf5w4x7AXD-JagFgDGYixFcw3lfqgqHx_ZDsoSdxXK0AA6edYrr1_A1CAoxHfHoHIHu7tWCLo-tzIiQVg=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Lap Cao",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "Kiên Nguyễn Trung",
+      "rating": 2,
+      "time": "3 weeks ago",
+      "text": "120k cắt trong 15 phút + nv combo mặt cọc. Thật sự không muốn quay lại lần 2"
+    },
+    {
+      "author": "Bolder",
+      "rating": 2,
+      "time": "3 weeks ago",
+      "text": "Has went to this barbershop several times and got cut by guy in second chair on the left side. He did a great job the first time. After that, he doesn’t listen and does what he wants. Half ass job of a haircut."
+    },
+    {
+      "author": "pss 409",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "헤어 체인점. 전에는 3군쪽 갔는데 이번에 10군 근처로 갔습니다, 구렛나루 남겨달라하고 댄디컷느낌으로 해달라고 하니 잘 나왔습니다."
+    },
+    {
+      "author": "Tri Nguyen",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "Thái độ kém quá, lúc hớt tóc, thì ko tập trung, nói chuyện giỡn hớt với nhau.cắt xong, khách cảm ơn thợ, thợ ko thèm nói gì,lơ luôn khách, để khách tự mở cửa,dù ghế rất gần cửa.buoi sáng thứ 5"
+    },
+    {
+      "author": "Jon Nguyen",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Clean barbershop . Staff knows what they're doing . Will return whenever Im back in Saigon ."
+    },
+    {
+      "author": "Minh Trần",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Cắt tóc đúng ý của khách, lần sau sẽ ủng hộ nữa 120k đáng đồng tiền bát gạo mình có bo cho thợ 80k nữa cắt face đúng ý lun tui kêu cắt 3 phần dưới và phần side ko sát quá và phần mái giữ nguyên mà ảnh cắt đúng lun."
+    },
+    {
+      "author": "Idle Youth Music",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Great!"
+    },
+    {
+      "author": "Rov James",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Sick shop! It was recommended by my photographer to get a cut here"
+    },
+    {
+      "author": "69Togi",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Paid 120,000 VND for a skin fade. Perfect haircut exactly what I asked for, and the staff were really friendly and easy to talk to. Only took around 30 minutes too, and overall it was the best haircut I've had while being in Vietnam."
+    }
+  ]
+}

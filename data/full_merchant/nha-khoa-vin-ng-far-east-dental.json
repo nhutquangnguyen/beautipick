@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Nha+Khoa+VI%E1%BB%84N+%C4%90%C3%94NG+%28Far+East+Dental%29/data=!4m7!3m6!1s0x31752f3ec4b698fb:0xded91b435635efc!8m2!3d10.7720437!4d106.6962029!16s%2Fg%2F1tfcw96d!19sChIJ-5i2xD4vdTER_F5jNbSR7Q0?authuser=0&hl=en&rclk=1",
+  "name": "Nha Khoa VIỄN ĐÔNG (Far East Dental)",
+  "address": "249 Lê Thánh Tôn, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh 71009, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 151,
+  "phone": "+84 28 2244 8888",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7720437,
+    "longitude": 106.6962029
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipP4r5KBvBUsLxeWhhv7t0L2JIto2pSP97x0x4NI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx41QulIGNKsbbejwiKnStanDXkxzz-6A5UX7kmclhb-PODvnad3o5WldbbODSauc5ienSSsGXMu6lsx6HjoyOQT1a_Bx5s6dwi1H2a5YQ9xuyLSCmg337pkQ8l5U6II_QDk6o_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzE-ab5dUh97ml5_B0Gy0N_cdAgDoZ8w6u0bLlIzpRWaLkULYFZu0dj49SM7RErn7STf26KmwrMXD--BdUBFe4XYABrgTlalPL_qasudjPP5Zgq9PSynDKYOyZ4dhlxkVxG5kF2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwRTXW0E3Zx4VdC28r_E2czFSpa9iUTq7df70ftlh1jShELfEwGa3hifeBRgX-ZW5rQRGW0-c6i5_5r-0kJEf9YXricnnMvX6Y4JEEVB9xDfSbznzBJdG-A_M1fJGXuBZ8cBQXn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMBXr-gBO3unJEplWy-cEIjDnNjUZ8jXuMCAHEp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUzPVbva0YiDY8JD8IWFo6YaqOaMCBBsNSbmTnUAk1BqwfIazNH027HMFXvY0egPa9Ve4ddTr0u5y_4v-M1hS91Qy_LkplGOcSloSFam0Qp94yzC41GvWt0S2GLCbwq6Oo2EbqnQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMTPNFrwCwn1ogRAlx8gJEe0Ni2glYqZqNvE9Ro=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw4Q5k2BLLK6hZ1kSkmo8-xz3qXHaMqXDPOqNkAnKzwaxSyiD1sq1Zx3FWFGGfzzo2ak4qdsX84KRJartCO2eCazWWYkk5vOwPIOhkR4VHy6l0VrpCGZtqXZTs2CAMHs0Bdu6SO8g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOCq3B6xmRYxnUepN3_XyBzbeRg1IU0TIvk_DuL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPNyzzGcGpHP2fbMn1wI8duqylbgAKxvEWUpuYa=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN-1XxtIXb_qu3pwUdOqTGjL9PoNYQA8ORTjtmP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOaWA9uxBHB0yDZ8HcZoZQ4EhRVX0kGutB8GESL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyUNWXT8PxyJbbhIAdmtxLEd5MdyPprqcEZ_BOkzbeRiZvv97owzPDP5W0kzxlG9DsjUIJiQ7W-deNHMvwM2apn-Ii0_wXMCjd4aLplCM_65rvF8JuqAONQdif49n9599JsMUA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxo1VAd4gmv_lIVJVP-r6cQknjb6VYENGg2Y2Qx6dGKFSJoYdczVZvAs7K1MYU53NggYjcxBjbH2dxPLct8upmgDoQ-f1ZQhWANetqns5Whhi1icYvlp0X137aYD5bmFtldpHSy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzOF4vGp-voB_xBQVz1dsfEEa_pnhRNZnltTApPDaFKD8GN4sNe_3wCVwy9vV9nrp0r61oxIIKPzaRTPp45WnycgSWvU35uFrYIUEP7bNNBnCAtBlzTdY3Wk-E42-KRyMax8h5YeqXH3nw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN17nqa_XmrSg0F1aLWDii5rmY5DsHYNr_9xUxd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO-MBNghprDV0nkdy0FYfx2um08ltemSPMsh0OO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN8yOhOscLNS99zy8FzyEj21RQ__Xw7gyOale8k=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP7LwB-KyWBjfMKR96eZHjAlu07dv4cyJS_Eflo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMo4dtMQ4MMghttXt7bILmHSkxPLZ_GlFYr93jG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOSZHMj-mzdffrHd-8VDKbiS3mfOitOviIREjZQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGnqPGyageLoszQ7dyzbtOknFGiMxs-xsoUTRK7WpsD5Ut4r2aHfZoKNwq8EgJowfb-wb09pi19VASrU9ZhKHYBX5hQ9hV29tXXfsjAX83rp6JvXAAmWrIkgE3JNmAJn7k0G9z6A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNNTuqkh16zu6ZEQLxuyr3-Ew4fSRhCAjafDVD6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMlCPeiG6du5uyFRaRD_IDrK4ErM_hCAk74gY2m=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy5ong7tBqHnUzkWLPy-awBcFJN7wRJDUZw_UBY8lQv-IbXEZpfZZ5i461TVJME_Q2iyA4h6efGBqh3k0FI4Dc7EowWOC4qqwDHRP0pGqRdvUImXe8sp9FqeFxEhkibJsDBPkM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSya_ps3nHft9fCEq0g4r-9wJ-ofyi83p_CoCkV0WAsy2250wPw02l-31WufK2KbM4jbwslTBDvHWqcOsEew5POvAiVZEFXiJ-QZho2-fJwwyR1p-yw5v-BqBbd9J9eJRr0rAxWB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyg3NmL5MdVfqMlEr9MG6LWSfWr2jqwu5s02NT1HhR2ug8H6b2sVt4RDe4UOEO8PDDaYv9g6bCRB7eY9fl9-h9Ip-Eya-GKT8uSPCDrTETLBreHN3P9pk0aC2LjMAhDoZcgrvCf8A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw4anY2j5W05VrDv1TrHoCi3KlI8lTe-s5mXr6TJrALxYcbH0-GlLi6BLH4QYDDQls7QkLCVfn-FtSUMvVaWONtfFN13a2IPQcem-bpOwnJK20YX2gq1d9NQzQVMGj0MhSnItHn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzdLzHQDaYfc34T6SQ2vqrqI3nzk6TcHrY6I_1rd1s80gd4Xy2qzuqSIcTS20rO_RoydeRjXWPgAwMfdq1x5c3mGQKBxtB4Sh7A3KHwE0IgVd_fWKbu-K50TmA8urcUxJh24KPvUg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSynUfjAUoAwPnbPEDT_rmB-Ilqt3v5VcnGu4_E8kKwg2r_iejZ6dMRHQclUVdPXQ9rkowpz8OKh_WQDqkfAcRCs5uzAYJFox8ycb4Q4y8wzzFu38sV_BQplyRCNUmv8UUCz-R_G=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw166HWuooG0z-o4PM8J49qzO66ME9qEPMs2Rk0quGXh0ksgH0dD4CZrgBXwPFQmO3-r2vLLzc9yjkz5VvI4c15KPTLpyy3sKdgUuHl_H2b3OfmowmhxOY5yRlL6iOwvIJjwaOI3_LWJxYT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxugmeDvJesb08eYkPvnPahYoHHa21x8R8U4oTSsVVou0sW0Q5pHHahJqsQgviRPAjG98ViyKg7vezeqSRRSYuJokkwi96ZAQxLZsNeVQ9vQ9mjYo8bOyvgCc6BbvbLLIK6ZXQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwV2UDftIoDpx1MFQBzooGLc9znju4xST7BZwk3vHrbKae6I9bh6VmdVKkdKMVM6cYA8dJi9zPVwPkAoFW5OozYYBl9KHxkEoQbaDAka991LpM2Mpw85MxQbWA7ewCdt5m7aW5Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPX3rVSYufsy-42ajApI9MTKvCxUd0VPSQV7vlD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPdGl3_T8GSu90HCpINnEraaAlquSbWikvuF9Mr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxhAv-aFdanNtCsoLuJGq2o9KC8PQsJvZjeZX4S5W-UrFnb8czEgUfi6Auj2YwOhUPFBhfXsEQ8M4iljveK4BivNhq4pNEYjcEX_YkdxWyu6WloAS_ke04HFKDd7mduS6Q3Xp2b=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxpGFf2dGZCPgc7OP6XeLiWis-pww7kvVXk70UEzn7MOsfwNA5vsd4C47qYkE4OV7sAa42NKSvhwRcQqTS7dn9ReKMj25Ua6VCAOmse5MvvZQh9-4UCAT_eZHBB0xWspOkqly0hqA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNEwSrdKUizDcd4j_i8DO0WFBp2i66CVYYMNumz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNW7ski5nK7sCc8G_yU8DvNdywdRzwTsxh0vAR-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPic27WeGCR3wc7CELT7X7Tdo9k_8Q0k0W-87FA=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Joseph Bullen",
+      "rating": 5,
+      "time": "12 hours ago",
+      "text": "Far East Dental performed a teeth cleaning and made me a sleep apnea device while I was in Saigon. Far East Dental uses the most advanced equipment (more advanced than many clinics in America). The staff are friendly and speaks fluent English.\n\nAfter I returned to America, I lost my sleep apnea device. Far East Dental was able to order me a new one using my scans. It fits perfectly! Ms. Phuong Dang effortlessly guided me through the ordering and delivery process. Thank you Ms. Phuong Dang for providing such exceptional customer service."
+    },
+    {
+      "author": "粉河渡",
+      "rating": 5,
+      "time": "6 days ago"
+    },
+    {
+      "author": "SH LIN",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "The dental clinic is by far the best in Vietnam. My family visits this clinic each time they visit from Australia and at times specifically come to Vietnam to have work done from this clinic. Everybody’s English at the clinic is fantastic and the doctors and staff are so nice and friendly. The level of service provided is far superior here than any clinic I have ever been to in Australia and at a fraction of the cost. I highly recommend this clinic. Dr Hau and Dr Tri are magnificent and have such a great personality. Really highly recommend this clinic..it is literally only a 200 metre walk from Ben Thanh market."
+    },
+    {
+      "author": "Neerod",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "It was an honour to attend this dental clinic. So happy I found Far East dental clinic and Dr. Hau. He is a genius with knowing exactly what you need doing. My husband Harry recently had four dental implants with Dr. Hau which at 74 isn’t always easy as he needed bone grafting.They give repeat visits to make sure things are going right. This wouldn’t happen elsewhere.  The results are amazing. Even dentists in Australia really praised the work done by Dr Hau. So I decided to have work done on my terrible crooked yellow front teeth. It has surpassed my expectations.I am thrilled with the results. I also had crowns done to back teeth. Also all staff are friendly ,helpful and respectful. The amazing price also surpassed my expectations. If you need especially difficult work done on your teeth this is the place to come. Or if you just need an honest assessment on what you need doing come to Far East Dental.Also both my sons have been coming here for years and are super happy with the great work done here."
+    },
+    {
+      "author": "Vibeke Hyrup",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Er på ferie i Vietnam, og så uheldig, at få problemer med en kindtand. Kontaktede klinikken. Fik med det samme en tid, en rodbehandling, og en midlertidig krone, så jeg kunne rejse hjem, uden smerter.\n100 % professionelle, 100 % hygiejne og søde, hjælpsomme, som imødekommende.\nBedre service end hos min egen tandlæge, i København 👌"
+    },
+    {
+      "author": "Larry Chow",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "While visiting Ho Chi Minh City, my lower tooth hurt and the hotel I stay across the street recommended Far East Dental on 249 Lê Thánh Tôn for treatment. I am glad I did. The clinic is very cleaned and the staff are very courteous and respectful. The doctor treated (root canal) me after correctly and patiently diagnose the tooth that has a problem. I am now pain free and free of taking paracetamol for my pain in my vacation. I walked in without the appointment and the cost of the root canal treatment is very affordable. Thank you Dr My Nguyen to take care of my tooth pain."
+    },
+    {
+      "author": "Annette Danaci",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "So professional and the quality is outstanding\nHave been going here for over 10 years and can't fault anything about them"
+    },
+    {
+      "author": "Thomas Bingham",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Walked in after street asked for a cleanup got a couple of things done very well please staff very friendly definitely recommend"
+    },
+    {
+      "author": "Bao Tran Nguyen",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Nhân viên thật dể thương\nRiêng bác  sĩ Mỹ  tuy trẻ  nhưng nhiều kính ngiệm  va rất nhiệt tình và làm rất tốt .Làm sao cho khách hàng vừa lòng\nmới thôi\nCảm ơn\nMình có dịp về Việt Nam sẽ trở lại"
+    },
+    {
+      "author": "Stuart Bootes",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I went into see them as I had a painful tooth ache while on holiday. They were absolutely brilliant I ended up having a route canal with a crown, the Dentist and staff were amazing stopped the pain and done a superb job."
+    }
+  ]
+}

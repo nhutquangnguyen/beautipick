@@ -1,0 +1,90 @@
+{
+  "url": "https://www.google.com/maps/place/COSMECOM+Skincare/data=!4m7!3m6!1s0x31752f8861958099:0x54f6f5368a1bf699!8m2!3d10.789223!4d106.660852!16s%2Fg%2F11mkg63bmw!19sChIJmYCVYYgvdTERmfYbijb19lQ?authuser=0&hl=en&rclk=1",
+  "name": "COSMECOM Skincare",
+  "address": "293 Phạm Văn Hai, Phường Tân, Sơn Nhất, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 23,
+  "phone": "+84 907 702 806",
+  "website": null,
+  "category": "Health and beauty shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.789223,
+    "longitude": 106.660852
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipNuBrtjfwnzpb3UIiyqD3nALQ-a80t37QDdTBvM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNLzQ47I35d-r3NuYpvYuIuPkgf7qe9AHMPwgui=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPK27cW_GrrjXyp8GqjmY0TdV5T3vLRDwmT64Yj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMLtaBD448F0gTgW3cOVSKxDIqN--o5CEyCRqd5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMMN-_hv8D8n0egYAL9jpc-ibuCoV8sGYaXlBCY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM5odAfCkYgUCcGED9Zkd9CZO5595Xynoc6PfC7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxgkp49P3gP1pYoQrP9SHbHqTejvss2YM4pYYt6aI9RuJU3vXfvDMhd8CmIXSGNWHpHeTQclarGPfSA9XVoZVGS0uorRnCzMhxmQHeBGnNzkpmRzt3YedNresx0s89G0iuFnGj0ns8JVhZc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyx23db-a3Wd2ooxjxgrhIJ_LAs00IS2Gmk-Vt-xsKCs_AHhMgngPPpanmwPN29OI_XtVoczqANqDJaNfSKefGHPCs7rq3hP1kk4WNxjp0HfVgblytk83E2VVrmf1rwCtPlbEhppskDn-rC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNwXwQ0LFEyGonNBAAaBbNK-YRhqt7jIOv9dwYP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSythbQVaCHdV5vCWUjcRVuxSgnnIMW_eQCMHgbHq2nmMK3dfec9nhUkoFXfeEc3wlU8GmoedGaJEUP0sISi6mDMf4l1Al4gvjwRlM0IU3_b3Z7Jls0CxEP21woxTFVUK3jB0WI9ifC6PD4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNjQKZgqxyfLB-fY7DPZ7fGU7iPKQyYDGbKej-D=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "21. Nguyễn Duy Phương",
+      "rating": 5,
+      "time": "9 hours ago",
+      "text": "Vì trước đây mình đã thử qua vài dòng của Cosmedica và thấy hiệu quả nên mới đến soi da. Kết quả được phân tích kỹ, nhân viên thì thân thiện, hướng dẫn chi tiết. Không gian sạch sẽ, cảm giác an tâm lắm"
+    },
+    {
+      "author": "Trà My",
+      "rating": 5,
+      "time": "11 hours ago",
+      "text": "Hôm nay mình ghé qua cosmecom soi da chuyên sâu, nhân viên phân tích và tư vấn tình trạng da rõ ràng, nhân viên dễ thương nhiệt tình lắm nè❤️"
+    },
+    {
+      "author": "Linh Tô",
+      "rating": 5,
+      "time": "3 days ago",
+      "text": "Vì trước đây mình đã thử qua vài dòng của Cosmedica và thấy hiệu quả nên mới đến soi da. Kết quả được phân tích kỹ, nhân viên thì thân thiện, hướng dẫn chi tiết. Không gian sạch sẽ, cảm giác an tâm lắm."
+    },
+    {
+      "author": "Trâm Thái",
+      "rating": 5,
+      "time": "3 days ago",
+      "text": "Mình đã dùng sản phẩm của Cosmedica trước đây rồi nên lần này ghé trải nghiệm soi da luôn. Nhân viên phân tích da cực kỹ, tư vấn đúng vấn đề. Không gian sạch sẽ, dễ chịu. Chất lượng vẫn rất ổn như mình kỳ vọng"
+    },
+    {
+      "author": "Vân Cẩm",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Hôm nay ghé trải nghiệm soi da, phải nói là chất lượng vượt mong đợi. Nhân viên chăm sóc chu đáo, tư vấn rõ ràng từng vấn đề trên da. Sản phẩm dùng thử khá ok, cảm giác dễ chịu. Không gian sạch sẽ, chuyên nghiệp."
+    },
+    {
+      "author": "Nguyên Trung",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Dịch vụ phân tích da ở đây làm rất chi tiết, bạn nhân viên cũng nhiệt tình lắm. Trải nghiệm thử sản phẩm xong thấy da dễ chịu, phù hợp nữa. Không gian sạch sẽ, mát mẻ. Rất đáng thử!"
+    },
+    {
+      "author": "Lê Hoàng Hải Thuận",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Serum nhà cosmedica thì khỏi phải bàn, phù hợp với mọi loại da mà giá thành quá hợp lý, da mình sử dụng serum HA + B5, Vitamin C và Retinol mà da láng mịn căn bóng lắm luôn"
+    },
+    {
+      "author": "Thu Mai Thanh",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Cosmedica's HA and Retinol serum is the best, I used it and fell in love with it. Once I started using this line, I didn't want to switch to another one. It's super moisturizing and super gentle on the skin, minimal skincare steps but the effectiveness is unquestionable. 10 points, forever in love."
+    },
+    {
+      "author": "Hương Nguyễn",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "I used cosmedica's HA serum product and it moisturized very well. After using it, my skin is always shiny and smooth. The price is reasonable."
+    },
+    {
+      "author": "Nhi Vu",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Today I passed by the salon for a skin check and was given HA serum. The staff were friendly and professional."
+    }
+  ]
+}

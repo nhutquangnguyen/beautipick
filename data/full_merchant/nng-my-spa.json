@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/N%C3%A0ng+M%C3%A2y+Spa/data=!4m7!3m6!1s0x31752f28caa38595:0x271722739f0de417!8m2!3d10.7820198!4d106.6959239!16s%2Fg%2F11v0d1wpsk!19sChIJlYWjyigvdTERF-QNn3MiFyc?authuser=0&hl=en&rclk=1",
+  "name": "Nàng Mây Spa",
+  "address": "1 Công trường Quốc Tế, Phường 6, Quận 3, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.2,
+  "total_reviews": 210,
+  "phone": "+84 363 633 798",
+  "website": null,
+  "category": "Spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7820198,
+    "longitude": 106.6959239
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzz_Cyifqx6_4KslXhJa2-LKHD_7Eo_lXBbYSJhn0ShRUGvTYNMZXJGt8cQyuZsHbZH9rgkPntg1CdwPWESaDeAOSgotH2PLqyOhBZyh4jcn5duzEpKuqfTOw4PHpLpvRXmCD-mhvJijos=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN-DQlT4_oIzIJ0_vSMW9rJh7_Rq9k9BrJuPFrZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzZuKexw7K6aTzkakAflWzyvlaqzwDAk-pjEgbAcm4Jw4MYxG8GnP-MnwRO2qisZDJiWQVRBKwvdM-cFvaymen_GkQP3432pZV-L_ioGITKUSZRLGI2XW_HCEnCscGDJvmLXH5s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzi25fU7iY8gc-IaNya5GGJKOHgY4AhGGTDnnRKVgusz0Ct5HxoJd2k5LLKnWkdq6ICK4oy1Q4xxunJHtdhsDUw0u0rm8MASWhtQUkEGHl_WblE-RUelphjyXG0Xs-ffOkDxeda_A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyYMFkzWSGsRL_8gjjnRL7s8rss8N1p-dRdkUpIk6LK4GsVQ3Axb2pYFnG5eZKRLHvqkhzj1Kt6kvO5ruTfBxFz8S5cZfcZGBpVyANh9CO5I529vMpKP1KjvyTq4Bn2Pe8qZsMy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyiv_xeKSLLrZKaOQzLkhYNqwUVrN7w9JhzS0Bt4BcF339hd6iFBkBujLPOJet3IQlGJYgjRg5cPn3cxcys2ObwAz4JJS-hslMqNUbuliWanuIOUvwMw2zNUZmsEG9js4JjMzrZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWtBzO3Vp76gZkWie8J0ld5T_V4mCVQKXQ2u_clzLPUVfxoln-KesCJ-zNWqMei2HPGugF14stktyr_Zmqs2Qqm7VUUcmsTgIOFagCfCh2ZycUGRZg8s-6MUrdNmcvOKpgLzXv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPY_0FV7k1aw-Cbn0rq3SrG3osinubJcSM2BpIR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwH_rUmCf5QFmyO3SVxwerjJBtV_Jb7UWTQGVOvT3qSylH1jYfxlLnPuCLp1SyQBY4LAOPfbHmauQG6UBABKtuVAtlwEl3RPeby5Fsk9lrTDiNHEVR8iC-KwtunEWDqZaDF1b-fHrHAfg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxU9inkjngbjOziXxTSZnBQvS2dZFJ9dmjiU6Uxkc_zRoLYt8QfBXjze2pEo9HxHRKO_5OtpWXvLrQ0YSsmgtxNT0YZbGRcB8UAeP4lTpP37AQzrVuA_VSDr_Pa07lEpuWqTjFvgJdAyYw5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxMV50X3Jbl3jz27x3oN3UmhOz7kEhxONKTVh5oCECC8AOi6mUDDfPHL4ZtKbDgv8jmmjYvVfcUfPOnDjyZf5EIjpaGJ2hBi_d3Prl5_Jcf1SAWzKP1ZHb3Nfw4ETf7yNhl1AHv-LB9VI9J=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxTg2o0kDE6bCnMQDB3YysRirphnjy33bVuYzmTBYn3V6h56rFCgK3I1UobH7dvr1lsc9X_3pltlHuCIpjsNy3gXwFgK_OjtxwGO7GsKMxm9DP96DTSKXezFoe8LqQ4NpB-dwaMuqfzQpE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzpXQpoow726G5XRLRiKTgDLvdNj5PCntJC3aW9g6Ni1P367YV5FSmxsOjenR03yJoVkl5R10xKCXDT3A-bf4vwYX3chzEZdDpG2sMZfnuD4HFWJRoBaiHCTzVB7tx38Gm3MgI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxd1DD6R2HBGzt6fhA0TulL2DufboCOMJmnSNNQuDhRmy8IDUbV7h7G41tFVq0SGxbO4JO5cP8_JJv-fCMn3ufJv7f408iV75n60Hq3KqFyrAEWMf1BQnlaOcnlo8Sikwy2IHUx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxpaweuw1uKXfJl9xFglfVcMCyZFfUnXsdmJWkUxqKsPlmIwdwG8NYckjnclRGeXMvd1dXDHXeHBHIihqkI-SILCTgpNOxBTQVIkx1RsfTPPMx1VCno-ICen8NHxmHs61n-HzFlhg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxJgqN7bHZO6pfVVeeP242ArBi4Yzhh0JQk-yn0nCxnqMg7Ca6XTfPwTsaO2wbEkK0C_QEtzGkkq1kC_2gyFf6osutor_sElncw4vjdMFlMy286MBIL9sq08JjtBxRxVDwavA6MnQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMHNfBOMWS3fvCmjlnQEs8jk-9KNYlvrHDfTA04=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMhqrKFF4zlwOUw8ryAy7U7kgxPCjXqRlJReISL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPSDHH0XKBCCQ6OS8lJ8gSPcgiueKwkdtPk8kqS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyjFqDop9VAwZF--Gscnl2-2tyDmEHpn2hy6T964fVT1fl6f8FrLnEYwK4pczSnGG4vgiVBVy-lum_YktlEmCAin-8ErwtEkN0VH_xCeBdonUacQpcKC9ppR_RjmE9FVAjQSxE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlbycrcpWABQmci7tAvY3GuxHLkn5OXa-sB3o3r5O-r9i42enV-sQOqzLwVFOMVJHA3ERQ5ZU6zd1oFADPXTmx3irJxMzYimVMLAeXjHgSgBgzo5AuEwFmDfni__oC7PF_uxJnz2azJoEn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlS-FAA3M5mmGSXlTQiVZs-08hJjpw0TR0ovIKXOwibthB19BwtCw4xb8leI1fNX9fVEPtdcNhOMdupfdPeAmRqCwatHXTzFFyd-ot7-Cndss5wuWNl7Urt2SmJs--YjGgUusLdS1Z7Rzw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPD-xmcRmeMryTTJMohBOdCqOrEespt9LhXrZSs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOx2Khl8ykUSVgy8wwpFAOssZdxOayCi-aUlaqD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM9_m-UshiTjudkglREQREaAuD9GUBlocXKMxdE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx1h0YgKbKUdwyfhubQ8d5o-O5EGvW585HiGm1MrD2iewazzS0IpU9zvw4wdlV9hQ5yVFcjeXyHc5UETgV9ZT75Tt71YevOim2MgegvZsXIx-75fpqHzwq-icQ0B7A6Dx2to0xV4g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSypu5U5phV7EebVEpuQl1sbYlvpM1w64drRcsgOYB81GDvcEjsrZGm5LCVy3DSL5GtklYBfOLsk48kkJ_7TTjBV0WCD5sfPZKYeBz7KINaUjG5ZXEs1B478_6hFK32b8QJD_WQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPpOFj0HO5-G1YbtL9qOniNmcHriCAR-2gHWj9v=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7FdA-cICQXcHnD8xinUlOFqgiHzuNBz4avV6fnbdFau-RaB6W10LS2RIDn5m9jtx9-gMlw_MEQWPQU31Y_6xgiGoaB2HKVWw-fhXUYMbBVh2D3wVD6FphU_Xuo6dXOV8ZmNUx77Fj4cnC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMcpHaMq-ulVgVxhznkB36egY_8tW31crjx-3Is=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwCNdGP3_-0A3nbDJQZN1YmX3qTn5YOmtdkebu61GErdyfubNsgJkrsESfciuH62fU7lD8CQ3204T6Gty9dnv5HYDstvAyzafDbKr3UrMMsqN9pI3UnfNwTaK8X8ZuNJ5o1teEHEIwehVF-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyvz7_tqcyUTpi7YbgVbTxhD8KCHIIQ2OR_HH48UnfldawRX0PJo93lBfnnbzCYMC-FfcL_PgdZAdEl6WqsnNCmTRnIoC8lRL4jPbwS4X5dmSss0WXDS_B7YNyt8zjkTzcYnOic=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNty2dYUpGXY28sTU2Oe9yyo3FPVki5dRmVHhg1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxFnx9ve3qP28kf5g0wI6VSq3MLay1TcLDJK_F8yjGAW07skbwh-dSijxX9jDH3iNHeOmDBwN7pXbE3IAvmmskLLEXisScp6SCl4YNZ7wxxgYNzo4a-vyz5f-ClakDkFfVQMmYG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxKsJwABsbYyb-tZTkLZ-Xq4nt_Zk0Es18iuYfAEh7fzeaQ_hXvp_qG5m-djvFuTy0ilxOz7L-kyVZy7AuOGe_-KeQomaLdBDVO2E6LkmvKwV6_xDtiT9buuSm0DYUGpIBzgs2G=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzQpxHffEX1rh9yL8QTS7Ft-DWhsy06F5IFRiE-XFMcb7PFBUmzrUJnOf9lRbG5UIZNNg7sSdVLRaHSOXT4rP_cEnxLpAf-7gHb14LQu6JZZN9O8OkPEqayHyrsGL9VxUEiDjyV6A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNNT_Nxj0ebxsNisEvC1jIoyW1nvGWx3Rc9O6rR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxn4c3v8cemTHAMQYYKp4DWtoJ045snkE7n_HLz9KyXJQ6FNj7OIPMsDp_93IO8-zBbStMbwv9DDSrBHILJHrri7Cr_92oIxPs2m7X4Yvt_4ccBQz2mpdPCG2NFg8oNpJ6WYP68rA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxyxZN6kcUUyeCULQ-JI0GWaE34zm0XeD8-z-_8GunxUzOQepT10X9Qk2pGhBdlJop074ReZTYTyLN0NgGPWBOKl5DmM_ZCmXVrGBYYw7eJ6DtZZnzeHIe9Ow95eM16aB_8PHmREQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNoocbu4jZXRAFC9JAaYxp6HJMwGkkS8E_VAysL=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "rachel",
+      "rating": 1,
+      "time": "a week ago",
+      "text": "⭐ 1 sao – Trải nghiệm cực kỳ tệ, đặc biệt với dịch vụ ráy tai Trung Hoa.\n\nMình viết đánh giá này để cảnh báo những khách khác về trải nghiệm của mình. Dưới đây mình có đính kèm lịch sử sử dụng dịch vụ và phiếu khám xét nghiệm của mình làm bằng chứng.\n\nMình đến spa vào ngày 31/10 để gội đầu và ráy tai Trung Hoa. Mặc dù mình đã nhiều lần dặn kỹ thuật viên chỉ làm nhẹ và không đưa sâu, bạn ấy vẫn cố đưa dụng cụ rất sâu để lấy ráy dù mình đã bảo đau nhiều lần.\n\nTrước đó thì mình nghe vẫn bình thường, nhưng sau khi làm xong, mình bắt đầu bị ù tai và nghe kém. Khi đi khám sau đó 5 ngày, bác sĩ chẩn đoán mình bị viêm tai và nấm tai, khẳng định tình trạng này mới hình thành (vì nếu trước đó mình đã bị rồi thì bạn kĩ thuật kiên cầm đèn soi vào tai mình sẽ thấy ngay). Bác sĩ nói chỉ có 1 nguyên nhân duy nhất là dụng cụ không được vệ sinh hoặc thao tác quá mạnh gây tổn thương ống tai.\n\nBan đầu mình chẳng định đánh giá 1 sao làm gì đâu, mình liên hệ spa để trao đổi thiện chí và không hề yêu cầu bồi thường. Mình chỉ muốn nhận được lời xin lỗi đàng hoàng, và nhắc spa xem lại quy trình vệ sinh. Nhưng phản ứng đầu tiên của spa là chối đây đẩy, bảo mình đến từ trước đó mấy tháng rồi, trong khi bill chuyển khoản rành rành ra :))))? Xin lỗi hời hợt và không hề có thái độ nhận lỗi, xong cuối cùng thì seen tình nhắn mình luôn, làm ăn trơ trẽn thật.\n\nDịch vụ không an toàn, chăm sóc khách hàng vô cùng tệ!\n\nAi có đến đây ráy tai thì mọi người cân nhắc, mình không khuyến khích sử dụng dịch vụ ráy tai tại đây."
+    },
+    {
+      "author": "Laura Maria",
+      "rating": 4,
+      "time": "2 weeks ago",
+      "text": "Englisch wird nicht wirklich gesprochen, aber Google translate hilft weiter!\n\nHairwash mit Massage war herrlich!"
+    },
+    {
+      "author": "Vy Ngoc",
+      "rating": 1,
+      "time": "4 weeks ago",
+      "text": "Ở đây rất dơ, không vệ sinh. Tôi bị nấm cả 2 tai sau khi sử dụng dịch vụ ráy tai lông vũ ở đây. Mọi người hãy bảo vệ sức khoẻ của bản thân, đừng để giống tôi."
+    },
+    {
+      "author": "vishal shah",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I had gotten a foot massage. The price was very good but the massage itself stood out. The lady who had provided the service is a excellent masseuse.  It qas very relaxing and the atmosphere in the building is very serene.  Would highly recommend this spa as the price  is cheap and the service overall is exceptional"
+    },
+    {
+      "author": "Nguyen Thao",
+      "rating": 3,
+      "time": "a month ago",
+      "text": "Nhân viên nhiệt tình nhưng tay nghề thì bình thường hoặc hơi yếu so với mức giá đó"
+    },
+    {
+      "author": "Lâm",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Gội đầu massage đã nha . 10điểm"
+    },
+    {
+      "author": "Oof",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "If I could give more than 5 stars I would, without hesitation.\n\nFrom the moment my partner and I walked in (no appointment) we were greeted and cared for immediately. The staff really try their best to accommodate your every need, will most definitely will come back again!\n\nEar cleaning/massage 10/10\nFoot Massage 10/10.\nStaff 10/10"
+    },
+    {
+      "author": "Ling L",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "A hidden gem in HCMC!\nWe stumbled upon this spa by chance and what a fantastic find! Seven of us did the head spa and foot soak—it was an incredibly relaxing experience and truly great value for money. The atmosphere is calm and inviting, and the service was warm and attentive.\n\nDespite not having a reservation on a Sunday, the staff went out of their way to accommodate all of us. There was a bit of a language barrier, but it didn’t stop the team from making sure we were well taken care of. Highly recommended if you’re looking for a peaceful, rejuvenating treat in the city!"
+    },
+    {
+      "author": "Sơn Tùng Dương",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "In the heart of bustling Saigon, sometimes we just wish to find a small peaceful corner to relax our souls and pamper our bodies after long tiring days. And luckily, I found that wonderful resting place at Nang May Spa - a true oasis of relaxation located right in the Turtle Lake area, District 3.\nA Peaceful Space, Awakening All Senses\nFrom the first steps into Nang May, all the noise and dust of the city seem to disappear. Instead, there is a delicately designed, cozy space with soothing colors, dotted with green trees and the faint scent of essential oils. The melodious, gentle music further enhances the feeling of relaxation and comfort. Every little corner of the spa is meticulously cared for, from the reception area with lovely tables and chairs to the private, clean treatment room, bringing a feeling of being respected and cherished.\nExperience the Ultimate Service: \"Floating Clouds\" Package\nFollowing the recommendation of many loyal customers, I decided to experience the \"Floating Clouds\" service package - one of the spa's signature treatments. And indeed, the name says it all. During the 85 minutes, I felt like I was truly \"in the clouds\".\nThe treatment begins with a hair wash combined with a deep massage. The technicians here truly have \"golden hands\". Each head, neck, shoulder, and nape massage is very skillful and decisive but extremely soft and flexible. The pressure from the fingers seems to erase all the stress and fatigue that has accumulated over time. In particular, the spa uses natural herbal products with pleasant scents, not only helping to clean the hair and scalp but also bringing a feeling of absolute relaxation.\n\nNot only that, the treatment also includes hand, foot massage and facial mask, helping the body to be cared for comprehensively.\nDedicated and Professional Staff\nA huge plus point of Nang May is the staff. From the warm receptionist to the technicians who directly perform the treatment, all exude professionalism, dedication and thoughtfulness. They always gently ask about the customer's feelings to adjust the massage force accordingly, ensuring the most comfortable experience.\n\nConclusion\nLeaving Nang May Spa, I feel my body is light, my spirit is refreshed and full of energy. This is not simply a place for beauty, but also a space for healing, to regenerate energy from deep within. If you are looking for a reputable, quality spa address in Ho Chi Minh City to reward yourself with precious moments of relaxation, Nang May Spa is definitely an option not to be missed.\n\nContact information:\n* Address: No. 1 Cong Truong Quoc Te, Vo Thi Sau Ward, District 3, Ho Chi Minh City (Right at Turtle Lake)"
+    },
+    {
+      "author": "Tùng Lê",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Service ok"
+    }
+  ]
+}

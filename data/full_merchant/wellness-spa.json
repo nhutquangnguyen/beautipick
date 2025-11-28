@@ -1,0 +1,100 @@
+{
+  "url": "https://www.google.com/maps/place/Wellness+Spa+2/data=!4m7!3m6!1s0x31752fafdb9724cb:0xed770396edd303e1!8m2!3d10.7793143!4d106.7047323!16s%2Fg%2F11k52pyrjx!19sChIJyySX268vdTER4QPT7ZYDd-0?authuser=0&hl=en&rclk=1",
+  "name": "Wellness Spa 2",
+  "address": "8a Thái Văn Lung, Bến Nghé, Quận 1, Thành phố Hồ Chí Minh 008428, Vietnam",
+  "rating": 4.1,
+  "total_reviews": 82,
+  "phone": "+84 909 304 419",
+  "website": null,
+  "category": "Massage spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7793143,
+    "longitude": 106.7047323
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyEG9JIhNvP5mJlAYtuwfLLDP68qhVVrmZzPStlG8tbfKFiadPPgnlwmwdAqDRuBlXiBgsad2N-Eji3R8-kz1OcQxim50BoifE2jZHbuzNbtma7XZyUd5owTu-DdjJLgn4IzCMu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw-T2Hzd84tn_OT3f3KpbSzm-9IXSduq7lRTRpGR74gPHDoK87-UhAX8imVwxtpf9cecODdAnuqOqFKaiAGvpWknP6Bmm9-MyknvvawGvW0w0G4h3FPDMS8FkeDX2J7db_UAhIIGy6Oz3DB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5RxBRP_EpkzXLRCbcqVGe84loB1_szfqTTc4BzvFx-FoQwkEnnE5hE0mZZm83DPui9DSaa8BkXYN_3m_AfRvonMsPPwj-wzFoiJlTz1TkYAls80QR9d_p7oOWpDxVkcAVpIU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIx8BkLQVPsTBURacJ-cnN_0aLzqvE5HJQ5yIJO-1_DpU0BTHWdlXFm_X6CveM08aiajziel0mso6J097LYk9IcL1k5cN1IsoItUomYIIYRFQVNqGp4NJYDeYl_iSrt10uMMAlrA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYWcUkGQS8RvzvZYVzqlPTB8cSBr0FfmeF8OOVly22uMrKLEU4MUwairmL9VZ7e_i7Jk2LnNB47UlaybzbrOfXF_6AXT18j-oqxpyZof8_wVLXd0KYWQqjQ3dbHK4EVdo8SafnUWjwpb-0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzbta3pdMQvOhyE_bjTcv8eYb_t7L0ZHtOKIFAQ5ReEgyhWt1_OEN0j18Pqk1k7ypyFYXTwio230sb7JVcjxDg4QjYDzvx_lbPJrLyYzVjB0NF33_5SrjNFFOwhA28Kj3hI94XGLJlLUAo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyTmyF2H0NPEUdA0w-m48O3gczqyk1m7ltlHmZlGpzAKH5EFgSs3EmQO9_na_o6IlLSRJrVHaqvxpL_ZVVVYv26IIk9a4O0JIdgoRFKEPFO4Ww_yIYhfeTBRMtND0v1CjSd47zU_gIP6HsW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzwAFUNunqyFIxqBYp63GBrCxoyktw-Vjx1ARUb2WU-7O0BhhNwFI0DkQr0D_AsFVtJBlYREtcBkPqAg7ONrRjvfFArrA0_PBbWZYX1cJFp3_qJ39QkEJ2AaGmlilmY7haYRmLcw4i14yg1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzykMfzLO9GNg-9WkDeFFYDpW0RRP9lQ2fzE4v7bqdKjS_k6MiKhKe-LKsG48g0jcJgIpio95dJwMLiizkQTguI3Vy7YUCW2lvf4oSpJLHE2h0bQYvgJhlOpxefnrkWL1T12G6t9XQY3Z0F=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxmj4dKr1a6jOlOzk0jPlm3Gu1SvpxsGCJB6ORPKA_Ivhqlv5bWffgrgqEhz-8TOQViOFS7Hkm1ZN8JSw0CUAMeREC9Qmoe87MOLYDfDEeNptUQAtOGUNCK6M3EchvR4nHK9Xg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzZ7Skn2NQltMFC2xHtHQL2vXH2PQMEa4NxS-4dlKV1_b9b7aUqnO4eOHGioBq-caYUzYruaSH8pXmp_Yr1Z2y06mCV-dMEtxZzJk4zjPNnWipLmjyYKZ6e-pdVxHMl73n1xWccTpSxHvJ_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyB6vajZgel2uG2oGSV6p9teEg1hDHArk0KiZgI4_5dvxzJfRy1BbojZrKwaxzhpnEVdNYe4LiaxBXuvz3gp2YNr7-SOYDf8BSlnCyMUneN1IAs07AuoJ_IPjWVOygG0TynD1zsG62YvNuY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxvQ0_iwiukr2QwT9OEqJYrfXkCH0c2o_CRNvZWvlom9G13CBFZthyDrqkhPZ3e6LTQOCBEehkgTeV9tP_bSX_I4GYG1lGrceahyy3IpUiYTN70jZzwEdJgGnY5nyF9IhPgDZnViyUpp-_R=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyISdh2vOPjD0JPgQx9fsmMfc3axrfYDOzUtX2eybN7wG64T5RAZ1xVF9JMj8apysXATBcIS3UW6JZEyUhMObLPTogd6rRVGAiSZnxD0jjuVFsmpOYCKQgWJV6THfP2BOm31GVd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzLzRxWrIbjWECOG6_gPlJe-cF3qRdKocmQssspaIGesbzKU0IciFcF9elX2IYRvL8RU5-7XzOIUOq7BfbLXLTlhUWRTLlaWnPJx2Uli1EdefJnHbBs8j74XBHRsO22rF4e9Zuf5HZC6C_B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5oobbnHc9TmiCEyESjDSr6XOXpLxjmFlIgnw1K9ak_-hCBeEX2nsjA8jGOEmDr52nzZSc00sKUyxdcGje7BTjwWVsSPjFh5cQvzX9Lq6nffJce6FjO7UhNM-ovcqnxikQRoAC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2irePjMfgwuvW5lbqNjoFYnTS7MnfUrZxQMJml-NeRALIuvsmpmnV6zseybXjb9UdQlSxb9YKZU6u6krrZD5Ql6EzXpJufrNrcnKZ_36ObQWlSSSL4-BhL7ek1-wdOjKTDg__fg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyzd7RQQGE69MBVO-7hrWTuWcoH0Dbttn5bePuw_pX8Hr4TL-KPqq0twZg0Yd6Ifc9UjRjB6Ywpt3MPsn8tOCtyPxFIgh2LNEL2sBbdOfTQWdBsQSCAXkiWWyjUQGd_Rg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwzL_KxY2Nq0533CEyYmGw-o_6qPQMmMzg29V918xG6e_3G9EYY7q3kU-0xeoqF9MHdXxyyJUAMwUfPH6WxjYj6FGx3W5ahONt6XXnnshjHkDLRxIO-NQa2GNmh-v1rICO0THCAdg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxw2Ope3tMhhWshL43zpNj58RxFe4ny-neHGW3l4toFQGVfCZJ0ET-Ku7dju7sR96t_JsqcCbpVFULJEULoDcppj2i2Al6Ku1ZA9cD0BoduQw8QKHjwGuJqusSJg3CAhuQStDDq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyzYzZ9IH5jl_I03LDZApZAMJ3N8A5Ela3QsD_22zXCLWYjpKaC1nsdghFNYOawXVeUEpSRDck7wEY1S4gk3GvkOfb9t77ks673Cg-zNlOMm_QJp4mr-pdZwEFM7P6olFO3lH2r=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwcdTwh6X2sZK12CWuokwpAC1ZkhB_5ifqTz7KkhC6N3vbZ8ZKCgWZCLPijdpd6WIQC36dR_WDDTtrQPTO3LKwaQsHBFsDoRs9ovsmbyJCr3IHMHIpx_7n8_nPYet-ISP7mnfZdqpLdnDON=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyeB899L_h7riECkAEMmgf52mcb8M6ocCGSfHAEBYD6cH8plWS00Xli0DH0lSbayIxdEL0THDuOTqU9OGp82ECjQbceZFDMsXGCX2MaOfXAdAbqMkEdwahlDgNhDbvyI9S5J2nEo8dfot8=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "林小雙",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "Ha Dao",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Spa làm rất tốt sẽ quay lại lần sau"
+    },
+    {
+      "author": "Haolong Wang",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Good service and good price!"
+    },
+    {
+      "author": "Hạnh Nhi Nguyễn",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I didn’t expect much when I came in, ‘cause it was just a random place I found on the street. But after the session I was really surprised by how good the therapist was. Number 41, name Thu, did a great job and made me wanna come back again.\nThe price is very reasonable. I don’t really care about how fancy the place is or how they serve snacks the skill is what matters the most.\nThey are also quite thoughtful, offering cold tea when you just came from the hot weather outside, and hot tea after massage.\nOverall I’m happy with the experience. 8.5/10."
+    },
+    {
+      "author": "최창균",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "가격이 저렴하구 구성이 좋아요! 남성직원들이 있어서 압력도 좋구 깔끔하고 쾌적하고 너무 편안합니다ㅎㅎㅎ 근처 오시면 적극추천이에요!"
+    },
+    {
+      "author": "胡志明顶级资源飞机号 KYDD188",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "Tấn Sĩ Nguyễn",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Tiếp viên nhiệt tình, thân thiện, cởi mở, dịch vụ tốt, thoải mái. Nhất định sẽ quay lại thường xuyên ☺️"
+    },
+    {
+      "author": "Carolina Fernández Dominé",
+      "rating": 2,
+      "time": "Edited 2 months ago",
+      "text": "reat pedicure experience with therapist 15!\nThey charge 30k if you pay by card and it is only written close to the cashier. I suggested adding that closer to the price list/door\n\nUnfortunately after 24h the varnish started fairing way"
+    },
+    {
+      "author": "鼻毛のびる",
+      "rating": 4,
+      "time": "2 months ago",
+      "text": "良心的で良いマッサージですよ"
+    },
+    {
+      "author": "Super USER",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "If a Malaysian sees this, I went here and they know how to speak Chinese! It’s my first time to spa"
+    }
+  ]
+}

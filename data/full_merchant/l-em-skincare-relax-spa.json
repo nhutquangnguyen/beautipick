@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/L%C3%A0+Em+-+Skincare+%26+Relax+Spa/data=!4m7!3m6!1s0x31752f000c79f0af:0x50fb55253cbac6b5!8m2!3d10.7832751!4d106.6830286!16s%2Fg%2F11lcphv261!19sChIJr_B5DAAvdTERtca6PCVV-1A?authuser=0&hl=en&rclk=1",
+  "name": "Là Em - Skincare & Relax Spa",
+  "address": "Đ. Kỳ Đồng, Phường 9, Quận 3, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 62,
+  "phone": "+84 908 972 948",
+  "website": null,
+  "category": "Spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7832751,
+    "longitude": 106.6830286
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxNK1NHC1zfX6bebbNAd6X73YPpZxCAgNvVMSzTB2LSUTFiUH2MFqAwTFbsBLAYasDq33P53Lmm1XSNfxH3vdHhgCc6nvucWXX2RASPcvRnk8C_WMsAjBCZR3jP5lcz6GcO7r2nA69nA9KI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzqZyCxS-iPi619Nu7vBMEH6EQ5WrHsQBV1hGe_SXXe76N68-U4croYdim8fMhrrBI6ZWgeQEGeHtzvIDlf7nmkJGenvugT3yGbE373IiT1qYC8IZJbgZppvdhJnoo7JFeq2YjKRA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyvwvCns5SIQrM32DdBeMXRUUdYDd9w-bOepcBVV_lx0v2QeNi63MGvvjkdCPHsE5AL8xTZ1nPPqJxSBNPXdJXl0ugKl_47ZCIvDu9hPvTP2_vpY2iIyculOwjvo09H-2SzRVZy8A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSygj-VrUFY7rdLJAHkLmE002iXCtrL1XIjbxyd_3QNs5MZEEM0LPiCbzB17-V15od7c6pEYbZEt4LKm8k9w7dmOto4zHOoivkHB9pIaHL3rkwPZ2A0kB-HqbKkj7KfAgp8-Uk5d=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz52FG74F25NGGNH9DOrXyShhnxtGtF3NZEM74ZNbBtoIcK6TvU-htqgLZNxu-b8fNAHdtCf2WpcwfBsKgqqW8x3jdmcwysZ_JuehsDM9VusmyDG_VvE2m_q40aKDRPO-9O0Pq8CJzDQOg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz2lxMMtKs1iKPse0__29NInnI1za9NjUHN50fQRi9_zbTyLEI7MLcCFn6AsBDfTZ19FnWgbZUmqzPBEhOyEw-97iJSVt8oT7JrrShb5xPk9f4rm_RAWwk-fQaAGU3EUZceKR4ufg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx_b8o1-hEsFNyFtY0rjALo0XFHPAYnbtqh2uQtEfaW4yQVNWK6uXZwYi1Zt33jrHvEw6IkGXV-XgoV9SI6Fkuyy-_0HH1FLsDNkpQ_Vu-x1ymo32_KQJ8iOY1LW8CunKKjYJjW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw4UB9g-7k3nUNafB_u8QFLLNjLfLTNlO3axD9S7IoHb0pTRpO4J8mh60syQ7cnv1Xns04V_2OLBxeq72ALCnTTdFul6CRZIkKPRkdwmzJOsMWWtuYCpmuDR8iSPl-mTQ0hQcI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzbmkmsD0eXWRAHLWTkcHcTXRzYkx5d_DXBK8jj5-DWK2TgJ6PAdbYqjQ3nRCifw58LBXv9xMDVjpkmFV9-drK0ojIqDJG7EILGtS2JCOSOgc53NGbSkpg6dhRHBzJnBTlXAxpg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx4A1X4Ea0sIGpTfpMEGUgIIWgu1bYxXKTSviz1_tNwEhk0gqowD3NHAvxKrGL0nfKTsewa9Jw6Izychs7jo-YTjvXVOUEbiM0lmZxqRW8kzRVOaiwQu0V-jjkzjJOgaCEIvyCi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwy1yyIDCOY0kXPZR3zjAGsUyHhOiNjh_GUb4j1pT9YCAbLnQQ0EuVfca8_GWX9ShINcpWADBtJ5PsdxIQraUltbP50mstoCXngCPIjTiStjweRqbO6mXKlvZUoFYVG4rOx8G8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmZA7gwWXPOuGuG47lG4Y8YARLTQplb1d1mjvTGku8QH695Q1Pi_ibH1q_R2IaIcoUNsCAc8SdkleoxSZgss9cYCESl-VjemF0Y-OsXg6Sxg7Wb1h1T4SWfz9EW0t5NQRROMPf4g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzTk21lUEwEvYImRiDJ_DFm_z7Hdw0yJO6w8qNkX7EHg8AhRqc942_t5o2JdTR22EvOBOz8a4yNZm74A_CXLciGTOPUGrsl8kBgIzY4idYLPJS0tcyLkJRYr8sUTh1K-8DoqmI7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyiS53hfGWR5rwrAI36ZypK6Uuzu_jsIGaZLB9xQjHsuvrfTJz2jhIjFYqCHD7C1BICLqyxQmHSeX1gydV-3Mb2QcfYOfmz82h8IH_xIUR7ZC5Fk2HOviyiaMW-lDcPJooppc4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzeNgBvtqj_p5o4DhwAelJsnmsuqPdxe6ane4cio2Q5OnUQZfRVmE_2j2J9q1ZUupvgi0Xs4NFNSJanH3S1fmnglHU8_hjiADtL9xgjUZJEIIyDjaKpof7_pZFqmbVPyRP1r2M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwyUToDjc0U1GmtF_GGbGeQyF8DBOIYHV8uuJ4RZS9arMCPNB8FMMwZatv4vimOr8Hx1sMalyY2iSaTd0Fevt5GpbTfDlNjCcO_b36fSsqJVQpXScHwBjA6BctM4kO3hTJN8wwQiQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyUQkSNpLKpRnUbTIY9WFRJ5kvwJG0t498sev5AjzTlchrvlqYpt9ekYQFzSNoWcwNvPjXSX-OOO0hUabb7oUdNvot0Igk7kxPK-ealyLV8GzmI50MFaS2_2UrORQZ1oON9JXsg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyoGdEVARu7LOYk2kSGylrDewsWfank5YT747rlafrwPh69YoK_4TSeVe9W1y5OuXg2XYilA-DAwWrgwDOqCI4_1FwAlXdIqEe1QQh2NfEczmujZk9C_c4nPecdKdYWzWp9qQJ5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwgIHQLOMc3fC6idaXuiqRGha7YbeYdt7ggA9oC1KaKHtwMRivF2pq8pIt4QSxCY262uJj3CkVNxh-Pk7kxyN_h7aQW9Pk9798ZjC_we4P39IC78hEMChOdgFKn3Dc1gLIhgbo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzi0EFyWaKNoe7CvOp8MvUIuNk7hd4sJ9C1XznKpPcTMupztG9DhS5GZxKMMoA6aJaxxYW9zzzN1xjYn-5DotfRj7W_HD4n5gGhgFJ_vdkOY3tA_e030MsgH4F1v_f09tZDG0WOIQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwrCSDikSl101dsT6soazNNJnaUS2ic_HCcaj_sWNZfKCD3oyiRMQzzXYN-8e73gJWDEnUVWeb53Z3gDC342zigyMxC5roL0K_YhIzsDyJfCPIbxDFydb3_v8fRYNe3Wa0HX3-GvA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx69Y4Z_h_MA5hMybkh-L88lSZbJ0qi9gpjkvvgv1MmfnMhge0VJqe2KqBgooePaf6a9-zUXhNzvXj2j5gRndvvJ8WNY13L4s8VJaKwT1RAy5m5zIHrmHJIucmkxW_vymfpAU0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwIuMFV_ABYiKjAqQ59-s64YScNWqgJoAza6wMBomLRk4C0VkgaWeFoPugrrctA_dLuivuWdWseZvKAtbf7xpXPzX3lrfaJAIjXue-YP4aH6Ww276MoXyyzlEtl-rT2S_pf3KUW6w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwpq1T_A8NscffYbY0ySrA_VnXvem0n6iqgCmHik-mkP17ZsB-oU0q0A721XAAvV_b3ilhVuJGVD7Glr-pNV55euNdPToRIi3_SEVm5xbayDW7tGfsoVAuj-QW4WE5B9XynwICq7g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxpmz-EmHNBP1wxU3FKmX2dHg4QNxotT6i7t8SboXV4n3Q10yQubRLg4S2lrNAe1IejtJNfMwqJKHsbYjFoWBHWBKKcqWMwmEbvT8ZpBhdLlx71ENtZyfbyKqXtqJlXj7uTmjw_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVNVeHbv7PDTysEjSgpxT1PJM3uvusRFqDlLWWPXoAUbVPN9PNqyHLyB8cYo2R6f8veNC5y6R_1uIkLzt4nhs0qDl_4OYhkME4ukETFVvtr270LIQHlqn5L8s6R240cC3QdV03dA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyNymEdIiggD43jp8lvhdeIbtO9UapQVZGywpNOdCr4U52OPwX_DWOX26dHFprwO8gxbXOarV5W8qGrlazCH6j_MUJcOfHRSX_PMcGiKbpNGIy2Ol5Yi2jg4XKDbP_Q8CbVcG8s1A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzGKVsrW0oB_8BadoymL1WC9GVaJbxIWDHT5iU3QAPgEEvNB2aBN6dD7DW48Va0EIypDTP92W5fYqDhEO_Iy_sRpw7Yv_KPKYT3OmazXX0uoKo_QwTjN-e5GWDj0_UM_0V7z5gx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw92Nil6wUk8jMmrs0wDDCtIZbhXxc67pfEKYmWRc5c6AajXmU50gBF-pg20uZSjH6-V_1Gr8ajX_mSOirHqYBuov5_Uc5XHwPF90-pZ0XOdLXNaiA4WX8bep68s0bkQVxh7YX_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwHrRnNlCCUNo4M0hShodZmucMTsfArXKAGEpCOtCExZfrB7ZbTPCvN3cOu3O-pz3xmDD6D6777Zsbxix4ODOCGyPWsDkSIMdRqXfF-CPAjys81lF0waY27fR8fd31AftG4Zlmy4Q8HlW1A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwThvNLoP2GXZrVwoiuRFkedRnFOkfs1i-JTWWew5OdwI744JkhIgFg-ZLtgSIgv1FbQGRFcHytOkQZP1LxLtHaPpRa6IUigUgTAHQVVdoIhxV4l7Sgny8ZAAgYnCn2Dxkp0WgX3w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSziBmOR-DV6PMZmyXaVBMoXRY1pwlcEmPznyst_JBjHTC6DNUVHP54NlEiWj0yjdTjSEzOYhGjgnr3XBXlwAQIISt-2Nq-T68hKqqYpb8ZaNOo543aSgDOiP17PqRMGXSJvUiy7Ng=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyq75skJMgeyrFJtp2PaPsqYQiZCbbWqTh2-kJCcSDga4pe__lpshuRjTkSLpCJKoZpAZ8iufBhMIcStaGzo2aHlSzYQp16oW0129TcUvXH74gkTFgQR03eSj-NFn9f4Kz9iixS01AwDkeB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz1Z_JJ_WaNWaczsLnFG_iff-m8FdYzJZE5IsYNlI2LlnJ7JF-x3ZhKpAGzeduqK-InvMqmIBolS23V0xArgB15HmVCpRFTTpve4R8Mx63rFHGDfHkakDMR4ApvvU5EpypSvzK1gw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyWU4tAqSdNrGBSBqUG6NLhP3m7iYJwv5YBPkvtHT_UOF3WzSFpbzDqxQycTNj1JVy0GEu6MtkFm3UBkH3L_LfFIZevj-XJdXdEGc45NOQMpOVm-UTyEfv7i_1zcDNGTbCV8pas=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx74uytBJ0JlZAI5Pngzax8j-FDfz4d5knvprG-c6Wm72eUSA76HzAPA35rKEKMOFW8rLK8gqQ83-1rUH6S5hDCCuWmEhxRgN6WV7z_BWoPewy-X8_fQSQlJEhYF7Iq8gkAFPNrLW3tGPw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwoKk-7Wz0V3VSX2D8Qt9LLWFE7cfC8MYdh6T5mE7IQF5oAUexrjCOTQrljp1dSKHyNI0KkP-Ag6mftcXy0x5Y3RTgGnumE83gjsWOgyNouOiSdjhf_vqMcnbvkvFfgyff3IZuPEg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy29yJsgrckhE6fw0iGdsGovO0fC3G8uwiMJbdbUigpz4IREVK2DDRxatSdtCserWckYqlgh42636d8XPuMN8b-iGgFESxaNsjPu8nDVNCL2jHtjJO4IgMH-TYvq7pJ3crCZR4MJg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzh47UVeyloxImF2KULC9TYJ0otgafgQn9neG4volI-qM74jOPVqeB4C210hZ6ljrIBvCXTDWJsmaYEXGDMDxfV8Ul57DoMv80HHPQZsKAHoCOat9abHu-IjGTnrI8bhuXoNm8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyzuLaV0Zh63MCazYCZrvPBjWtAn-PX778U1OH5kEGjaiEvdk9XZyfI-jO074KNF8P-Sff9lMwlCI1kLiGB6BFWG55UbwrfAGtL4qrDZoeXx7GHKOFu1JRJ5hPCowcm9l_nj9g8=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "민니",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Mình biết spa ở trên fb spa nhỏ xinh nhân viên thân thiện nhiệt tình lần đầu đến các chị niềm nở giá cả ok lắm phù hợp sinh viên các chị vp lần tới quay lại ạ ❤️"
+    },
+    {
+      "author": "Ngoc Thanh Thanh",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Spa chill lắm, yên tĩnh, sau 1 lần peel, da tôi bớt mụn và thâm, sáng da nữa\nTrải nghiệm peel của tôi tại đây rất ổn. Và tôi sẽ quay lại."
+    },
+    {
+      "author": "Tuyền Lâm",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Spa nhỏ xinh,mình làm dịch vụ  Glow skin,được các bạn KTV lấy nhân mụn tay,không đau nhẹ hơn những nơi khác mình từng làm!Sẽ ghé thường xuyên !!!!!"
+    },
+    {
+      "author": "Trường Anh Đỗ Nguyễn",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Là Em làm việc rất tận tâm chu đáo và thấu hiểu mình cần gì. Mình rất thích bộ dầu gội ngăn rụng tóc đã mua ở đây ❤️❤️❤️"
+    },
+    {
+      "author": "Minh Thư",
+      "rating": 5,
+      "time": "Edited 5 months ago",
+      "text": "không gian thư giãn, nhân viên nhiệt tình chu đáo, có bé mèo siêu quấn khách luônnnn 🫰🏻 …"
+    },
+    {
+      "author": "Trang Pham",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "I had such a great experience at Là Em Spa. The owner and staff are not only super sweet, but also really knowledgeable about what they do. They took the time to explain everything and made sure I was comfortable the whole time. The vibe is peaceful and welcoming, and you can tell they truly care about their clients. I left feeling relaxed, refreshed, and in good hands. Definitely coming back!"
+    },
+    {
+      "author": "Thảo Nguyễn (vt)",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Dịch vụ và chị chủ tư vấn tận tình và siêu dễ thuongg🩷🩷 rcm cho moi nguoi nho …"
+    },
+    {
+      "author": "Tara O Connor",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "I got a facial and hair care and the therapist was so thorough and professional. It was a lovely experience. Would definitely recommend. The price was very reasonable too!"
+    },
+    {
+      "author": "Mike Lưu",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Không gian nhỏ xinh mát mẻ thơm tho, nhân viên nhiệt tình chuyên nghiệp, dịch vụ tốt, đến rồi ko muốn về , giá mềm vừa túi tiền, xứng đáng để trải nghiệm và thư giãn , 10 điểm 🥰🥰 …"
+    },
+    {
+      "author": "Vy Dinh",
+      "rating": 5,
+      "time": "9 months ago",
+      "text": "Friendly staff, good service, reasonable price."
+    }
+  ]
+}

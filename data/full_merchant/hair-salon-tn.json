@@ -1,0 +1,91 @@
+{
+  "url": "https://www.google.com/maps/place/HAIR+SALON+T%C3%82N/data=!4m7!3m6!1s0x31752f6057f1ab59:0x1b6ee3d279c4192c!8m2!3d10.7633831!4d106.7042935!16s%2Fg%2F11ffm7q8g7!19sChIJWavxV2AvdTERLBnEedLjbhs?authuser=0&hl=en&rclk=1",
+  "name": "HAIR SALON TÂN",
+  "address": "Hẻm 103 Hoàng Diệu, Phường 12, Quận 4, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 4.3,
+  "total_reviews": 35,
+  "phone": "+84 909 097 076",
+  "website": null,
+  "category": "Hair salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7633831,
+    "longitude": 106.7042935
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipObI6uaTTYmQwYuJie9PpdkUwySBbYccHpCwLkK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwy5Uq3kwA3XH9xxn_nIaWTajzWoZeoWnH94m0wLsNiO8WZgSAnmpNQYKKSjEU_PGuvVqqkxxglPjsD7Mr-otc48wkJSIzGi2KNfC0xuJQKs1LeiUhak5xScYpyqBlcbs7j3bHtCD453gY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy1h50YnanLA6SmNgfRrrIRrrj7QlMUpiZzoTSJSfj_yASJPf0VZOx3d_Dr0jjnIOPB6f6-8fMI599RAPbvQDTdAQQHniY6RlEjRnH_eFadijE3L_HryGi7yJQaxEaNQQKlBe9m=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwhUo39oSrVRMzfYjBBFGyA9JQOtGLKLqVMhJY_UXAlanncWTgRXM7Yrt0BXe-dMfwhFfc_RJw3sVsWL49I3h8vnjbohsWIStM5AjkqeFsPYrUWdv-nmNfAXvONPt5fEp6Jfbuk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzfVU9CtKn0cqL7qeT5ZM_ejuo9XOnpS0J9RJDCCRh9-n8l6Ei2lWalIM4mOzh0e-DgxmUR1knwhwcay9AU6cpWLKluvjXqY3q1njvD4e-qJI4GFtVvgEG0is2oyDQ19gPK_ulB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzRm21Ta78UAFelQnS_s_9UpD7k0aatyqRYr9FPO24wso6rFZ8zfkxIY1AGHNLUNdEDgrG1Ah4NuHho82o01ZHoG42D1VqtNerAytq334uYvbBCURQgKsRf7IVMP0SCW-S8wJ69iw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyanakWoC8lZ2xiQWgWbA9oXsITwSVQapwTLu6C4S2xmtjGKA0gdsOPBa2b_XCIYnpEsJ06YxwOp4r64i-mktga4Mxlp56S0Se9Viklwt0Q_ei0QVEuaufnvVv-J2LQdhBi5H2Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyeCXpl9VtTNFeUHykhkxLWCGV0F03F3WmvywLBK96o0sNegBeRZavVGfGHMxjt6k5eHwPtVOXi0pc8IGhXD4RQiiZbFtK8-WPLE2Mzu5InoZGWPSC4VunWiyNYrPP4qprN9aF04Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwG-1a-us3VzdcQRuxwSOpVFWo26BNQaFoWouc0QZE4HBNShA7nGuZRe-s6djmXESyXfWlYtDepd6DG_eJCok4Ii7wemIl9GeVecASoq2YKkQYawEmJ502fvHuI8m1HXNuFJEi4MA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyh5m5KDsVQGZAuOtMludMbYeTBiJ4wFVgMMQzDsN0fE9b8A1JTIewLNA-SLYIQQvhHc0fm0Yo_-tqiEGcX6R7pbSvfO0OOUQ-R0d0rDDa5BXtZs8jsUXzUPjAWZ0DNfk4IJziA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMHbOwuA9g6oVc9uHojy71g-ChItAxi3K0pDYL0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMoeLTEuAn57eF0Cpw6ahhT20hxIHBD48eB0Cdx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy0imgzYDq6AxgOcZUg7PqiFfBPOX6ZYuotUJKfswKYoIV7WoOoC590pM9c80vJSkuc1y6k2-gHHxfTCRpRQlWK3kmpadjKkl7KHo2wKYwr4DnVxZqXnjo81B1a7Ge6bADVO4u_j-FsGlhU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxf4aX3MmU1cb5-uNLrBDVj9kdylKnnDJvB2trUpkqZLIvx8eVBmEo9KHJYW1t4IqnIzVuRbKQw9imkRDCbC21ylON4o7wkHHTZFdU4COXTXVKEndn7qBQzWJuimQa2U6uc3GQy=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Bang Liên",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Good OK đẹp, hài lòng!"
+    },
+    {
+      "author": "Bo Bi",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Rất hài lòng .!  Very good.!"
+    },
+    {
+      "author": "Nguyễn Thị Yến Nhi",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Tiệm làm tóc đẹp, giá cả rất hợp lý nha"
+    },
+    {
+      "author": "Khanh",
+      "rating": 1,
+      "time": "3 months ago"
+    },
+    {
+      "author": "Thành Lâm",
+      "rating": 1,
+      "time": "5 months ago"
+    },
+    {
+      "author": "William Reid",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Great hair dresser, very friendly and professional. Couldn’t recommend more highly"
+    },
+    {
+      "author": "H Gon",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Very nice service here. I very happy here😗 …"
+    },
+    {
+      "author": "Veronika Hniličková",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Super nice and friendly hairdresser. They accepted my boyfriend for a haircut early in the morning without any prior reservation. The cutting and washing was done fast and the result was very nice and professional. This place has my recommendation."
+    },
+    {
+      "author": "Louis J",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "The owner originally ran a large salon, but moved here due to COVID-19. He works with his younger sister. The owner is friendly, skilled, and speaks decent English, making it a great place for foreigners. I had a cut, color, and shampoo, …"
+    },
+    {
+      "author": "Phoukham Huangvanh",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "So beautiful everyone must come here to do it 100d"
+    }
+  ]
+}

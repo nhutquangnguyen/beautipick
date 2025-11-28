@@ -1,0 +1,80 @@
+{
+  "url": "https://www.google.com/maps/place/C%C3%A2u+L%E1%BA%A1c+B%E1%BB%99+Olympic-+C+Gym+%26+Fitness/data=!4m7!3m6!1s0x31752f0457787211:0x6bd83bcc3784a984!8m2!3d10.7545287!4d106.6843799!16s%2Fg%2F11dxf0tg1p!19sChIJEXJ4VwQvdTERhKmEN8w72Gs?authuser=0&hl=en&rclk=1",
+  "name": "Câu Lạc Bộ Olympic- C Gym & Fitness",
+  "address": "Chung Cư 44, 44 Nguyễn Biểu, Phường 1, Quận 5, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.3,
+  "total_reviews": 35,
+  "phone": "+84 933 965 769",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7545287,
+    "longitude": 106.6843799
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx6DmBZG231wIAw-mbzzNCNwxlBhRTEBeJ3htwlP7nb4MqkrsZLdc1ZT2x34aniP8c2yL0YiY9olGWhYTb_mfOmg3KIsT3RZhethAqP_6RpYpIaUhhvBOoEKjmQOSr3sDJ6DXwt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwnNXycPDF-mRs_2m8c-TYNnN3Yt5jE6kne8hSJVQqInqusrdF2Sa0hIXDkpSZdG-mpjV4ErHcXJevI5hDVywNazqv06_vaUyNuG6p9Omy0ABWVuUd2nD2IZUWoCB9pyau-zOt5lQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVpokZirLNfUqndNY7qVpvlZH0C-bplsvHHqOIJ3X7yAh-xrO1BUCoWC5m0NhHb8Z8NEZuR6EUpsW_CYdowcpVH2rguKqbVWA_l3__ebHr3-kHmjJn621I1y4848yluAjhy_mi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVNMGpJENjFn2WimaQwNuEOw3ySGA-dNWPL5YZsakke_7qncB9el40ZX-PzLWHoo_sCfl_I68SbNJiIzMUylZBHWswrPsSo52FgcmWvDtRmlvL0d79C4YPZqmouNofeYSZnlo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzVLz5-eDkTm6pF6rhLYbylrjlaOYB9CO0vp3_FLmblezJknvR5fUtoAapF7KYPb4gSTwkZsK4Vur_agj7vgY3hH8V_pMTwiI6lZzlHnCUmQY02PqcQDdP0-xye20D9BOfo3nY=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Hạnh Nhiêu",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "In SaiGong Rooftop Bar",
+      "rating": 5,
+      "time": "Edited 11 months ago"
+    },
+    {
+      "author": "Luân Nguyễn Hồ Thế",
+      "rating": 3,
+      "time": "a year ago",
+      "text": "Phòng bình thường nhưng giá rẻ phù hợp sinh viên học sinh"
+    },
+    {
+      "author": "XO Hiếu",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "Nhi Trần",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Ok"
+    },
+    {
+      "author": "Đạt Nguyễn",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Phòng tập thoáng mát, máy móc cơ bản đầy đủ. Phí rẻ, giữ xe miễn phí."
+    },
+    {
+      "author": "Kim Ái",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Phòng không nhiều máy nhưng vừa đủ tập. Đi tập buổi sáng ngày thường khá ít người, cuối tuần và buổi tối thì cũng đông. Giá tập theo tháng là 380k, hssv được giảm 300k. Còn thuê PT thì hình như 4tr 12 buổi thì phải."
+    },
+    {
+      "author": "Quang Đặng Vũ",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Rẻ. Ok"
+    },
+    {
+      "author": "ztredded B",
+      "rating": 4,
+      "time": "2 years ago",
+      "text": "Great little gym. 50,000vnd to use. This gym isn’t bad, but it’s kinda crowded especially when there are 10 or more people. Plus I got a lot of stares. Not sure why because there were 2 other foreigners there. But anyways, this gym is good for what it is; stop by if you’re in the area…."
+    },
+    {
+      "author": "1556_Nguyễn Văn Nhật",
+      "rating": 5,
+      "time": "2 years ago"
+    }
+  ]
+}

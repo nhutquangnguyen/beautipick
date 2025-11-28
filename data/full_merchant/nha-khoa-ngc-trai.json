@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Nha+Khoa+Ng%E1%BB%8Dc+Trai/data=!4m7!3m6!1s0x31752f22ebac37f3:0x1c5f07895cc85da5!8m2!3d10.7697043!4d106.6863869!16s%2Fg%2F11csb0rd68!19sChIJ8zes6yIvdTERpV3IXIkHXxw?authuser=0&hl=en&rclk=1",
+  "name": "Nha Khoa Ngọc Trai",
+  "address": "79 Đ. Lương Hữu Khánh, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 283,
+  "phone": "+84 923 543 979",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7697043,
+    "longitude": 106.6863869
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHsN0P_IoWzujqAAUf9M7NYvDSozsWkddku8cSOvO-ZRTwanggLqvXNsBIKfKDg-TjahG6JygmXpXr54o6MccFL2JilIhsN9cXgDDs-Yb-zzQeMtQUhzcp_sxbVXqhIvZLqm0a=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZoQ2wFEzmtxkfNxVlTteMOeJx3pxwTBhaKjEBaNvWW6w8xSiGMyTah_TN8QyfHLVY1BwUpnsgSvq7PulCmnAFGXhYSP4w5xWChtaIgQBw-B1dWFJ_7LNVk_pCUysBxCUehQhD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyLEcylPCer_K-5OUod4VoXkLod2c5doUdMYDTmLaEL1xKWdXKXyPiMD9ymj1R4oYtTY9J6IEhzbbb5GHWs2_hjZLsH58ogfoxqsq6d9nkT239_0sbXCIGkz82Si68lESZbdxAcvg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOVm-1Nzkql79ye_hM4VAtGwBUR8WsLuT00nFfx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPw8F5i1zI2ZefVmkv8yulFhKBNBXsfbamlFw2e=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw1qo8l9ct8eWPrg-ekapKnAhyDTfGryAd848YlnYdZNcjMXFW8OoBtmwUdrLY_RvqErq9wNXqnLFNE08MV6Fz82PoYGJna_09HkeHSaHqz3Dp-pVTjy_0gRVGulMYHjs4aRqoG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzDhoTrKOsZZi9lscNCDN1h4V1TqROwQX74YSHWzWqJnb_YyLYpf2wZNSkkEBgpOUGCHPVHyRpcVuy6e25D2RIjLNBvLcKhREYsbhL0VODwlFVzmrCYkhWkEEcjZBMnHBu--0akv74X24zG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwRR2rdyhov8snIo-QsW-CQI9k-fa7KLvDs8kaCf-5TtArN8VbSmGByoiWoTUgPQNbmIgO1avJWdDz9HBMx91Ze_R3xleG5PmUlpKC0J7r9Q_Mk1PI7v0mVXNl7p5dSmN_Ib0lK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSydWp-NhHS7OfZZpOkGyVJsO4yNBR6d9n8ib7QDMyAnXTh-AIitgOR8HHAX4w1OTVggZhGrMygEuaRLMs1zL044EwipYaa3mVxtyQgskhuMLeeNynFypCmXpd4BILdVT8tapTfx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOD8lePMvdrjPuYNlg2AZoVywKVS9XNuj-TYSZM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzzRWA8APyqe17QjVzs-sEXcscIEgNPrHcerFTP0i-kyKMPpCon3imCMBFAhkLlOfYEnndatd9j3kszE7eEIB75KTkDn4m_Gxy9SpsBzLmYX7oZH5AaZJ8WP_7fgTRxhjHoCZxU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSxzC2kAQEuAB8-lvedIPWY_F3-V9NblSRot0DhpUzpm11RXA_Q9dBBh7PYxSvjSwVqae72Isxgo5iqjUH5eV_tNyX13wlSdudv45-q8ov2sXyNsLN2pN4q_epXV1DFvhhaz8EUgvYB4_v=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyMUG9KRSpJqWVwTa2oT19LcTM6B95Vx2bbEJhsdGTaFpQxiS8815ib5iyRpULEETSp8ojsTHAZGCRCKSZHXqPNoaHYDDmj9aiyqFqbLL7Bq8FXgRfsef90eniPTfX0oWdpeXtuYQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyeRp9pGebNR_tCvQ1fOkBnsTkuoPeHKtZZ6lLyLR4a7BXhvfX_GsDAIvfJjbSnEpGTPOW0ioJ9nY86Ecguy495h_1OMsyvZZyII6j1ONwfjzn2Wxau51eyd2JHZnbO9CkCz4o7y71XpWas=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw9Nkjkr4PJ0wzgAyntu-dqHlUPDUakKLXp0QiY6TvIs6oTmBYdGUvfPJkX8kHj9gELtJnDAFsuJWkwtbtSgFQekBQJEvZ0JvjN1wMMuUrDOHecw5ExeT-Px7tFFIM2ZQ-bVO1b1fhLtk2A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSypvasR6Oz_6rO2b6grl3huBpoZwj6NskIZ49gYKXbdiDcCufTydbazGwkMcuo4gkagjfopGJY2WNCJiBjPsgoQATHAvq5y6gKFn0EuLWojH5WeVAWMciGWgG83Wc5BF0yPmE8g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz6vQzxZysw3o2a_oGBj_fMqzNRwcf-VgxhWpT1UX-O3l-Y_xEwQ6GRxPRyxpowIpOWAWJw6J-Y3_ViOly2wTuTD_ahbpECgpzqTeOL1q-By7Qnhm_36ed3WWLHjMvIaNtaeLpH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyLPND7uDjSRQUt44uk8yQfO8cDg_NRxMh-Px5UsQWCTq48QbqCWq6pShfL4u7mYNYQrZv3qsAhLlN5_TUyF_9ayGm6V3m4JicnbVK3ezHeOqZqhFHl4lTs_o6a6wRm1ZrLkDeWPg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxFLh6kIg5s3m9SQEsach4BjhImk1SgxmwiapyMgGdagr2fs5fW1VDwFy5U6IG7yT9lllWttj853DjqoZVGF0VZ8tMVp6eEju47KffVe_oc-iItZeRAVtmKzC12NuRMEoc2PNwC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIbDe_q5LK9eLNxQujygVtiN8GAcPyZuj_GUiKddvGOGEB-FAGs67UZVGDDycuYdEnRkIqC8AQ-VTBtaTZiAnvqxze7CUhPlDSct_438eElHxwLtiqr-3RsxxN9wdG84263iQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWRsa0b7Vzs8Eg0hXlIC7a__LW_zZBAckJqKmdr-uv2wcFaQfgabnLrgEEeCJnR6YaeMspx3l2HTLbWkm0hLyjSJEAUkpU7T4klIm5KFAUB3dfGEhk6aWljZBRAZNlpDNVkbKrrN6Vtg0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzUlBp805c-eDG_x1my7xEI-PmCIOOnuC1cjhlUxXdLGTNO6_uLd5m_wInGZxSZeUZWbwFgvwC6L2vjFlISz2skP7PYZ5JV6imlYJK_betU8X1vV7iU0pNuFPhES6YBYsK5XE8C=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOiXVfa4IJAvK6Tav-Xi1k-iiqYfHf6nXmiUGlR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw_fCkt0Y-lRqreZ-f4VeacQHPYj05pGLmSIUGeh9s1Edip3Ci551xZNysCzSI0_xb8MEkf731w1HmKlrwdr9uCYf93IQDBiWW9JvUnssCEEsDXcOUGC4fpHt7WvqgM6qFH5BQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwDaGZBdV7Xu83JkOPBi_Cxz4ElXrK6hbQaoYbXJOXEcTs5n4DT6umPI_j7U7ojpqSH9bE1fgNNP48i6R8gDPqPVXK55dL-93ReIiFgNyXDiIFb2JiMw9PBw-dIkQEbu4VwDRg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw8M3jWQXmiQHnH8cwx-v_JBdxU6FhkU5zWk-x46Z7Ubaz3nJh_HqyXgEeXnKZZZ-fakTGDF8dg6qMrN8mdm4DcesVBxwHgxF25Ng141NVJFCgSdOnSrK8p1BOh6DJnCNb98BE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5QlNMz6ROK1K3ab--4sGP9gI9rtQwoHhoER0wrzjBlCR4IccDrBSWMqXzBfENX5lVXR9qfKOanWERMdZi__J69v44H9hBpL2QhZytH-49SRtu1_KiyU4esmbGRorfX_WliLiQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy8cAldbVtuImBDMm9SVMSw_ZifF2TuK9vHTZuS1Vf6NFZl0ZcVUkFnhPrNRaWdfwOwnzZixx-jTNNzsNxW0J7erAblxvPbEVFP6_QILOMMsdyGkRaLoyH9GqibO5WUK4sOQlO8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxBIQ4W3BYjrX-VMj9Hv_wVn_i1RqCKyFAYTJ_2IYFFnL0Of4vQ57bbA4_GJBPxaC1ucBHyf18t8qJssufBnocETPnpjc6-FAWBVin3OVQUF6jgTG2mFpfvoHApKKbzTlS5SNysqlFOqHiR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzzmpIrn2vpu5nzBKHvrH6HjRnu4lnnypTPxRtJv8PqWymOr9PI4bv1RlOxdqnChJxSw5CiMZmdoL1UYNAvRQFccwcmTMdj1L9re1Ke9NlacF8OF7wCjc6c2uGjpRmcsPhRGTqAOw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8LG7wqlY5p0vqNe6aauM8xSUqmGq8T9CPpnlNxrOCU5ZM6qh_UqG2wmxFzpskmTtnHVfXte1yiMalbvczogT0UQ-ilLSwIDNBR8cysIe1WhpqNrvBufifHCfn6YtdZPmMSsxh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxn9tkHmiSRt06wv80-GSEMbgn_KUc60_RQb9KfIM7F4zObAuqc1HD2YRex9SuRuqiuMkrWX-ntZ9dHC4lV6PfnJEKeoIw4YTRFI6ryaO9-GQ_M2DVCbLlEDj9xQfKKCxUeckRRSg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzXxe7H6pqq4RyLT8_msF6Xa8VPjNfeOIDKUEEzCrV08um4cuQUWPzV_NyJVNa0IlOq20UH1qP67ecn9BLeWvwQl2QzJskIuDOFoKtHeDHjNDdH5q8ay5hpGvYEnJHdiJKPe1qo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5OTOT82Fr7GVsxfOo391a6s4WAR9C52yovPVssHvvroHgAD-T2K3dWFpFUuX7dCFAj8eScC3Om5q54IW4O2JC82aMwABtjX61TOERskOuXswyhxEOoJs_QAYlh2lm84DmHHCeEO1dDTqm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwASxgZwEKGtKGdi7FJ-GJ0EtahaSE40ZhCpZ5me6JwHgIM5UrycL30iumqHfc9JxY8GQck1E5rsWpogFQXncARslTvMH-Jk8C7KxIHyhJ013u9b_5FyyLCfOCkib0JrxbnmpBqruZoZbk6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxI76PYfMrOXeHSM1ALQvJ17xbr_XVDc6ZSkThsMlUaYMBownjRRLbfejL08O-msMqL05AeBha0TDyHzQY6LNfiejCXXLbP3k13QENZ2FnygTP1bsCwKJ-C0qje7_4i_ODq4OYP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzaDbUV7Tpgv2evR1SBqFSGlTfy1FkaWgd_-_B5yrDnmRgIy--YHG6stz6UkBV5-IoYqC3KHSeAncil2_x3UQeixg1SIVVLbJcgLIT5uKQXQYz-eSJzMHz5kIIFhUthIMg3EU3dSQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz7RiNQXOQWDFI9KGAWlrp8x68JseN2jBqVH_ZM-Jhrys_7-0b4xy6V_tvcOaMts2NXL71A7JHmVU-fbGcVQi_6FzJDaV_oohqfciMYovhy5llnhBvH9rSvc4XnsP7Om40LSsqB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJE9KRvgZlWZO5qvZjdhdx-4Yx3H68Pq5WAUsjsTzd5DvhT3zHHwzVNnBwcF5cpjQLUKW5jSQcHZeT_kcrpkrmns3zqsQj3Z9so4AYIKTHMBDO4p5tAV35_ceDqR5ivJnBX4kteJgdopxg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx92QgbDkWeZupr57ycFiFBSg8EG6TE5STzID1XXoapW-KV2Auq4IiFJew_UiWmljaxdOkpBY26hM4_ULqZIOec4o1pzKx2wbTiIeucW7sdxt8ZcIXMWy67bZL6ROOyKnxMpu9HDuwbrWxA=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "46.Thảo Vân",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Bs dethuong,đẹp trai,nv vui vẻ nhiệt tình nha"
+    },
+    {
+      "author": "Thị Thu Lương Trương",
+      "rating": 5,
+      "time": "Edited 6 days ago",
+      "text": "Nha khoa rất tốt very good"
+    },
+    {
+      "author": "SA",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "I've been visiting this dental clinic for more than 3 years and have been very happy with the service, be it for regular cleaning or for other dental issues. Pricing is fair and transparent, the staff are really friendly even if you don't speak Vietnamese. Highly recommended!"
+    },
+    {
+      "author": "Linh Khanh",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Nhổ răng khôn hàm dưới giá 2tr ạ, dù răng khá chắc nma bác sĩ nhổ không đau, chỉ hơi đau và sưng xíu lúc hết thuốc tê. Service siêuu nice"
+    },
+    {
+      "author": "Thu Ha Giang",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Good"
+    },
+    {
+      "author": "tam thanh",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Tư vấn nhiệt tình."
+    },
+    {
+      "author": "tuyen phan thi ngoc",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Sạch sẽ, từ bác sỹ đến nhân viên đều rất nhiệt tình và tận tâm, tư vấn đúng và đủ chứ không vẽ thêm dịch vụ.\nMình rất thích.\nCảm ơn nha khoa Ngọc Trai!"
+    },
+    {
+      "author": "Nam Hiệp Trần",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Người từng sử dụng dịch vụ"
+    },
+    {
+      "author": "Khánh Vân",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "dịch vụ tốt, sơ sở vật chất mới"
+    },
+    {
+      "author": "Giang Trần Hương",
+      "rating": 5,
+      "time": "2 weeks ago"
+    }
+  ]
+}

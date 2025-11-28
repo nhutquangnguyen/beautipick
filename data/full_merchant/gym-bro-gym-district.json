@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/GYM+BRO+%28+GYM+DISTRICT+1+%29/data=!4m7!3m6!1s0x31752f0049466cb9:0x9d285e994af3d765!8m2!3d10.7694789!4d106.6933011!16s%2Fg%2F11wwrqybrc!19sChIJuWxGSQAvdTERZdfzSpleKJ0?authuser=0&hl=en&rclk=1",
+  "name": "GYM BRO ( GYM DISTRICT 1 )",
+  "address": "4 Phạm Ngũ Lão, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh 71315, Vietnam",
+  "rating": 4.6,
+  "total_reviews": 292,
+  "phone": "+84 977 878 888",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7694789,
+    "longitude": 106.6933011
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyAc58pFyGElmneQw2XYR8siA4QEwZQjRroCZPvdqFc6ZlJWkcyppNb26S5lcHg5CpBg3Jpgmds3joeClLJ7KpBM5TG57wmLsZl9Z64hQjP3TJFuMe7vgyYyfs5dE4_xjQf2ecCPkfVTgt6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyVJK9AN6-Vd1U1RV85LVV9bt6xtcGpTC59ULnn4iklRf6rT_KlKsLo6tuVDLkofbjT95A257OTnGZKon9F_gCD0P5Mzg74FLryJaZO54GQTedFkqb65dR7aDzFyXt99SSibyXPfQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxpj3qGQPAoHfwX6XATN8dJ6mXQfvwtsgsKQXTnzCJ_OcurMjrFt0UVVCXZaSD1VXS3Q6y9COJtZEsuFMUANiyYobSQB5U2xdrYDhjQdsHuYRRmexoO9g3O5SvnGIadgbT_1TBdPQr4MlPe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxhKq8_H-n_f4W0hgleS4OxQcaKp8c-t0wyAehHOtzWci5JNobWw7a7VnjQVbZKmPCDnDxe_40Q_n0ejwRLraxT9Qu391nhdIh1Rmm8OV2ngI8VLEw1y0ISaQCvEKglZ7oapAQhE5q0NY_7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3Gj183Z_TV3IukUGRJeA6rbCxQ97lWW5s_tbno18vnJ5EgBk_ZUfKQ-KYzWzyG6zuKfIiWxWAzN6KrmUdFjuvcUEtZdwdATY5ICMf-tKno7UhVLy6fHjTyJ97ldb2vimbmI4aACEyGGc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkxaxeBH41tpaJP01jlig5UJ7VhzAgr9abvTXtwAbsPUaspLiuu_0BuvZuWnNLZh1b6aoZ9g7szNXUl5Z-ZOLyHOKrDeY_dyIZilxdIYJdR-7fABLUUBLumXLX8TJnQMBhIhUgPvxNg98t=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz6IPdW2mxiRzpOGbD7FsRC7A_4xjwdDlmE_e1Ec9g1r6zPl3h4pDd6wc6TxXPwKf6LBkdtqhtrnl2hNibaovPV5Ok5OsfZCaz16DQcpuVMngrDrfL-nXOjguAyGUNQXSWSXATE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwnMBdFd5GBp7yN3SezGstmt8gDpaD-iswQpn2PMMGkjUkVsqCN3zb38KPtENsu5iPRk1WwEGuD-VJVVP_fa80AhYCZjsIPhdOgSRIRiQLpZLCZ7OuyGRGLUR9RfFNZCkI06Kt0G-agbfWT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyfG5TZ2XtA4qfh8lX-9vyg4oMCTMmwWVFgsn-viBockC6wwlj6fUlb-fVM2JfpgipahQQUrEm_h-wKEq0rnk3JIAGDkjtM5kV18ixFyBTujV-K_wEieIovaujwQNx2qg77Vquo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy49RA4k_c72ZtE5mxQSLK9QIg_NUe8QlUB8DIkk6NNdkv9MX1zXhSV4V5a2ZBzkfcDK8SdJeGmwf_7sNSaLO7k1Xino3L4IB9DK4avz0_19p92u2YTfAucTkkFU6gTmJAZZvX9OA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzGJ12cDbMm9XrjH1y8-LRLjtf8NLF3mzWvckC8w5iw0uJGNoyR4D1Ew-8PTbKz_5omqiGbjlsjKaXhyfJiHzFwMLEbbuEIA_hK5oNpzNP0a9MKi4k_c7I4lQFuCR9SoqLYBhhQIQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxcE15P__ndqwzwul6xAAkOnDORiznlZ9F09MXSNGVbVGV_-VPmStRJE1JKH9zQk6OAGn3B01RngAQHhApWJDg_6lqgexg6-OlxyAUVpGeU2jU3gg2AhJpn1YIH4uDPOW_U8Nj0cw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwE2797M-q9Prp4Ygsi25zFeEOQ4yv_qHChFzrTlJbkRTwXWL2dGmQZhNMB7TM9tTPZi7XdY6Yan4L4dupcj1AHFiwFjp6gpUylQxtEIMrgsHUQIgpx7c9uIsDP3nc74KijMMVQA4zXlRy5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxtCyk9TK0GafUKDPFxtPuAH1juTZHMo9A50RXiIYrm8dQnomVAHdj-OARcEAG_yUSh3z2uY3Lnm8eiuIgrTonWeRJGhVsu-DPmWvkuh7DPuhLPbOe3ADDdqh4jHcLWNV9q3kD9nQaRt2Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSytdw6MUdAmaZ7RNRmDcSeKg_zS4OKGGTkMcvYQcQB9iPOTFj8fKPH-ciQtTtmEuxcxy3rYSjf4U0D2JlfLMpogt_FvEUpEGs-g9dIKsdwPJmnZRVJknij-bd9NMECOJdzJywoGrQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyOQCNjWI8B9i5nIMn6Dwzg_-Gdjf28A2xu7IeLVmtjReWRZwh6VYRimn5v3xydp9pjUGc9h9Mez_bB22nyPV7vkOsUoidOONGKGSGHCYCenjSLwHjleRbXZbTL9XiNYTdUFC92=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYwRmztdMNc49jrCHaLrrmTQqlSRRydyIGLRnX8_ZCiLCIlz5FVbIb1qpIPX7tXTrLbsvnjj0MVvKxfyox-VKZ1TZKfR5avGnexxdgw0eJJdP6-KAugTTmZSIpGu8gKMYVxGQw2Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwwSIcgogcQVT1NMvrcg0v_P0XO2QteXZK_yBfNaBtK2dqeF8khDkSQl16pzh2yy-MrxVNjT5Ly5E-Glem5L-w13LZYyXJkbgSw6tEo9Uh3GYu2HdlbVUMDoPFEOzsN3UvetY7n=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySYSEcTE11smd0aBmaQtxTOrapwmMJkQYDFEU_MGcFsimYB2ijjaIRFSfIlZTllsSPQDZtmMwF9ReOGbqcAaksh_LRKgQm19giZqtQq2OwByGy21B543uKfXVmmoeQwmE_OnvdlLoP409E=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxqRq8u7NGlWQwNIENhmAHvyZbD4H1pC4WnRY7jYDrMcb7RGqCGAAgXuYDY05o7dUQL9ZCLCLb7ps20h9qMTM3I992mbcIXtW34ZXvi38qPehtq2zWqdI0WLyDVQQXyHJvh8TfjKhX8f954=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPrQ1y4JPTSajh18j3k9TABOej-lTG-lpWlhEDJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJ4sG7rQoZvkCeAa_rbvrBlExs6GEQd52DcM3RN_cf3WekVTzvfMRDs1kADgvlP5znDX6QGGnxNItXWdAeZo59WqDyU6klXm0odVDWILTqvG3blgy59nlPP-Zt5FGq7TLYqb2WLVwXmYs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxoXidIFgMwKUpCyfwaXLirUhkS10fGW1eefB2kts6hoSmp-E8MzSc3dE0TIR3UjJIzn1mb_NFH2YbwV3-sNuCUFXrp90S-HrBys8KmN-A2ADfHU_WRUmaNZIOX6-oASQDPXDtH3l4qKlA0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSydN6CR-EhKnjqFRiIsL_bXB2sgjguHO-CwVONqtwjYRiL1AEGW8Grmgy2JTouRrGdp2CrGt2aibxjBL9Zn79hn9vFcHHCOItnNQf_kDOvaLM9xPqVNWuwN_8N-JzM4cqk57LoMY0DaSjUQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw4ez9VjxcI06hf6VK_V4itnbdD2xcKN4brPdsRO0vBhvjcfoM1S_NbrpEM_hLpMKv_xyUxfGPyBevgkUf6X7_DINgjlssRFHUOr_zjvpT8AElY9u6JSe9MV_fcG6t0nMQyqHSV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5o8lyOyZxJ_3Hy_5U9EED3bB9P5T81UNgkSn67ev3-oZsJSoEqUxDEUgLzBqGxUUrnWTko5LX511qsKkrODs6i9-P-nqzKvB1GXq7l7rVonF41gV48mCy1zjddeVyAoyTij8VZ45eu0U=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxT-ZfpgnO-jkB4WUNAL1t0a3jgJNhNU7GHC-ST_yF_PMSg_mb9jCopkPf4QxqtN9o33DP1ESfoA9JdC-DBzR60baZV1dXkaT2U0dr29CXEk1dLzjqanJkMGCMug9yhyqSbWVk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzfiIujKdVZArWxXxLADdQdqhBq2aOttshieoDLkFp1T_BzacNoiHQOEQCkH1_rXv9GQ2POx3-2JlzrsyjYcOkTX1_17MdoA40eY25fKB0uGs1YJbZ0YyKoic8t2iuxEh9A-1TBm2dlmWVv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyo9kH3do6_nr68K9FvnWQ2Su25WpX4oAhc4nHmIxnonB-EyKDqkM24lFN6VKC7us_juTF_9n1q_gcCR9rhY2086uVKLOcg2Q2TLAQwkUg-tyiPerXw3Da2pWOPUSL9aC9j06kn2Wo5yr5z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz30m5SvXOpvPDmYYuIWqsb1xZJXARw87667V_vZTW5cP1yiKL-yNnoZs9X82_QUzYPTHoWQM0gzFQOSRuNJL9j7vstwb-xNQdPJBccxneI2_fp4Iz2lUQH7mLf9zFIDM6QXlciSxMb8uw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSydS8RNL-e6av2qz36t5xXmgQGmjZfsLCHL7rZahxCBTcxI3REpoKasJqPcj18B6RIOylqHbU2WWGK9lACkZJldaMeICsNAtrL3Q4CBQE4jup5nAdt00OTsMvppLMIwOTRnaaekrVrwCoPo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzLmqDIZp-ro89OZ_U9wS0yMO0YMA8X86Jkv6RLRi36W869Qdds-UXqpBiBysQQkhgQSXvL_UUpV5gXquW8pKR_TuMF8xgGMJLcShhTASIRP0DPcZgTP1g8-7IYp4OEU2Qo4lQeYfoePpc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz29axIOVDo2EBsMSXMYhfhi_LQxvfCGj29wLNgCiyUpzONLUQaAb5Z6ui0ETmLB_A36c7WPKSeKPxqubaVqdy56jaU-bC7oRXRI2wVPR43OtYClQfHX1QNZ1cJFyZ9uGWltWBztZfXRTS-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwZVka4bIiSIZARnJyesYWFtYSIVtULVyd3S2f96rqTlAd3tuG0occfFIGhVo6hjNqo-D7jP1R_QHHU_TKKMGzXh0_mCCxFIh4j7CzEwnOw3pAKTy28DkyPKS3kCVBAiASGwyfL4O1AoTAT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxxBA9893NFj97OD-30SUIufe2hMjZFTrkLZx3mKlCBAY1VurpMo1_5BlZfFdt1uaZDkK9vIfjjyPJMMyfcM6kiCQXETyPPQyAYPaJmOuQuynKOjIPEeAj338UJoRfmg-3-lc06M0XkpY4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwvHzZFJy1jS10Kt3UhYzt1K5dJEO_Vli_dAVNfJC_HYzT-Wd1IvVDN6Hmn412OyNipk5p4HyZy0rhbbOhzen3UhUolWxSEGogQ4J0z8GW7k1XFgtgFuG2vMeWaiZN_smFlSrrg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwN52-Umd3R7K8gknY9OD1yWTEbFAUX4pIgKXZWWtAOdz0gqLv3qxWzc_p7U_irj-Le88vjXJS6HQpo0--LCI85Niid8xPKb4xzAlK6cORYWds5bsyoTmGRoxIMOTAdcsZgtAyNUQtWaCo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwbYtNP73cZ-nizYphrhcQJKAxLyt2elYGdM3zXRpiMeqtFQuCSinepXXuiBnKH3AveaE35X6Wl-AHUVswZOlVpzEdee9hVpvSZjcD4Rd_-Sj7t7TTbec4JC9RNQUFS4b3qPawHmnqgUGss=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzpuEldX7psbbXXQU5duM4beGR5B9sgYHX3XvO15bAYv8BDogzGrCkR0zlZf387xXUItlkUJoV9V7jz8joskDOKqQcgrgUws_KpBV7JhLpN6fi8ZNT3WvmfOd4DXobkRohgpcw9tykMEena=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxITEe8U376e-8equTYEgFTxpAIYC6OnRp3z8sBBSKRZJz0q9wcS617VeO0Nn0sVVv60cYm1psszwBJ9GvmNxscRAc7oGxMUy5LvKY-IXpkXK8yr7jCr7MYedZRLnREz5xSl0Y=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Aubourg",
+      "rating": 5,
+      "time": "4 hours ago",
+      "text": "daypass 170k not too bad, ok tier"
+    },
+    {
+      "author": "Jasmyn Johnson",
+      "rating": 4,
+      "time": "14 hours ago",
+      "text": "I dont think this place deserves the 1 star reviews... For Ho Chi Minh City, its actually a pretty decent gym. It's modern, clean, nothing was broken, wasn't too busy, had everything I needed. Not quite 5 star as it doesn't have AC. But then again, its not sweltering. Also I agree for Vietnam; a bit overpriced at £5 for the day pass."
+    },
+    {
+      "author": "Jess Louise",
+      "rating": 4,
+      "time": "14 hours ago",
+      "text": "Went to this gym. I have a gym plan I follow and I was suprised to find I could do everything.\n\nThey have free weights including barbell and dumbells, pull up machine, leg extension, leg abductor, hack squat, chest press, even a weight sled.\n\nThere is only one of each machine so you may have to wait but as gyms abroad go, this had everything we needed.\nIt's a little expensive for Vietnam but we were willing to pay for a clean and aesthetic gym.\n\nNegatives:\nPlease note there is NO aircon.\nThere is no mat area for ab workouts etc\n\nThe gym is also found by going underground by the central market."
+    },
+    {
+      "author": "Stijn Maes",
+      "rating": 3,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Paul Davidson",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "The gym is good! Got plenty of machines, free weights, mats.\nThe AC work well!!\nI don't think people who complained about it have a lot of gym experiences in Asia😅\nThey give towels at the entrance which is awesome.\nFree drinking water machine.\nThe only downside for me is that I didn't saw any cleaning towels/spray for after using a mat or a machine.\n\nThe location is great. There's plenty of restaurants 1 min away."
+    },
+    {
+      "author": "Sylvester Swiss",
+      "rating": 1,
+      "time": "3 weeks ago",
+      "text": "I keep reading reviews about how this gym has \"air conditioning\". I have no idea what these people are talking about. I've been to dozens of gyms in my lifetime, and this gym is by far the hottest. If the gym does have air conditioning, they barely use it. It's like working out in a sauna. You will never get a solid workout here because the heat completely drains you. I believe the gym is aware it is too hot because they provide sweat towels at the door, but they are too cheap to turn on the air conditioning. Avoid."
+    },
+    {
+      "author": "jay t",
+      "rating": 3,
+      "time": "3 weeks ago",
+      "text": "The custom “gym bro” plates are about 20% lighter than indicated. 100kg with them felt equivalent to 80kg with rogue bumper plates"
+    },
+    {
+      "author": "vy trương",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Mấy bạn nhân viên cute xỉu lun é"
+    },
+    {
+      "author": "Phương Kim Nguyễn Lê",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "The gym is fragrant and clean, there are many hot foreign guys coming to work out, the PT is also okay haha"
+    },
+    {
+      "author": "Thanh Vo",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Clean and nice room. Friendly staff."
+    }
+  ]
+}

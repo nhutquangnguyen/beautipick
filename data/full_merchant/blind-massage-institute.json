@@ -1,0 +1,81 @@
+{
+  "url": "https://www.google.com/maps/place/Blind+massage+institute/data=!4m7!3m6!1s0x31752f69602a23df:0xdef7f6fba4e87753!8m2!3d10.7663651!4d106.6887224!16s%2Fg%2F11hdnks7xs!19sChIJ3yMqYGkvdTERU3fopPv2994?authuser=0&hl=en&rclk=1",
+  "name": "Blind massage institute",
+  "address": "185 Đ. Cống Quỳnh, Phường Nguyễn Cư Trinh, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 3.9,
+  "total_reviews": 33,
+  "phone": null,
+  "website": null,
+  "category": "Massage spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7663651,
+    "longitude": 106.6887224
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwi0GcwcaTrWbzHQtPumQrjWJHojZJ_tgdcj2MJCew9ZyLBvNEo5-48N0NCpYNXs922pNQc5yJibikxnwVJ6ybRZ5Er-v2JYRG-vouEpR6jgMCYXDFNAXaE2rJTKDx8yb4Tu7r8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx1oOoA6zobLuuObs-_Rh_NvSlxXhO7GY81BJ4SOxq9cjMQmhXBsvm6CuSk3QgMYIZjr6qYwnskTrF8UZAtgJEtF8KbKl-3BkTrVIBWSOrAFNz3otgE5kfJjxNdlNzKODFrgfmqzD0V8NA7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwFVI3Rh_n-o226uLbfMLizSadj-NS3lLG2dbTaNX-N3UZMJoscancjG6facSwe5bJiDs3PodNMt7u42opHzar_qqSnt7091-rQkyv4oKieUh8CKwdtXjO_RIaA35ovOq5BOrg7=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Kevin",
+      "rating": 1,
+      "time": "2 months ago",
+      "text": "Very affordable but worst massage experience ever. Basically a guy carelessly knocking and hitting with fist on you for 40 minutes."
+    },
+    {
+      "author": "Christoph Bartelmus",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Sehr gute Massage zu einen Spottpreis. Kann die negativen Erfahrungen nicht teilen, aber es hängt wohl davon ab, welchen Masseur man zugeteilt bekommt. Sauber. Empfehlenswert."
+    },
+    {
+      "author": "Nir Werber",
+      "rating": 2,
+      "time": "4 months ago",
+      "text": "I feel a bit uncomfortable rating it so low since it’s so cheap and you're helping the blind at it, but I gotta be honest — it was a pretty lousy massage. I got the young boy, and it was very clear he had no professional training, just randomly rubbing my body."
+    },
+    {
+      "author": "richard dinh",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Wow, we stumbled upon this place thanks to google maps.\n\nWe went looking for a massage place nearby which has recommended by a guide in a motorbike tour.  I saw the name of this place and was intrigued and decided to come here instead.  It was a a unique thing to try, and based on reviews from other people, a good cause.    Not to mention it's incredibly affordable.\n\nIt cost 130,000 VND for a 1 hour air conditioned massage.    Fantastic massage.  Both wife and I enjoyed our massages and it felt like the masseuses are more in tune with the knots in your muscles.    I felt great afterwards.\n\nNow that I know these places exist, I'll make an effort to visit these places in the future"
+    },
+    {
+      "author": "Andrew “Jewel 101” Rob",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Absolutely fantastic massage not for the faint hearted"
+    },
+    {
+      "author": "review guy",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Really quality massage. Super affordable. Not a modern facility but nice staff"
+    },
+    {
+      "author": "Ngọc Giàu Đặng",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Mấy ace có tê bì, nhức mỏi. căng cứng cơ các chỗ thì ghé đây làm 1 suất đảm bảo khỏe mà tiết kiệm lại giúp đỡ được người yếu thế trong xã hội. Tẹc vời!"
+    },
+    {
+      "author": "Seba ZOOM",
+      "rating": 3,
+      "time": "7 months ago",
+      "text": "120VND/ 40 min. Můj masér měl v průběhu masáže 10 telefonních hovorů. A i tak jsme skončili dříve než za slíbenou hodinu. Masáž byla chvílemi příjemná, ale atmosféra bylo špatná. Což je škoda, stačilo by málo a chodil bych sem na masáž často za tuto cenu."
+    },
+    {
+      "author": "hüsam kayış",
+      "rating": 1,
+      "time": "7 months ago"
+    },
+    {
+      "author": "Fabienne Ryser",
+      "rating": 4,
+      "time": "8 months ago",
+      "text": "Le meilleur massage que j'ai reçu au Vietnam."
+    }
+  ]
+}

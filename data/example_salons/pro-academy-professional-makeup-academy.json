@@ -1,0 +1,102 @@
+{
+  "url": "https://www.google.com/maps/place/Pro+Academy+-+Professional+Makeup+Academy/data=!4m7!3m6!1s0x31752fe1a9698271:0xc375232ca86dee86!8m2!3d10.7591631!4d106.6792685!16s%2Fg%2F11j47zht9n!19sChIJcYJpqeEvdTERhu5tqCwjdcM?authuser=0&hl=en&rclk=1",
+  "name": "Pro Academy - Professional Makeup Academy",
+  "address": "207 26 Đường Trần Bình Trọng, Phường 2, Quận 5, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 101,
+  "phone": null,
+  "website": null,
+  "category": "Training center",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7591631,
+    "longitude": 106.6792685
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSydfheTn5XTfiEX-x-UzKGr-jmFj06ooLewNKkLMCLW7UetV9cILmDDUwY3NX8bUT2zpyqtVX_0zsk8azP7BXP9fKUXcZkAa2ym3lDpVfWnZE8YK08itSZhQrlOLo3xEXvpzrE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzXXbJvoDgIjp--1Ihdux3NAerrWriOaQSgtlwfGDI-PZhBlJM_ZLniM3Jv57Gu-1hdPh2tpa-BndfX9_oIM1oEhmUCM2Cs0jwtZlO12AnyogNzXTB5uvQXgPLw1wiNMGBrmrE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwKtPTuKIrS7g0Z8bR_9V1F7hI4vK26-JqU105kLmHR-D1Myry6gKlfIJ20gLUl3Tn60yxYEfrr107ZLDiwtaY7P9P__4IaSQRKp9Jk8qgEu2LVxptsGfpw0dxLGYbK8U3p4hqZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzqsDHshf8BJt-M69hbjoln9CvE3Es2h76v7L8sv4_Zj1u-BN21Qv6T1xKzspFgd1CZekybMh5ktzMopgY6y-gqf21YAbXkj5G2NhKvp8sBZtNM6SvIX75df-GSoX-VvMKdVRlHtw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyFsOraBOxGKAP14vf5KPEcEc9bgJsUwCYzCVdkNv-zG87HEm81Fi9C8PQ-uThfl9t-JWGRwym3MZx8ai770O3bv3EIZHhezHD7Pb0UC_Wvy2Z4VflykVSLma_4DfCRoyYHJA8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzKMBXhQ-X_nBEPrGfgKpaOUd_JgqBX0eABaxgbJgHRLj9XgIO5iZBXbUOdvPtpVfvx1vgWvRgfTJWtKKw3w3c10zpmdX8Y-vA-cj60UJjmzU6LMcg52l96TkaCPssNH9JkLPwk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUWcqDeR5thMIMOGD2bTFRlg3DclvfVIGHMSVRqQWVd5NuF-bGVQafgUnAu324FBGgBe9sgW5Umoxu7aAiaLUf_NkpbdxT0Ofhp1rUNTFdfTvCJEntnVkvtoMEe2F8WL1ledPD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzZR9X4zpZOUqLWBB2UUMnM3pMx9QlstNWtWFUHEZukpPbbJhhuHlUKh1nDv9vyjTUYy5L7eRWwlt6tl7LF6frzDvLvdhz7okBVb7pjE74Ft62ZrtnRuDEDTBQBAC5yaGOFGOl0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSycyBmKhUsgrWRfVaLUyQfw7tTDMLZmcAYRDQxwngRDPa-uRS-5uwgfzvj91SPz6-PFk6ZKupkcEITKFvsZgf3iAUjvfCXzs7AlKDefUMgnMH9q1uuOZ7lc87c3mNq9jtd1-R6C=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxglx6zF2wbXhTX0zltw_Nw9zu-l7gMCIRdj2pERMZzasmjAEXodS_UWtmvChb9RdjJWUQaavEDtg1iAHXVAIiGo8HTeTaulkKg1H4V7jKYo5lD4-o2kl5jdeM2EArwKIrmjwbJWg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxOfkpzwGnaYkI_rMMXfmThaCQgqCSS6jGdsgWYcoOH4E6ButrROKVUr4CMxH8CgRjE4UGgqLV3U8hfu6CtRXPeBo5vQ0zDdiu0r6mzBDa1FT-bCOIX4hKxLqijsVKwocCJTl486g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyFhXw3gbF3s019yCPoXLuhtnXGnjeMc_zzx_iWpT8SQrHqJ5u2rSFPK5BklLDFGXUx5qb-znMNAaMDiBC0CRxSMgcRZCDtIeqmrf4IYFVA9Alg8LT0093OYVw8bBWTF5O8xhLo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzqLFTcEWHyvKuEZYUMOvh9Yms8jYNskdsrtNrqOVObGDREQD2t55x_YSj7ydWnL0SPfxwWOcGebmyI2iFhqM5cm3khCawk-tODt6QK5H-pQJZylOYp0Uep1H4hB8iqF-AKrHU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxXUEAWi272a-9Di3I4frpzzuKrDJbnkwFi6XIn-yBGL2p-hh8P1oBTs-2LKZpX5jwm5OjkqwupAb6cVsXoKY1ic63FHCTSbqUmpx3fEAisk3ycCvmJhgF7FpW2_znx9-YI-jKA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8Xjlw5TS0jObCjINsStrx47JHFitE8-pCXwwSytI_ukq7tPnU_fca6Nx5VJdbuT48NNAJNgeVV7Y6BoybNhgYKlFdXF5KI6X2xBvd0i9LZzLtGXvE6m8kVHl6a-LQak-Omc3VlQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSweW7UM2Sh3v3pB8MxE-MVWwcCrlqU3oSTK05RwdyOmOvpJgr9YckUYfL5a4NZVfQknGQWp8b9rlNqb1pOZOjtotsBKtMPrbaNFsWymPzNjoDlK5WxM0qRM49c5puQsvwJpt8ok=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxBtxyvDZkR3kEeaAaKBqV519Xy6lF6CgUP0z38P6coSm03NjGRTH4pBuwUvUyH6u51crNE5xPdBYFyDD_MCoWsEjLY_tHkVb9Kid8QQst4fv7tfu7VN3c0jr-EE4mEcgfB5ZiiOg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSze5dph2Mdy54W2DNiVHg8D5PJ9Gw29eWltrpx0HbB8PeA6nEsPVjz8r-QXvnqHZGWbopH5wgaigPj2uBZTbMQj-6EdaDMjDwbK_OKOqzy6R49H_1orJUGfQcXbWJmG_t3KcrGuJA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJBvG42f_bg1GMw9r3AUBebeZX9MKweTDOW4W1ywld88bnSEYaxLalzzul73tEVYGixlUbNjNN0qBNzZJv-r2Bd59JBlMHWK0DzOSeZuVRdtDJIHiU7AKACdT5HWSW1mzFMYbx9g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5uppMjGfIvlyMlyUpYgbo687N9CmHK_roy1sD3KmQkSejoaZkMlEN8nejyB5ypwXNZyz_Benwaezjokj0DC5udrmj8U6Avc2uDsL0Jlu9b3mD2IQ60a5d-gUG6z4ENfsc2b_U=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxf4ruWen6SF-ymmuXBHY_BYDA8Mb3-tD7kuafZKOr7RyMpqVFQFbgYjyvfAP4MlsNvqOneRJYM3k8z-6DO7GZPS6cHe8V7_PcMTtThGiY6IP_fRIv0dUHEvOaYYxYCftWmuJ8a=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSye7XhaiB9o7mUvCdjE1ZaDKsFzBwBwArg2HdsEJo60ZnyY9dQLUkpLeETgJ9oAwHrE2dFFcWAah4GH5JLNRDTmfjl_sRDXdOL32Hih4SSHVWVkm4IXetHYTZw1dQFWz_2aqyCp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzC5RE6tSayucpVMrW8D5UIDl7PI7yBxFgaaLXpdMdshsKD9iNOz-NCX6NFWsOWM_SqoJLfAjDfereeuRD2GzgMVMWFiTkC3a3TPsTBHJ2gI81V03_Oegl1kMYABZzI5T9Eyov_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzLrvbCCG1CcYNx6IF5aN2ivBVrh4RRbBa6nRI7HEQ80c3RU5LM4VEhZ17j_42Q6QOJAb5wBOEumQ4Gq_td-VdjRvggkBwI3QAJLWoWZypXHjY2iT4OgTz4lAt4WXD4RO_saM10=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwg9yOVKezGsjlnai2KHFp5jFlekMNpLcK141jCfUHcZaBA3omcwxfMkgoU5GXDqqaT1Hn22WdrFlDECr6H49Xe3o4EId5eB7EAPcgSCmoViaJ5kYpQH0UhBS43pt854GBKFJ2R=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "hoaitrang88 huynhpham",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Đọc quyển sách “ The next level” của chị mà như được nhìn thấy cả một hành trình dài của cô bé Thanh 18 tuổi đến một “ biểu tượng” to lớn trong làng làm đẹp của Việt Nam. Làm sao mà trong một hình dáng nhỏ nhắn ấy, một giọng nói nhẹ nhàng dễ thương ấy lại có thể chứa đựng một trái tim, một ý chí mạnh mẽ đến như vậy. Mỗi một quyết định của chị đều làm em hoàn toàn bị chinh phục và hết sức ngưỡng mộ. Và trong quyển sách này, chị đã truyền đạt lại hầu như tất cả những kinh nghiệm trong hơn 20 năm làm nghề để có thể giúp các bạn vừa bước vào nghề cũng như những bạn dày dạn kinh nghiệm từng bước nhỏ thật chỉnh chu để có thể tiến bước lên một tầm cao mới. Vừa đọc sách mà em vừa ước gì mình biết đến những điều này sớm hơn, nhưng không có gì là muộn cho sự bắt đầu phải ko ạ? Cảm ơn rất nhiều vì một quyển sách hay mà em may mắn được sờ hữu ❤️"
+    },
+    {
+      "author": "Chen Rica",
+      "rating": 5,
+      "time": "10 months ago"
+    },
+    {
+      "author": "lethuy ha",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "PRO ACADEMY LÀ NƠI ĐÀO TẠO CHUYÊN NGHIỆP. CÔ THANH PHAN TƯ VẤN TRUYỀN ĐẠT KIẾN THỨC RẤT TẬN TÂM. EM CẢM ƠN CÔ ĐÃ CHO EM LỜI KHUYÊN VÀ ĐỊNH HƯỚNG ĐÚNG ĐẮN Ạ."
+    },
+    {
+      "author": "Mei Mei Channel",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Pro Academy is a professional training school and guides learners to develop their thinking and vision. As a student who has experienced the Overseas study course, I have built a solid foundation for myself to enter the makeup profession. I received a lot of value after the course, gained self-confidence, pride and deep gratitude. Teacher Thanh Phan is the one who inspired me on my career path. Thank you, thank you, thank you to the school called Pro Academy ❤️"
+    },
+    {
+      "author": "Trinh Ngo",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "I am very honored to be in Ms. Thanh Phan's class."
+    },
+    {
+      "author": "mai bui",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "thảo phương nguyen",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Do you believe in luck? Thao An does! \nHowever, luck does not come naturally, luck is only for those who are positive and know how to seize opportunities. When participating in the Oversea Makeup …"
+    },
+    {
+      "author": "Nguyễn Thanh Thư",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Full of kindness, sincerity and warmth from her and Pro. Grateful and respectful"
+    },
+    {
+      "author": "Thương Phạm",
+      "rating": 1,
+      "time": "2 years ago",
+      "text": "I am really happy and lucky to know Ms. Thanh Phan's ProAcademy class. There, she teaches us enthusiasm, dedication and love, and especially each of us students can realize our core values so that each of us can find our own direction. I am very grateful and appreciate her."
+    },
+    {
+      "author": "cc cc",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "I feel truly respected and know what it's like to be upper class!\nHere we not only give knowledge but also give love. 🥰 …"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "url": "https://www.google.com/maps/place/Yet+Kieu+Gym/data=!4m7!3m6!1s0x31752987a9ba6fbd:0x7aaddd67206b9ea4!8m2!3d10.79095!4d106.7059672!16s%2Fg%2F11h8179_mw!19sChIJvW-6qYcpdTERpJ5rIGfdrXo?authuser=0&hl=en&rclk=1",
+  "name": "Yet Kieu Gym",
+  "address": "1 Nguyễn Thị Minh Khai, P, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.3,
+  "total_reviews": 36,
+  "phone": "+84 707 517 124",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.79095,
+    "longitude": 106.7059672
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipNmmSrQRSNdva_aiArDJibWK3DcwcJI6m2bUMP5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxOYXmQODviN8R8ZLU6FHuJqel4XKm-NPNyKTQWEqMDZdMLKCGC6XWKjnd_O8RuYGunZSBjtjZxrvF25ijNaGrIEz1YLy1JyqbVxlKLLcOcCIxHL_X_qGr3qH6-HVM9ZMbkJJVbOA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNAPxCogzOmsPCmSEqlimfH-LF65WQYZ4sjrHFu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwIFGaUC8PhRdN-4grdUSHla1Jcq2U6YctvIsqNd1duwRv4ApbfY_9F_F8OPnOvmMwrQ8GhnMJQTSwfQkRdQmyiwcal-YOBeXkpuKC_HFSCsFptKQr9i9Kv_fepXdsN9_49F-Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyYdcxkz6diUDrz5_KVMuI-ojcDFl9MyhFrkHSQjWXTvWWcuO1ReMcK1z1depwcRgggqoR0dJWY07ZQZL7l5a7aB2Nf6KvJ5b1oDA_iNhFotIYXVkARyTFAybrDkRmrDR91apCAuA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwCs8DBTl5agE6i3Zt6eO9UeSTcCU4ITaAW7apMl-CHNzIncXR3LDAUnqbS8PHd3V9yuz_p7RgYDTnRrBObwvJksAsmoBNx-4PLohZzZa1SKPFxbFu-GYA-ikqIGVqEHjkdKPEN8A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz4rwLOyNAyYAY2Po2svNI5idA_oFiF0ECeNdxaSyTt6XXlVi0qLRuEIBSjx4ZL-ukkdqQvMedtv-S7mYKxdj965mtE7fdi0d48RovXRH-Flk8NlrKPK8jTfmQYKu379tBiL38t=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGJp0JtkmB6-vADOnJt6iNCvnY5iHzMNGnKFmvfcG6lkSyqUfRlqxuYJ9tbUqceTw3SgK1YKwLpoLCeBfg5b5NdNWUTd40S0Y5lJEqDVcc__oWBZaRserqYuioO0ubb91KrPTVvQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxO5VYuahSnDhVZSzoZmxAgloVwi78qm93Zd68MaxxtwH6H0kYJT2jltbwnLt8lT6WmCGd2xYxxFH7UC8qmAW0TwXmHauk00hJLHNO0QlYDHY1f5PltUXtxWf8aHjgcIL2X8JIg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNgeiqrvWZ3erYUkpXaiRIIpTt3zd5IHIowBTtv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw-1KEg-6_66q3kko-kTci7sk38X9AEMtpIgwfDA0-0D8DKEUtScahXqzBqPWJZCf5ByKSDs3eS2hW253k1Qoq2njkNAQq_EM4D-FB0z6iq1CHa4w5YgISPAvU-9JF3CMBQxsveIw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmmvcpTHwaAcDrdJ3DfHLwNSOd3ZVaoE7Wt-t6YyDZu8QcNFLFkgi6pN_2jGvYSowSlNDYbuLpTHwvV8wre6AWAHdqhVXMN8g2Fke9bCfgI-y8P3UVTO0S7i5mtJVdsqQWRM_U=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHe3sMRt1Y1KMjNwwncnyG_X4BDqR33M4TOujoWTYBEuSq3JAicy3-95RgP1i6Jygc_AyY-FhNQah4R8aV27fnUNp5BM2kMbCU2SjQdXsqSKCXZb1MCCqXCuqp5_Eh_ZEATDeWSA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxraMYLnS6atiL8toybAmfBVDsI6H061YRd36nCgzhgjWoSX2VZm7Q6jQZgIcZ-8pUuKBt4wXBhzu1iMtbTMLAr-feRCGaeNN2UClzrhikT2q6JRbQpIH3tfxZuxtQvYjYn6rI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxDWVAIgTSHiNKmNrf0TJsHS3itoP_QzLe5UbO-efENWgOPuuu1UQ5vSwN5lhXmJdevtMkkPybdhTrpx3sS_P5PZK0iW2SbcgqcXzoHdcTmm4d0zbGPT7ZaWM59mA8udydVeptWrA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzgePgy3A2kq9wg7ZacT9z7oFaBMNeiazsbXVWqEwzzzLeDQxbVSo6dn0_DQfdXsbzBsrtrJLWY0EVs8varxlYWSup7XUCZ2QsTqFU2Q7EeFNLSMuWa6OIa-Ki0cLnp5EM56YdhLw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyTmsHcwbJ9-hHuMJEXZoLIC2l5tHDgIkAjTJw-2t_u4K4Mtv6omebulcUhZq9A-LM17sRyCSDvrpYjsx5rCC8E1y67jlPsWBCqyTEc8K1p5QsfFWyL5-SCBIPCQbKZryaEYOtV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO_cJiBi873VGKwhIf78GcxvpZ6Gegjsmzb6OZ3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyyTT-4vSCikt_WTStSFhponhYv9ZCf_t5nsS5dKxmyYF07aqe3UC9s_HyJzxJ5CqPYelDt30U3cBtqkBrtrgZZjAsQIvKzMwFcyIkPDOwmxOlqHJGwi1xoXyeNu8AXX8uD9WAJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSycoA_Y75QF_K63vXreHZPcu5bta9E6I4RzQCKcWVSx-JSJttEs-k4fwgKLDACgORUFJXVXf682GODnOiUXK3PFinwJksJR56ZG_EB3MX4HcM-uKv-Vn15JshUGciumNsbcWF4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx0s7Cul4V-wq6IUUPwx5MyxCVtCdQRV2sWaoyvafu4-uIGqT_mhVPQiarXnZw7YB-o5PDe4ghd3jWsQS-ASVdOacRtcLqTG7p9iYvlZAOIPOT2fkUbouev22cv8GFAB7S2kz5j=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMK7PzlXBll3aId7wDkTUhBNPVx3IUnWtMaNqUX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyeuabGhTjL2SlFsMFoXeoItBjNIGXX1lXUyrsjWtI-iXR3nuE57uhqg77Fy1Dms0xlkt4BkgXlxJVqHnqb8usWNVhfyGXSl4QDp7OrLJqesBPS8aApS4woWaG4V5S2cInOclzG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSykt04RYexcf_eCKwEwTUhhbfy-Vxv6Ic94izLtCXf2sSZ7sG0EXMSbUTsnDXnrBCKQXRY6miW-zK_ieyWsFWypEZH8ZWLMGtbxYPc0N6UyyM7UXnwhaLcLPJ2PHo4QnfTcOLDO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy4SdpQVnestovbmIU_VIV8Xi2aR2P1ZAAuv8SP7LqFEQRmyad7S3MKyeKdFJ3nLpmyKSr1pAwABvNix7OligAFhVTH2EFXusWyQ6nhOkqVJ8dmR3p5En0kG-3YU4ZcvXomjHvf4g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy26eSWG114Vf1SL96opaebdARKr6t02aK6iV6xB4iSOMLTV6QBSTve5IN9PU7hNrC45OBP91_Aa2_Jzwhu2MUDXNGMHDcld4toxD6Ulc5jalbhMlFK1KBPDDg2nhgRAWbfWFrrUA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz2JX_6-czdBccyb-6fnAX7MmRkFNUFS-EqSWMHTJvDwh4ms4SbmOctxMOo4GrHDeeYRHTr3wTt5UnXjL2xXs2wyA9zVLnqlyX6_GN8mRkAboAu8cnno3tkDT3_6sLAyoFdFBT3qJhp9co=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwlUbQ_D2M3KaCf9nV5vR2w-JvjMHnnxUiJMm5FrdHPqyj1_P0aIWCYZnipkNw9GAsakb4UZhGHvfRbQK3cArB7zmV_XQVZh-AYiZ7qVWaWYba3kQlAbtRFV2o8XCiMvl93bhEB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzYwayOmFFLSDvmQVvORdCRaNFwwdTYJ-6oVzp1eeQIBJu3Tb9yi2v1O4IsfUIdgsRHkiWcJWzK2PVGHcZOYEShAX5rqt2fVZDTSQl7nhfBQZzeM4RjpmtqcbTw4XqEStzi6h4TR8RReAtW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwka42WfbvZ2yBPZ5X9YOC54ZaTp_n6LDykc3oPREvyQBDuddf3FTeuCoE68CN8mS3L1RtxUyA1_cxkjz7u8vzkbSNjeI00n20Thk6rVCC4aByRBmqz358RiufEy2i4dHDVBktqB23AsJV7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP4GH2QXOjnpTo-V8GGY7nVf-5zcyYdpwf8DiFG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwV0r9p9e_VXAKXdqL2UE0YUDbXgocYh4gM3mqOWU7xnT-MPDslF5_OSe4aW8eV9JxiGCVcaAlpMwTMPpmfMR0v6r9vuNDGkZhUUgUX6eoKtcu2lumAj8aMYB6C7dpfCC2_klHc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxKDvh8Xrl_afrQ2VAZ2SvSZ9VR-4rwNZamnqxFmvB2Zm_bNCQx6JFMKUlmlJDK6jiBAgrULZBpobdFZQn6CjE6VKlVpkgnxzxhvpkD2P4OqKG59zh7iWvou6rqP5rGmYKiXw14=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwsX8yASjQJ0wnx2E7z-U5WuhwLnd4MyWgJY8q2RTwlXwVVClE09YtMvKEBffj0-R2PRFeuMyj2dD-Fk7xxlQAJNAC83OquyDTu_Y48FOJF1K3soDgyK-E2kbb6HwvyNIXP5Qb_Lg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHz3K1SsgRhYJaR-7wqukTRTn-qU7M948inLbEbYyt0qFCEaRPkv3WvYSxIXfp7m0OLZeDsc7iWX-F6SPNI0DVi_TQyM-pnuodScfa548vaM9Zt_vBAAC3THGrPvN0FFAT9RtUng=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxO77bq_1gp4EQRQw7Ow_uE6qannoVmh1ER_RM5Rhy8cepvc3YsKJVyaFI2EbfHg675P5W9f_OfJ3Y71MI164jke82WDkiM5f6ozrT-1jcz0D_49InhD4SchQnhA8vd1_Md7du36g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzsuhzBtYNF18WJ0JUwZPLbjxy4VL-wnne4vidaXz57rtw1ryCOebAGSbUG2shRZANWjo8ShA25iVObcNxM1AhKh1LvZC6v3IKBAQlfDlNSnHF5uFq5iO4nYeVwkbs_epAX0WZi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOLaDSLc2LuDpHOjB9mLV097GLEF5_s6-Abf1r5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSH7gNdNo0pG1dlcPqCbSnlW56M3Q-eK01s1ZI6D3UrpkModaxwVaqvzHkjwSTFAd2iBam7XNJX_RKOxiVExVK4jbY-QefVu9RarABjGm-O3sXR8a6Za1KxNpS4xX35eZ8Rqsv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzxcvrGkitxQL7C8QgEJNfSd439jygP7CXgbD-7hu-mC6ieu9grf_5zfrdrhaekb7fImHCQPbpy8tMdpmq3Qcl1TOTvN5ZhfHjVAJHuQUVlXUF-qk5tI0kLHdl2WnXArRTdFSRF=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Nam Đặng",
+      "rating": 5,
+      "time": "an hour ago"
+    },
+    {
+      "author": "PhươngLinh Phạm",
+      "rating": 1,
+      "time": "4 days ago",
+      "text": "À dạ thì con khg hiểu sao dg gọi nói chuyện đăng ký thì cúp máy giữa chừng không có 1 lời ạ, thật sự là không có lịch sự ạ"
+    },
+    {
+      "author": "Annina Guttormsen",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Trente her flere ganger. Har alt man trenger for hele kroppen + massasje-apparater.  Betalte 70.000 for dagspass. Anbefaler dette stedet dersom man ikke er avhengig av helt moderne forhold."
+    },
+    {
+      "author": "Jimmy De Leijster",
+      "rating": 3,
+      "time": "a month ago"
+    },
+    {
+      "author": "Kaitlin Grace",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Nice gym heaps of good equipment. Day pass for 70k"
+    },
+    {
+      "author": "scott lewis",
+      "rating": 1,
+      "time": "4 months ago",
+      "text": "What a joke. Charges 550k per month, 5tr for a year, has no Air Conditioning, small and narrow, rusty machines. Very outdated, VERY HOT, not friendly owner. The big pretty gyms cost the same but you get AC and wont get tetanus from the equipment."
+    },
+    {
+      "author": "Shawn Le",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Old school and rustic,  love it"
+    },
+    {
+      "author": "nozon",
+      "rating": 5,
+      "time": "7 months ago"
+    },
+    {
+      "author": "Marcus Latta",
+      "rating": 5,
+      "time": "9 months ago",
+      "text": "Best old school gym in Saigon"
+    },
+    {
+      "author": "Matteo “maritoemoglieinviaggio” Bazzanini",
+      "rating": 3,
+      "time": "9 months ago",
+      "text": "Siamo nel distretto 1 di Ho Chi Minh il nostro viaggio continua allo scoperta del sud est asiatico @maritomoglieinviaggio la palestra è molto minimal un po' piccolina e piena di attrezzature. Il proprietario è gentile e fa anche da persol trainer. Il biglietto ingresso è di 70000 dong circa 2.5€ e secondo me è troppo per quella palestra ma credo che sia quella più conveniente della zona. Nota positiva non c'è aria condizionata quindi per noi era perfetta."
+    }
+  ]
+}

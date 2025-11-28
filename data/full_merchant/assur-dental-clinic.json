@@ -1,0 +1,101 @@
+{
+  "url": "https://www.google.com/maps/place/Assur%C3%A9+Dental+Clinic/data=!4m7!3m6!1s0x31752fe29b3f28ef:0x8c490624bd2fdf02!8m2!3d10.7662816!4d106.6821128!16s%2Fg%2F11kg_px1j3!19sChIJ7yg_m-IvdTERAt8vvSQGSYw?authuser=0&hl=en&rclk=1",
+  "name": "Assuré Dental Clinic",
+  "address": "2A Đ. Nguyễn Thiện Thuật, Phường 2, Quận 3, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 59,
+  "phone": "+84 768 918 999",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7662816,
+    "longitude": 106.6821128
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSytq_3A-pVz7F4o8AkZ-2OoS-vVGGNph3DwrdSzIf26zlZwZf-riwxyCSUIwUKu8Sr0Vq6oqgH5ik4gX4EW7wX6d89k2PSXZwioGKyrxm_3OpX_t1EVDG6iL33FSFVEZ8Hs7plisQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8aFQI8TQvRMksTAxcvgnJ9REJ8H92-Ri1R5EQKpawFPjinbVoe2MmmCP0cBUp8Fkw8rRRzVkSLCgKX7_4quo82QC2h-7FxT7TUflZGCHGSuIevxt9T2DovFjQk6xZE3a7mK-M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2RZ8hZ1G9JrzumHP-HTacBAJVTaDOqbqfB7r6gJlM5XrQbNIAeIzyvwKz38HJjVNMjXuYwZwDTuEXo-NoU7xgtgmotZ-w_nJX4lPAMR7PKPclgg1eDm6XQDuDf7sgAXNUhPsUSw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzdlpXlQMP90QB9tK_vVgeXkselTZ71q9-P5FmUU46LBuzmLCdukb9Xg76JUdBufO_-5ac6CSzF8eMqhRwY6iyp0o1_rHZajnAzngTeTWADGCpNDOcKS36RDw34FmgLTDHuHc4t=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwPWKJgGto1vTE8BI5CdKAhHNygQq3VUBkmshibIhUY4xv72b7s01nJLbWPNj4XA0m2S6GVo7VenJq2sf6W4gtPG4kVkHk48iKwFRZBupckbFzStbdXnMTChzubZEEL71Di56fn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwiPRTDrvxFg49wbh7d_92xYTy4RyrzEHN9EFZLhPTtZwcxO4EwpOlQkbRBNpOtIS9c-Uw8KazdK4YEu2QjVGyrH0mh-fUFNoqcw09Tod5AgqAeUTc4BmEVkPmzM6QzPnOHCJds=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxzBtbr9uNESXK39sFXfWYqX9X6SdR5ycdq_Yk9C1AqJ0GzbJxbVVVEacDGYQtldIPfFXSk_0lC-AZEvh4RWXMcfg2nMVM0CwAMY01fsaW8kEfjlaJ0lz6y9DSMyTX49HDIkUwn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOZX_hiyHci8r-obnzvUP8ZgqHXb8vkPjrVH3Pp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNfGGbgsOQTgrL7c0aFfZcX6u_9qo-D26cpPg_e=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMC6vxWz_wmQ9Rgsev4LT1YlmWHy5OkhRN6t5ev=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPnHQS8RhpMvrBrsHYC0URf8hHf3aGMGVgN9DVC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO9c07cL_HGrCgiXSNvvzr3W_uw1UNjE5X2YG5Z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO9Vu9Qfp4MJRMER2I2qQboa69DtCBpH8hJjkOV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPA8chBK_XgL8qxKsrUJy6yzFuH4fIRNHkdQNE2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPteUKogaYAVgQl6Cp7OWewPuPeZhayhdqiDRUI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNXMTBZi9ZPSRfK7wM90ocy0MCE9y6GEYM3wBAB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNZvlNh7bTmFDNU0Xd0CsEIn-2N1zftsKnMm9dB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOG1FXyo63Qu62EkI5BiX44zq1eS93WkQFohZ7s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPbPdSY_Fs9aU3zM9gmLMGXYU5WWp9kTusmQPI2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM-jWTurPs-ehlyURrqdKT370Ga1-xTD0D5J1Wb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy2BST_LkmQEGfWlaFJvVZUZ_huStrnXT11ZwN7igVFjSWxgjUJJN3E6q4DrQ_VBkxZWi1BWfnLW6grq2NSDj99mxxyzs65yUCaVIMbzv20u5auZE6bOrfCjNpLE9K_58zgcqq4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMMOK2jdqMWtN7gY8b_ydZSXaNLq10wH3VrcadI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMREO5dbA7gpIK0au2r4Y3KMAN14767AKPYdKRU=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Duong Nguyen",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Em cám ơn Bs Hiếu và Bs My đã giúp em được cười tự tin hơn.\nTrước khi niềng răng, em còn chưa biết cách vệ sinh răng miệng đúng. Sau 2 năm, không những răng đều, khớp cắn được cân chỉnh, mà em còn ít bị vấn đề răng miệng như trước, có cho mình thói quen chải đúng, dùng chỉ nha khoa đúng cách.\nKhi răng ổn định rồi em được cắt nướu, mài xương để chỉnh cười hở lợi, trộm vía lợi lành nhanh không hề viêm với kỹ thuật cắt tay nghề cao của bác Hiếu. Hiện tại em đã lành hoàn toàn và chưa khi nào bị chảy máu khi đánh răng. Ăn uống hoàn toàn bình thường.\nÀ các bạn trợ lý cũng hỗ trợ nhiệt tình, dễ thương lắm ạ.\nCám ơn Assure Dental <3"
+    },
+    {
+      "author": "HẢI NGUYỄN HOÀNG",
+      "rating": 5,
+      "time": "Edited 2 months ago",
+      "text": "Lần đầu mình thấy phòng khám sạch sẽ, máy móc hiện đại như thế này 💯\nBác sĩ Hiếu rất nhiệt tình tư vấn cho mình cách chăm sóc hàm răng tốt hơn, còn lấy giá sinh viên cho mình nữa 🤩. Các chị nhân viên tận tâm, chu đáo.\nLúc cấy ghép implant thì bác sĩ Hiếu làm rất nhẹ nhàng, gọn gàng, chỉ đau sương sương như kiến cắn 🐜\nCái răng mới trông như thật, không khác gì những cái xung quanh, dùng rất thoải mái.\nP/s: ảnh phần hàm của mình sau khi cấy ghép implant răng số 16"
+    },
+    {
+      "author": "Linh Ngô",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Excellent service and highly recommended\nDr Hieu, Dr My and the team are professional and dedicated. They took good care of the patients with full support. He showed his empathy with the patient and provided specific and visual advice, which was very helpful for me to decide on the treatment. I got my brace here, and now I can smile more confidently."
+    },
+    {
+      "author": "Hạnh Huỳnh",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "Dịch vụ tốt, bác sĩ nhiệt tình"
+    },
+    {
+      "author": "TRUNG HO",
+      "rating": 5,
+      "time": "7 months ago"
+    },
+    {
+      "author": "Georgi Zhelev",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Hi there! A visit to the dentist is hardly a pleasant experience for anyone, neither to me and after having been to 9 different dentists over the past few years and having had a lot of trouble with almost every one of them (except two) I will allow myself to share a few good words about the Assure Dental Clinic.\nI give the highest rating to both Dr. Hieu and the team and the clinic, as in my opinion the service is at one of the highest level of quality and professional .\nTrue, it is one of the most expensive I have encountered here, but still quality has its price. Although a high price is not always a sign of quality and is often deliberately inflated to deceive. I have the opposite example as well- low price for excellent quality, but this happened to me once during a business trip to the deep countryside and this is an exception.\nSo I know how important is the information to prevent us of mistakes , therefore I ll continue to share my personal experience. Since the process is long and not over yet, I do not rule out disappointments in long term, but at this stage everything is going very well. After while I will write more details."
+    },
+    {
+      "author": "Đặng Trân",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Nhổ răng êm ko đau"
+    },
+    {
+      "author": "Giang Vo",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Tôi cảm thấy thật may mắn khi tìm được 1 nha khoa tin cậy ở SG. Bác Hiếu, bác My với tay nghề xịn, đỉnh, quy trình rõ ràng, tư vấn kỹ lưỡng làm tôi thấy rất an tâm khi làm răng ở đây. Sau khi làm sứ 1 cái răng cối bị vỡ ở vị trí siêu khó, tôi đã tự tin trồng thêm 1 cái răng nữa mà ko sợ đau, k sợ rủi ro hay biến chứng gì vì tôi tin tưởng tay nghề của bác sĩ ở đây. Bác còn chữa lỗi các răng mà tôi đã làm ở những nơi khác luôn. Bác thật có tâm lắm í. Dù giá nhỉnh hơn chút nhưng dịch vụ rất chất lượng nên tôi thấy xứng đáng với những gì bỏ ra. Cảm ơn bác Hiếu, bác My và các e trợ lý dễ thương rất nhiều."
+    },
+    {
+      "author": "Nguyễn Trọng Luân",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Lần đầu tiên trải nghiệm một nha khoa tư vấn kĩ càng như vậy, cảm ơn bác sĩ Hiếu rất nhiều."
+    },
+    {
+      "author": "Minh Khả",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Attentive customer care. Overall good, smooth."
+    }
+  ]
+}

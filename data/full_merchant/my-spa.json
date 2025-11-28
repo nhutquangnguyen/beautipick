@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/My+Spa/data=!4m7!3m6!1s0x31752f489196bdb1:0x74dc420e430c1f69!8m2!3d10.7789905!4d106.7035965!16s%2Fg%2F1hc102h72!19sChIJsb2WkUgvdTERaR8MQw5C3HQ?authuser=0&hl=en&rclk=1",
+  "name": "My Spa",
+  "address": "15C4 Thi Sách, Bến Nghé, Quận 1, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.2,
+  "total_reviews": 850,
+  "phone": "+84 989 973 309",
+  "website": null,
+  "category": "Day spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7789905,
+    "longitude": 106.7035965
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipPGrs1AJKfcd033iepn6LSJU31y5nZqsTvF_mhr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNBm2RKOJ2t7U1m_WhD6Shcd96avn60F6fWglDC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNNKAPoLnif87PjiBGvDpxNpDKVre9mpSzUiQ57=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOzFY74L-j1k3_R7NplnID3gBj18cvFxd2NLrQ_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNhpcZFlxJt2rBuBZ0CrCrHruXQTPmm-dk6pG3P=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP4laxrhEMccVZuv8nh4z2Jq2w1c-uPBR3uNtHq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMq5O6cgLbJ3f62Sk34OUgbQq2w4EA9j28XSfwD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy1faIbGHMXfdgxtWh1-jz_Z4zRlat8RZIC5mCNHd_206yc0EeIKFBmQAIh9NMLli-FPC0Z0HN8eWKZsLiuf01AXcoNHvILH84V2G8a5eW5FDWgEkFqD2CYH2hMkqdHGk48lstg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO-E0_FPCz62HfvUVpKkifGxY69789IIjnfC3qP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPe78_-GesUAgemWwR_-btxofB7HDIkQQYU6ElO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMlPDsgltcLlL_1WPa5JlhAkEszVxSU_i6rRGEZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPbpKejw0OVY7Zz6LjVdgxYQin92vPWwI9AZc9w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzNo2w72MTzaogF6mp14Bs2LIjksd6pSs0B0VdxFoK0QidzpVmJ6aQIAPvSUwrxQaBREycvsiSTVJfoFatQKDsPOuTp9TMXxQKX9zmJOzB4vHRZGx0sVkMVZQQyW-hSeD1rBnw4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMakqEyr6Y4C8SkNgp3Amfl0w_EbZRo7sx1Gnph=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPJfF24tUh3z4fTU0XXkiN4_XkCqs2wL1MkXpHR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN6ypomzu74h1xqfwKVDhEAZnIwuWzzlSVakOB1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxtQo8Ttd_3aCaNYiyyv_i0AEMLVXuyVjJ8qv84Uks_oTMtOk5t_QmVbDy97Gv15TELXdTCrzwj6QZAg6Emma5ADe6sXV288KM5of00yuf4LUzlovuZFi0kwavNyYcyeb1mFG5n=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMPmlv2h2lp48swNELYU_pEWR1NwDUfsOFdaLhe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPbMywksOB6nN0k9BSPLwktnbJ6ICYTQEhrrtrL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMDdtpcs1_0loUX9Wrz7wWZeJfaVCHVzJrmQ9YK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVG9HlHk_CjgkiA7s5uyYd3kistm_03_QVDgn_1JyOaEGhAwLzJOPiNVOU_QedXl8bTYsvtHUJumEAEFWvlkAbo_6YVFfsOIN8w_jLCYbfmrpNFkhdvCbwMTDEdK2MYbJZsXMlyg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPOT8UhJfkrify_93CDl55eEKPDW2woZpKUV6uK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOhApMUQIQe6bUEZFXDp0QbmNtK4r6bCITATL4o=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMy7hvfEA_ffOa-Y57j9R5gLJoksdUdL8CbAQCz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMMc0Tn91EWzEFdojm35tsW-uJzKoEiSCWAlHYP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMvZYezaHjw2JHoln_t_ZXaBSOTU2Mgm9TC6nZY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzO0jVRB45pSDXoisnaiZOvlMpL10NjBIKtTa7GX2TzmFIcGsNtPVILA72shLclAqnHOL3GL1lHX7vIz8QbI8YdjVo4XOCACh7W_DtcdkasFsTR_k7ryi5EGziY63rie3uFWgJo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPsjSa7ftsNZrc75zx2Z4_oDRsh3VWjI_b4RaMe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMT96IW2gvNcVrbsQs9oyxrLYQKccBz3MIlugUf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPm0jMWcLgmCwuOREKq3GxjgtdzJKivXDmcSZbK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNAnbP8eTvjUMGVJLuPBfg40kAhIumCFV-oCNTO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPjNra7NNcid6xDDbsAF3jWy2YThXM5ggwj4eVW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNwDyxs9_ngUQ2wvWgAuLg3dtBa6pZZvn_jNB3m=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPxC_i7WHwoLeiobcas4zJyg7zRG45rOcC3u6J0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNULa72K9KmfvS1yc1-Q9HVZnE3IlZq1OAi28L5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMEhuj7xyqRmcBvKrCHzg_ry5MFlq2ETkpKWCJR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOAHjUNKMssnZMA99SzNtby0ptUgdL8LIXiBtLK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNEKBR4P8J-8BNwfBrdgHsXyO2U4tA-V0zHpDfj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOI89W6XL_QwQy4Q8-Z0VKl3ibIhQl87ZsPxhg5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPJtWNQ253sl2yWvNshghaGDA1ttQGlF5Yt9H3cQs6JN8BqEYKe5U0zFsW9yA3DbdvokQ4mrSMfy4k2MeblxNT3FGL17ozRfSnDkiHfIoflSuJfFh-gLezKV8G-q4qpIG5hAk=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Olivier",
+      "rating": 5,
+      "time": "13 hours ago",
+      "text": "Que de dire de ce massage, merveilleux…🤩🤩\nUne jolie masseuse professionnelle, douée qui a su me détendre, me soulager des douleurs…😅\nUn accueil des plus chaleureux..!!\nMerci je vous recommande ce salon et la masseuse ..!! 🙏☺️"
+    },
+    {
+      "author": "Lena Grotticelli",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Most relaxing facial of my LIFE!!! Han truly knows what she’s doing with facials, and this place is beautiful inside with calming vibes."
+    },
+    {
+      "author": "Saya",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "安くて上手！ベトナム在住の友達おすすめ。"
+    },
+    {
+      "author": "ハシ旅",
+      "rating": 1,
+      "time": "4 weeks ago",
+      "text": "マッサージでは、ない\n昔は、凄く良かったのに、残念"
+    },
+    {
+      "author": "Nenad Kostic",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Great massage. I feel like reborn. Thank you My Spa"
+    },
+    {
+      "author": "hiền trần thu",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "Eric ANDRIEU",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Mon Salon de Massage Préféré à Ho Chi Minh City...\nL'accueil est très agréable et la Gérante est Super Sympathique, veille sur la qualité des soins. Les Masseuses sont très professionnelles et vous proposent de choisir l'intensité du massage reçu...\nAprès deux heures de Massage, j'avais le corps complètement dénoué et j'étais comme sur un nuage.\nJe recommande vivement ce Salon de Massage."
+    },
+    {
+      "author": "Black roses Lê",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I went to many places. massage\nOnly My Spa. Massage technique is extremely good.\nreasonable.\n\nYou introduced My Spa. I came to experience.\nThis time is the sixth time\n\nAnd will continue."
+    },
+    {
+      "author": "Nana",
+      "rating": 3,
+      "time": "2 months ago",
+      "text": "マッサージは良かったです。\nしかし、他の方が記載してますが、チップ、チップと本当にしつこい。気分が悪くなりますね。言われなくてもあげるのに。\nベトナムに住んでますが、こんな店は初めてです。オーナーは改善すべきです。"
+    },
+    {
+      "author": "Jamie Smith",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Probably The best massage I ever got. Great team and wonderful owner. Hospitality top shelf and second to none in Saigon. Visited My Spa in 2016 and again in 2025. Was and still is the best place to go if visiting for a few days. Truly the best massage I received. Will be coming back again. Thank you My Phan!"
+    }
+  ]
+}

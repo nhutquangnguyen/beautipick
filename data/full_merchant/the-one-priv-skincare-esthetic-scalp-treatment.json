@@ -1,0 +1,91 @@
+{
+  "url": "https://www.google.com/maps/place/The+One+Priv%C3%A9+%28Skincare+Esthetic+Scalp+Treatment%29/data=!4m7!3m6!1s0x3175250013841e5d:0x9863acad6104523a!8m2!3d10.7845704!4d106.7464742!16s%2Fg%2F11m5r9zhrn!19sChIJXR6EEwAldTEROlIEYa2sY5g?authuser=0&hl=en&rclk=1",
+  "name": "The One Privé (Skincare Esthetic Scalp Treatment)",
+  "address": "Sun Avenue, 28 Mai Chí Thọ, An Phú, Quan 2, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 42,
+  "phone": "+84 938 591 313",
+  "website": null,
+  "category": "Skin care clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7845704,
+    "longitude": 106.7464742
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkv1aWCxa9fRMz8g7t9lU9hzMo3xXFSuHsikB2p4wMN_SagncG3crmBC7-7SCIAJZAaBZgTxAvqQyP5U-hhNY3OhlYzicB4GY62HIPauRy5xBlMXRiZGx8mZ9CyVaQwW9XLqSN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwJ7FTYsudsJEmOnzlklxgJnWUqIS8iiNQYPlaxwft5Ka7y6I4nyhXR6C0MfmsHPjw7MzZ5vs3DSvfxq6gA1nwU8TrxLiX9TjJU6N75JorMke-oDj-MBZ64-LJKSnmuFMnyUO1s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxakoZXKO0LgTXDQnY_PpPrikh66scrkJcRJpDHt6A2Jci17zfk3BgsRtXayCvAitc4oNp8YOo5EV-LgG6PGrSBcJh2-L6ZQAKfjT-qlA6Zbctedyb_VYNubr2cEzacsAObc9hIfw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxX7koiudnScUapMQvEoghKg4VtKwf-wFc6bdcT3PIs4P0ks2HW1p2XLDGvNogFWARc-wOr_La1MHlrX0oANG-Ch2uaawRrj9x31gYSkNhGZssPrwWwE5hcubRXVpfjptUbzq4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyuzOJfQUU96h6n1h6gPYwsDOo4a__RGCPh-B2k7V9AVqbiSbPRBIhwK9vdc20xeltRiRUMUYQmAsnmDiFRzdbxQ0Bc_qLbaXE7n9cDdOULmFDL7y_a2xfORS2Ky3tzUut_BFSPV-ppuSsz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz15kmRdoyUQJPCZFs-UM0unqLXRcl6kcNvgbecJrIh6IwOERllZ96ZqKfYG-T_vN3rAsT2SU968OJYGp1C9zzdt3sYjUdOVr2la6_SNj-w_IkmkkmID0EBVfQZ_ON6RBjOrNH_7zAkQjnd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx0fqynGlCsxP489PgH8P4D9xH6t1_33JtJaFX3r6c9dR25huPzYOsJIyFWeM7ZZFai8mm55A1uLU_fn10iJvPs_1D7dE7UmF-w_w8z88KIiF3I9qnyz8NEyTEZMvik9s64Q10=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxPpzJggyvuX-l3umkhJ-AVb1zPhhmq1sHAselpRdka86fjHx1GZuQ6_H_3rfmRfKzc-BvrU1w7XzfovFXjNz6YTjCbTA8lusm8wPzaiLfrAcAIQTdPJTwsrQ9nyH2gs1tyJ4_Nv0N_dXpK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyRhGsqmQcvpaGQMe-sqK1MpzOX1KKR5_nvlRQmz1yx_Ffwhc0nWlzx4J8vGDf_vX99vO2ElSVbuhGG4cg3LZtiRRoPjntlYI_-xpFTDMLW82kTgwEHxtRE_O6Qk7QpVmWQZSEJy5LZrdU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSweA2eZxf_G-MuDOyoNBPc8_nEcK4adKKBvtzFroml8raMdXzQdOUF5_X4fo_cnCJ0GxPM0Hip3yz6yvr6V_kMF8_oYorpWLTIoBxp7gaBtGIbqyaOi-66EeW13SMvYL-C5dCajbA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJSBqNnSOL0S5pCNhAulNP_84rl5-pTBa0Lxg29H9NB9kZWUSMrHWDNDXmGhocApdjmcl_aKAVtcvvKLuoyXNJO3Y1vIAN5RKSuSZwG7rvy1zk73jsyGs2j5jzgwh9MJB2G526aQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwLb4DGTK-U7rvkKM63yNhzW4LHuhBGbq8KmpjmDhU7wJk3cMflaShkUIVE1mg0gAveTgQ9XXTxDH27X3zo-BmlkcLmBHpWildRQqDBSCguIkxCUv2iOHg1CHIXlXCoKKYQRg_t=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzNbBEuoKd0sBhsYC9VSj9fO_u9CF07WRrGojTNO6FV9V5sVhvM0Rb7kr1xAC9wjXbphZwpaDoNXi4iMk_S-zWGDvbz-M3WtPoIM4ekrPkLrz6JphmbnPgNpcuUUWZ0j01pv4g4DRQGFzr_=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Sara Truong",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "5 điểm không có nhưng, làm facial cực kỳ đã. Bạn nhân viên làm rất nhẹ nhàng, cẩn thận, tỉ mỉ từng bước một, sản phẩm và máy móc toàn đồ xịn, không gian sạch sẽ, nhỏ nhắn, chill, riêng tư. Mình đã làm facial ở nhiều chỗ rồi nhưng phải công nhận chỗ này làm rất rất ưng í. Nói chung là tiền nào của nấy mọi người nhé."
+    },
+    {
+      "author": "Effy",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "6 stars if I could — the beautician is enthusiastic, sincere and has very good skill, so you can trust that you’ll be well taken care of. I’ve been here 4 times and would continue if I had more time in Saigon. The facial is effective at clearing dead skin and the scalp treatment uses high quality products where you can actually see a difference after a few sessions.\n\nThe owner and staff are clearly invested in high quality service. I highly recommend this spa"
+    },
+    {
+      "author": "Thu Minh Pham",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Mình làm dịch vụ chăm sóc da đầu và kích thích mọc tóc ở đây rất hiệu quả. dịch vụ tận tình với 1 khách 1 lần, hợp người hướng nội thích yên ắng như mình ☺️ Lúc cần yên tĩnh lại ra đây làm mặt 😌 …"
+    },
+    {
+      "author": "Hà Chi Nguyễn Nhật",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Perfect facial care"
+    },
+    {
+      "author": "Soeo Mao",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Chăm sóc gia mặt tận tình liệu trình hiệu quả nhanh chóng"
+    },
+    {
+      "author": "Hoa Nguyen",
+      "rating": 5,
+      "time": "3 months ago"
+    },
+    {
+      "author": "Au nguyen thi hai",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Private space, enthusiastic staff, very good service. Will come back again"
+    },
+    {
+      "author": "Annie",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Very good skin care service. Enthusiastic staff, good technicians. High quality products. Highly recommend."
+    },
+    {
+      "author": "Thuy hang Bui",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "Private service, excellent.\nVery good skin care, see the difference"
+    },
+    {
+      "author": "Trâm Nguyễn Thị Nhật",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "Very good experience"
+    }
+  ]
+}

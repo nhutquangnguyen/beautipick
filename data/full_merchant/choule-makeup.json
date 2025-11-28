@@ -1,0 +1,81 @@
+{
+  "url": "https://www.google.com/maps/place/ChouLe+Makeup/data=!4m7!3m6!1s0x31752f475aa3a9e3:0x32e772630b1c5f82!8m2!3d10.7807351!4d106.6758429!16s%2Fg%2F11kj9jtz6d!19sChIJ46mjWkcvdTERgl8cC2Ny5zI?authuser=0&hl=en&rclk=1",
+  "name": "ChouLe Makeup",
+  "address": "397 Cách Mạng Tháng Tám, Phường 13, Quận 10, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.7,
+  "total_reviews": 74,
+  "phone": "+84 397 779 868",
+  "website": null,
+  "category": "Make-up artist",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7807351,
+    "longitude": 106.6758429
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMHIjcNvLQ81xftY-wSp2cCShcSVl_YYCG6CH_u=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO0mkTWGcoHWGuYeEEXXV9dPKhRXlBediNc6uCJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwDt7HftzbgfmviCka6bCdUetlfgQfecbpBmpdR2Uoj_8Y1PJF_TMI_Ux8UmSE3h9TCcUslo9kenenzOJhHKeMTrrR51BtMEDypCzPdsi17lscuIwWnMMaRWFyTP2lUw_XqyjuH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSytv1Ufy6Dyck1YL-kWhwuonDdoe_HjOzTISUuyBB6XhOPhu5tjx3N6sEEZWdVnd_KDcA-dhRyxCGQoiHr6Vb7zE_S9pwPTDaJSTrmCOZT-Q9YFv-TH7pire0vwQlePVwtdZK9j-g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkcP_lh4-O_aE61LleEeSFuVlxeSVx6CY6T6MEq2DHTlqiXA5_ndTVIPw8W8i3uXNNntM7bJxDyLfBfe2bOyLsDwkxRc-pXi36kbuMXlFdYwc_oeaCPc_r0t8uJKl85MWK6og_Aw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzRmFmRV9ALJDkj_qAhEzEbP_Oh4rnsqhpEvJYW4l0yF9ggkX4Y2b4bXwSqnDhvcV8Fi2pqyNq4PDyOrwaWco3nOP0UQpvzKNstrzKRw_OX7WsUy99hgMj_JunXA2Ky85tQY_ZHjQ=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Trinh Yến",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Dịch vụ chuyên nghiệp\nNhân viên tận tình, dễ thương\nMakeup nhiều lần rất ưng ý"
+    },
+    {
+      "author": "Dao Nguyễn",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Nhân viên chuyên nghiệp, thái độ phục vụ nhiệt tình."
+    },
+    {
+      "author": "BVBD TQ4",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "khánh vân",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Mình cảm thấy rất hài lòng về cách phục vụ của câc bạn nhân viên của tiệm"
+    },
+    {
+      "author": "Nguyễn Thị Thanh Tuyền",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "The makeup girls are cute, give good advice, and are enthusiastic. You should come and experience it, ladies."
+    },
+    {
+      "author": "Thoa Diem",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Great!"
+    },
+    {
+      "author": "Thiên Ngân",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "Thảo Thanh",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "hien an",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Enthusiastic staff, beautiful makeup, I am very satisfied"
+    },
+    {
+      "author": "Bảo Trân Hoàng",
+      "rating": 5,
+      "time": "a year ago"
+    }
+  ]
+}

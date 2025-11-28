@@ -1,0 +1,100 @@
+{
+  "url": "https://www.google.com/maps/place/TINA+Spa/data=!4m7!3m6!1s0x31752f0055394c2d:0xe9eab023dba89b06!8m2!3d10.7732819!4d106.6959548!16s%2Fg%2F11y44p2c_9!19sChIJLUw5VQAvdTERBpuo2yOw6uk?authuser=0&hl=en&rclk=1",
+  "name": "TINA Spa",
+  "address": "164 Lý Tự Trọng, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 333,
+  "phone": null,
+  "website": null,
+  "category": "Health spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7732819,
+    "longitude": 106.6959548
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw8lzj95QeQ1-Q_z7HTNKF7yZq_R9mrTZzq-BlJrfemy862AzOoQ1s8K5CW1ytbsFDu0Py7v55yOWjcABr7Vx9sxKs-4bP6rW2KY0oAfPXYQ0698PP1nipt3OVqYLaxIv1bDmeoUQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSznyBNrV7_tQhO6CEGejmGSsBfxw-DzBoatr833u2kVILtnx_X8IupWfZ8WPZzk7PaUXEtuUXQdoX6e6-zc1uvLHNsEji3z8mqAXg0HcRouayMjAbIh0pAIZ4uwLkBvVMFZVgAK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxhEyLx9s9Fi4TJj5BM6AGQHSh97hVyD5x2Xwx5xAdngs53pWGqrKpyRJD6Sn72b61amIBWnsWuevNM3e3spye6SkANmF_YRbh-CFKPVa1gAkGFz0C953sat4RpF4jaLDvZZYcV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwxZOzq50IIMrSxky-MJPp286knJtqxfx02j4Y1Njp6jMYuS1FMpbsVtYTupo8n6IH9XMAxMCjNM83K8HVWq9EeWQo7PGsFB7B2yOsCHz2WWmd7PDbShwZWKCIX9javSWmUchbe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzyNiLqfvPxSDWmATuiso7EKy4dSDXyziPgvYGrbJ9YdkStNc4qb3dL_x1dsYogyiVtIEPN4poQ85e_3x3QTKl3jD-_SlD3YO7Q7KnaXdpWEvc1LhfXvLaz4sYfhHK-dk_Pzet3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzAe3UHOrxPheu-lMGLID419AvaK9S7IjsC9_ZyQkL_PhQYU0mZsx97983h9akGEomDW_7JwlHAgsRPzh-KcRXwlKbmcWGjUUUULSEMhgFqdntEoTQMUZYBLOG1g_H6im35Xvm__g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxa4kbsn52GqSaSiR5_y7xO1BUUSGxVRihKZaihUDpUD0K-G6S99B76uEwT5H-z6v-h0EwNynZxAbIyQk31cvQT3_5lRuPir9oPV9JvrJVtbp9AlNzmw1R_7jgdaWYf2xktmsAMYg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOJMCNvFJZNkHOnpF09-eGUjTIIUtdal0i0XL4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlzfV1zb31yINazRRgjA0EQH44cO5xEYgfef9ur15bhkjkJiO6Drhta-wAGMyfIyZo1pgFbNztykGCLeSMzntw9ZNBVPGuYfggzVrkwpVxUH8BoHaaaHx5-ZAQs9-amKuicLo7-A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3_BA1kpISBx73PdaxDDgoVFZFxQw0VjPdsKzJ6oDy9kP9U0ul94CbznQSrD1CgyFLiaOwyrVk_2B7e_wwGmKIyDYv6he9uKe2zUTbJnFjCvOU8Ap8-FQacbbpieWrFokjF4NL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxuHJ3Ob08sHJJAs524xYL8I-DsiBuXUYHVSB9YFiT_VkA-NW8QBm-lF4cFo6FK39Q_5aans_IRYoNnrrCGZvD__BQiCXv_5dM9SRFjnyeUbxcvT_axyX4V_z9zygskfyENNKs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxgt7dg7Y3Hf32fk-yiFgdNCVfaT5kU2VuMzWuvo80RwKvJwdojNUUCEg_Gb-evhp0LKAjOHxd5ig3OTvXPfBvi9PhjSAC4yPrubtv3k0U1y5hmsJ5WZ6PVHSAPr-y80vWVIKvL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwkA1K5DhXFKhZVgOiQJYWX1qgcXwv3Tf-Xn6yAxOb_or05DSHoUe8eX0uvGnxZeI4i2ch69IBzXLiOVn5wF2EU-daWIzBNIY1HOBl88sljTHMi6BhrAHoseFhvqrZ9ygHUnj8VyA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmhVoD8ifSNotupV1L_tgVshgm1gvg73n0zhAjRUupamnKygWoM01NBFMzJmX5TBCLL7z63d6qhBK81ezAW5uFj3vrGluhsQNzJGHZBypfgZDYskCMWNHpMS4k74pud48gGdt3pVRVP7mQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWpq1-3_9TKs0mvRWrXkd3fqIqXIdz4lr7V4WEAbKCk7qN1A1XqZIZrKB7vjxn0BFFsLlzpbx7SDTiyOZpkBHOoF1DcvKFUnqZvEEeJkP6s9hdkWfG5DbwlhNDoYwQtbQee5s2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx3nVuVylObXz1UMMzp3e0wPbbzYFrN7sxqqtj2xA5rauaz6zbX9iTpjyT8gajHi13wr3DweJqMPItgKdRgEdTH-OKbOGQ-Z7iZyMOK6nTCvMXzHdXRx1O_n5rAC01CesKuz68B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwCTcairj_31JxyiX-mVMT82_j5b2RP8Dursh3QBzyE8g7iaE68FQnv6qaEjVcv_isyUZH9aCFpEksxLehdVjajuPZzwn5BF2s3HG1OscmuuoRLBtMhgYdx9J2veOEJCZ-o0TKx8g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3MPOe17sPkTVJWHFdM6Pkl_fjRjBqvtmQr36Omt-3hHl56nXF89vY0ro2tigLiVZvoQ-mImxJ8DT3fllycFiGCyJflPbO6niNN0Z2WTMr9GDve7HFtUY01YFcSqzNy_bkQqU4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNN1tXi9-mJRHyOCQHTl-4kMv5dyMDi1B78Rcc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwIJLLRYto47BAMVuMGAj2Wj6qqbETJb8Xg63_y9MCS55z2QOoZHTly6I6qlnWBDSqZ9ftlETOe1C9c2dTWVqUtN_yBwt5q2vH4yOhwNZYtgyucZ9eyR-y2v84fn4RU-x71tT7TMA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwU9g8mD-Hvc-7jPQFj7Pr9U7DogtWZvwetqvn5CW-WsI_fFXOALwLpaTxKcoyjdcUlXCLppak5ksy-dAT4bmEElPn4gwN-ejTHsb_O5yRQhzc0YusTklnfUGg6Kqp08BBvHUHTlJMYiyk8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOwzhDlpJhsk2Qq7rEmi-FjpXn9V3guwuo-n68=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzDkkLFk36o0JdhNBaCiEcQr-PUfvd8QfTv3aLqtHNC2WmgDRzRghbDHtFlJlLCrkWDzU3BPIlpXffR35Em44TXKUsRNvM8HUyV9yxFjNmGN2AL_KyIUJcEeT6OQSccNdN-GPNG6g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP3nqFBKZ1D36W-h2mLXunomlpG8otG3vVfytg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSya6ffiQurCpfD1AdWxHtDONgs78W8-msUvE9uykOVlv_h8bpTw3Ir7ppmCBM-zTboiToCUwAFuLG_Kzb3ENjDW_2LL2Q0WeW7AF3WfoE6-7w6yR3HQtJQF_OFcQ7_7yOYfk3Qn2lG7LGyz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwn4Hkxowq6egHDFjIrfiHsMAN67x6BP8_t8JcvmU4xOw_9AQd7ZooW1IV-EeQ99ROF9ilohngeagDVhCQdSTyen4sGCrOLKkl5z-C63KDbxVq_MKK7ktBWcFVrK0J9eg-2sDK_3ehWLqD0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwxWpme0J4d3AFtF5ddbZsYZq04dioTY78LHYSUSzI1OEak_-Z7gsyfbI8rE5tmpXriTyuojT6NJoBoeNbvxNMtXG7G3_x9FMQFG39UcmuljvCns5fS1A0QQUf4eW4hY58TtcD2AZ6eTxPR=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Fyn Chong",
+      "rating": 5,
+      "time": "23 hours ago"
+    },
+    {
+      "author": "Oli",
+      "rating": 5,
+      "time": "a day ago",
+      "text": "Very good massage with very good staff. A very pleasant moment👍👍👍👍 …"
+    },
+    {
+      "author": "Christophe leger",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Một tiệm rất đẹp và chuyên nghiệp. Đội ngũ nhân viên vô cùng tử tế và nhẹ nhàng. Không gian tiệm rất yên tĩnh. Nhân viên rất dễ chịu và chu đáo. Chắc chắn đây là một trong những buổi mát-xa tuyệt vời nhất tôi từng trải nghiệm ở Sài Gòn. Thật hoàn hảo sau một ngày dài! Làm tốt lắm!\n\nA very beautiful and highly professional salon. The team is incredibly kind and gentle. The salon is very peaceful. The staff is very pleasant and attentive. Certainly one of the best massages I've had in Saigon. Perfect after a long day! Well done!\n\ntrès beau salon et très professionnel. l’équipe fait preuve d’une grande gentillesse et délicatesse. le salon est très calme. l’équipe est très agréable et à votre écoute. certainement un des meilleurs massages pour moi à Saigon. idéal après une journée ! bravo !"
+    },
+    {
+      "author": "Giang Lục Long",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Very good"
+    },
+    {
+      "author": "Thu Vân Nguyễn Thị",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Very Good"
+    },
+    {
+      "author": "Nguyen Kim Nhung",
+      "rating": 5,
+      "time": "2 days ago"
+    },
+    {
+      "author": "Nguyen Van Hung",
+      "rating": 5,
+      "time": "2 days ago"
+    },
+    {
+      "author": "Minh Quý Lê",
+      "rating": 5,
+      "time": "2 days ago"
+    },
+    {
+      "author": "Ms Luong",
+      "rating": 5,
+      "time": "2 days ago"
+    },
+    {
+      "author": "nguyen VanNhut",
+      "rating": 5,
+      "time": "3 days ago"
+    }
+  ]
+}

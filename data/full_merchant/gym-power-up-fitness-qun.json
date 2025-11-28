@@ -1,0 +1,101 @@
+{
+  "url": "https://www.google.com/maps/place/Gym+%7C+Power+Up+Fitness+Qu%E1%BA%ADn+3/data=!4m7!3m6!1s0x31752f28bfe8d139:0xf977594f503811b4!8m2!3d10.7805376!4d106.6807831!16s%2Fg%2F11cs3f1wrk!19sChIJOdHovygvdTERtBE4UE9Zd_k?authuser=0&hl=en&rclk=1",
+  "name": "Gym | Power Up Fitness Quận 3",
+  "address": "40 Đ. Kỳ Đồng, Phường 9, Quận 3, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.2,
+  "total_reviews": 58,
+  "phone": "+84 343 766 363",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7805376,
+    "longitude": 106.6807831
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipPJn0if_uGHkA0wtYdlO6LSnnIV1T7YH7599-00=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSziOnlbPsk-EmGUOD_g10vD8zTne25ihuPZRP5VRQex0ooeGqvTUO7OGAQQF_wTNyoZFlKgU-4Daxx0NZItCBPY0e9F5luEbYVPaCcRBGt3Zf1CLBbwgBOqdLn89FRm-LR7dJE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMeuZW8RL_dYQAZRKUcm0IybOZjNly1TN00ddZI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwROw4XKcv-Kl6pnQ-v1oEzLBMwfHouaiiBotAQYqfV9FARD6FC-SnsZX030Z_ecYGXbCB74faLUAFGtIFhkx96g3MP70qmQIOo8wpnaPdeErqv_ypi5rnrxfnyhHY4bysv5PfJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxq_sJZYV8CM_q8YWuHooMi-GUoKhg-kzgmsOCYd3JYgjGtz9pFXxjPONf-fMH37zwtkifWblH3RNNjlvLIpuaOftfAj3iLffMiZRN_ipJgNq23yg44ywPPCi5EKZUS6zcJ2kU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwkov8b_Q3nXUK128Ki1n0tbi8JcWhg8aYVMLo3ndQEiv9Wu5OWtlUmyHkEhjzhU4bWobCmMvNMno9jE8jj8vOQUPYc8FdmAKHNWXnXPqTqSYmTcI5uLjTp1ghEJdvCbUsiQd6CmA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9i4nlP7ELocMLTWflkk7_k8QbYNIrjuoL3dUqLWuELl88Uv_Yuy8GIsVyoeGE89CR6iUi6owKeqr9lHx4GOdA_1QrhmFcE7qYgVrqRaiguVS_Nrz-r2pt2wyngoZtcGs8NMq__A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyViDIV_OYIoDKLxhuSJ-35ozJ3pgaJ33Tpbs0DnekWgO0pBjsjo08OTH2-E-MW_aZqUYcNzFbRIQ8lBIUm_xyn-BjAlTlPM3MNGdErDTwgAwdM1StDBO1TrC4CcNBbsCdW7fJgfg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwRL9opZHT7ooF4kwOG9CrrqZzVtknlBR_z7Shik-FpyZ41q8LT39e95kq2MCT6st014pbbzcHSmXI2cJY1CXzrvVp2EXZMzAf1TkMx03UL_Lq_-umc4TZIYbKro278GcArR3f-ry-62C4t=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM1OlRdmb2VWz5DbS89U4zP9v7cSVL8nPbTJ2wj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzCWT1CJbs5fbCEYdjrLkJ7YQmHawBU4W4dYMWVoNmNCh239wd_qtbX-OO1W0wk0Vpmz2MBg_e22rHSQn9xyso_6IlhHyP24Kcih4e_SOIYIgTBXn5tMzhWz_lEVhkGpJvTs2hmvNKLyzc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyDVKpMroleemG9yxwdam4jqgz0B4EvWnyx1bSHc4pIzkOerr6YWen6_5x3poOi86AEmztWU1OnVGwhpfeoJxb1pUhf9MgRQ-qsL7MMiEI3IGWEus-zYTfzlfoBdiAyJKgro4S4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxWv_fcora6EB_-LZ9dT1T3hj5E0T5x5C59YBTcjKfAfVvz5Pt_AtprOgL2slaipqSdXtcVp4rNZHWh7h3pZVbKQ7rXIg-AP6eZlmoGDeNChSOpTazgGikTjQDtUiWvEcJ-Ytt5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyx2FqqYTs7yMwzvL8F2Q1F35m9pLTHSJ5JGm3xerQ7X21NjttB4kjd2lJIbqpJ6wjbe5XD4PXbh0t8e-ejWbbLaL4GtGYrcIfR-M2xoyrj2eS9QnBvSV5FOXB6RUlIUKd1oAbN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPpPFL9vtBbFxIDjn-vyBB1tHHejv3b96tt0Rwj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlAXShvpIrUocW7N78uYLxpwjOPNVgwFz8LLk0za0_3lAx8X3E8_AuQlXu03sTWjEV-hatry8Mdv7Wmo-8BU8Um4d4NkETH3Df6Uz_CgIg2AcjV3PVDckv5lnoJYOqpofaoP2r=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzn2cgReJTy7_PTMuXsK0TiKPWXAG2xyzm2tScvZJlCRmEt9sW-CF-0q_AOUgojEK19rBpE1EKfEvRqbVHOTVb_D5t_L3CiSFo9raun-z-_EGOfzv-JqjNchdZgV1JFgw7WueDm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNGqOs6M__HvmQs1f91JftdHBcpvaUDqdIkLrnd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyM2MaRzS5lv4MlBlinc5Nc2-hT4Mo3BgN4toL1nInWO47q48Z6anBxbjnHHtwliCttucLrX6jyPadd73_xQenrdx1muLJ4RBe52WfAPOKud5TArxf4RMNnMieY3VVTPdVUulgubATxMRxy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyabFfsiXgFglVwkKBPHFp-Nsfz0_nFrkx95sQfrgD8VBD6i16Q1jM7uPEflWwilrh6ac97nYnwSWKynKOTwsYt297wqGN-pkwbtbfmz9AV3m5ZOKPA7RAte9_K2dwah3aijPJ0cQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPzpwRYh4qSojuPLeNAdTwADFxRr1POyN0XwRqk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPXHwvUCcEjZnk1MgiUlN5mFsmBMmv5MLSwhzhj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO5EeesiPMqzVp9ttzBBeiF_KaLdYXmt1HQG33o=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNbL9fLHe7ZNrZQiQto5XGgfIYS4PQm21KNNcqJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOiV9wDxyvzQmpBJL4kmPGhmjbT1F-CDDftNxlE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMSj3bAXjrADnmiOV2zAkv-F_ZMMXPJ9sHBNzvQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUnq02pz6K4NduyXDfiBoQihcMovcV6VVX0LfWVDnr0OHeZvbjCdmATMz9ZlRkfQL_cqLqerU-voGnqn2VEUd77cj9JJKr2AuXlI-kusbVK1Mom4HoDSN2nqqK7BzrTh4Shqozfg=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "I",
+      "rating": 4,
+      "time": "a month ago",
+      "text": "Good local gym for a quick workout. A day pass is 100K VND and includes a cold bottle of water. Lockers and basic showers are available. Not too many machines but enough to get the job done. Dumbbells and kettlebells are scattered around since people don’t always put them back. Overall, it’s fine for a quick session while traveling. Motorbike parking is available for 5,000 VND."
+    },
+    {
+      "author": "Gia Nhu Tat",
+      "rating": 1,
+      "time": "2 months ago",
+      "text": "Em là sinh viên năm 2 đang vừa học vừa làm đã bị Phòng Tập Up Gym Hồng bàng quận 6 lừa mất trắng 1tr3 như thế nào?Biết đến phòng tập qua bạn em giới thiệu , thì vào ngày 8/4 em có ghé phòng tập để đăng kí gói tập theo như quảng cáo là 395k/1 tháng (em có ghi âm lại cuộc nói qua điện thoại và nhân viên bên đó đảm bảo với em là đóng theo tháng 395k-500k/1 tháng ) và bạn có hẹn em đến để tham quan phòng tập thì khi đến có 1 anh tên là Huỳnh Tính( nhân viên tư vấn bên UP GYM ) tư vấn cho em. Rõ ràng khi gọi điện thoại thì bên UP GYM đảm bảo với em là có gói tập đóng theo tháng , và em có ghi âm đoạn đó luôn, nếu ai cần có thể inbox cho em em sẽ gửi . Nhưng khi vào tư vấn thì anh Tính này lại nó là “BÊN ANH KHÔNG CÓ HỖ TRỢ ĐÓNG THEO THÁNG MÀ PHẢI ĐĂNG KÝ GÓI VÀ KHI EM ĐĂNG KÝ GÓI THÌ CÓ THỂ CHIA RA TRẢ THEO TỪNG ĐỢT, bên anh có gói 18 tháng và 30 tháng , gói 30 tháng sẽ là 22 triệu giảm 6 triệu còn 16 triệu, như vậy mỗi tháng em chỉ cần đóng 1tr3 cho bên anh thôi, đóng 12 lần là coi như xong gói, không phát sinh thêm phí gì cả, cứ đúng hạn là em đóng thôi.” Và em thấy nó hợp lý nên em đóng ý , xong anh này kêu em chuyển 1tr3 và bắt đầu từ hôm nay em có thể đến tập được rồi. Sau khi em chuyển 1tr3 xong thì anh Tính lại nói là em đưa CCCD cho ảnh để ảnh làm thẻ tập cho em và có đưa một tờ phiếu đăng ký gói tập cho em ký, em đưa CCCD cho anh thì anh đi đến quầy lễ tân để làm gì đó sau đó anh lại quay lại nói rằng là : “ Hồ sơ của em bên anh không có hỗ trợ cho em đóng theo từng tháng được” Em hỏi lý do tại sao thì ảnh trả lời là do cấp trên không duyệt nên bây giờ ảnh có một phương án cho em là ảnh sẽ nhờ bên Ngân hàng SACOMBANK mở thẻ tín dụng cho em , mỗi tháng thay vì thanh toán cho bên ảnh thì em thanh toán cho bên ngân hàng. Em từ chối ngay vì em không có hiểu biết nhiều về tín dụng nên không có dám làm mấy cái này, thấy em từ chối quyết liệt quá thì ảnh kêu là bây giờ chiều nay em cứ đi tập bình thường không sao hết, nếu mà khó quá thì ảnh sẽ quy đổi 1tr3 ra thành 2-3 tháng tập cho em. Xong chiều em đến tập thì ảnh lại hẹn em xuống quầy lễ tân để trao đổi tiếp và nhất quyết bắt em mở thẻ tín dụng và ảnh nói đây là phương án cuối cùng rồi và ảnh đảm bảo với em là sẽ KHÔNG PHÁT SINH THÊM PHÍ GÌ. Ảnh kêu em về nhà đi thì sẽ có 1 bạn bên NGÂN HÀNG tên là Phương Ngân nhắn tin hỗ trợ cho em. Thì sau khi bạn Ngân nhắn tin cho em thì đòi em thanh toán thêm 299k để mở thẻ tín dụng nữa. Sau đó thì em mới nhắn là cho anh Tính thì anh im luôn và không trả lời em. Ngày hôm sau là 9/4 là hôm nay nè ạ, thì ba em và em lên thẳng UP GYM để làm việc, ba em có đem theo cả tờ giấy phiếu đăng ký dịch vụ gói tập bên UP GYM mà em đã ký luôn, ba em lên đó thì có một chị nào đó( có thể là quản lý ) xuống nói chuyện. Đầu tiên là ba em mở đoạn ghi âm lên, sau đó hỏi là vì sao lúc gọi điện đã nói rõ ràng là đóng theo tháng 395k/1 tháng , vậy mà con gái anh lên đây thì lại bắt nó mở thẻ tín dụng rồi thanh toán gì đó cho ngân hàng là sao em . Thì chị quản lý bên đó nói là chị đó hông có ý ép em gì hết chỉ là làm theo quy định thôi. Ba em mới nói là v tại sao em bắt con bé đóng tiền xong lại nói là không áp dụng được chương trình bên em, rồi dẫn con bé mở thẻ, may là bé nó chưa nghe em , chưa mở, bên em làm vậy là lừa gạt khách hàng , học sinh sinh viên đó em.” Ngoài ra , trên tờ phiếu đăng ký có đóng một dấu mộc là “KHÔNG HOÀN TIỀN”, ba em mới hỏi chị quản lý là “ dấu mộc này trước khi con gái tôi ký tên vào đóng lên hay sau khi bé ký vào em mới đóng lên ?” Thì chị quản lý trl là “ dạ sau khi bé ký “ ạ , ba em mới nói là “ Vậy là dấu mộc này không có hiệu lực rồi đó, em làm vậy là lừa đảo r đó.” Lúc đó ba em mới nói “ Anh không có cho con bé mở thẻ tín dụng gì hết , bây giờ bé nó đóng 1tr333 rồi đó , em tính sao với số tiền này, hôm bữa bên em có nói nếu không được á thì sẽ quy tiền này về 2-3 tháng tập đúng không.” Thì chị quản lý nói là “ Nếu quy về thì chỉ được 1 tháng tập thôi anh, 1tr5/ 1 tháng, là anh phải đóng thêm 200k nữa nếu muốn tập 1 tháng .”UP GYM - 789 Hồng Bàng Quận 6 - Gym Yoga Dance Boxing"
+    },
+    {
+      "author": "Tee Pham",
+      "rating": 5,
+      "time": "4 months ago"
+    },
+    {
+      "author": "Tam Vo",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Phòng gym cỏ. Mọi người tập cùng nhau rất thân thiện và thường giúp đỡ nhau tập. Cũng không quá đông nếu tránh các khung giờ cao điểm. Khung giờ cao điểm thực ra cũng không phải xếp hàng đâu 😁 …"
+    },
+    {
+      "author": "Van tien Lu",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "Lê Tất Thành",
+      "rating": 4,
+      "time": "a year ago",
+      "text": "Phòng tập thể dục nhỏ nhưng được trang bị tốt với nhiều loại máy móc và tạ miễn phí. Nhân viên rất thân thiện, giá cả cũng phải chăng hơn nhiều so với các phòng tập khác trong khu vực. Nhược điểm duy nhất là họ không có giá cho từng phiên dành cho khách du lịch và khách du lịch, tuy nhiên, họ cung cấp gói giá và miễn phí ngày đầu tiên trong 10 ngày. Chắc chắn sẽ quay lại đây."
+    },
+    {
+      "author": "Nhi Trần Đình Thảo",
+      "rating": 3,
+      "time": "a year ago"
+    },
+    {
+      "author": "Vu Phi",
+      "rating": 4,
+      "time": "Edited a year ago"
+    },
+    {
+      "author": "Therapy Sport",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "Kiet Phan",
+      "rating": 4,
+      "time": "a year ago",
+      "text": "Phòng tập không gian mở duy nhất ở quận 3.\nKhông gian sạch sẽ, thoáng mát. Thiết bị đa dạng, đầy đủ, tuy nhiên có vài thứ đã cũ.\nKhông khí thân thiện, các nhân viên và PT ở đây đều cởi mở và không chèo kéo khách hàng.\nGiá cả hợp lý, chỉ từ 200k/ 1 tháng nếu đóng theo gói 1 năm."
+    }
+  ]
+}

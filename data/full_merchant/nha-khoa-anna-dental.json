@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/Nha+khoa+Anna+Dental./data=!4m7!3m6!1s0x31752f29655e4075:0x9fca745c73158c5f!8m2!3d10.7770696!4d106.6807128!16s%2Fg%2F11h6q8677k!19sChIJdUBeZSkvdTERX4wVc1x0yp8?authuser=0&hl=en&rclk=1",
+  "name": "Nha khoa Anna Dental.",
+  "address": "28-30 Đ. 3 Tháng 2, Phường 12, Quận 10, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 4.6,
+  "total_reviews": 174,
+  "phone": "+84 1800 2072",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7770696,
+    "longitude": 106.6807128
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSza1o-JdZfi8qf_ehxzFfblHYrADozdqw7e76d3wO8yh5jlGMnl4pmfkEAKnK3ovd6iAiNBB7bogezmBGt7inwe_vIiqjlRTkBSfGiYDPOnuGtgK-yqyHs-7cbNXe9FBftsw04hlA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMjUdsCSWLKuTncDov7cHeo7QV_FxJtoGsrB7mo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMHRd_T8i1gl5-1pmH_3k4OgIZpAC6zHLZukfD-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy8Xz9FPEzWeOc2WNsminjeZ1SqK2T5fpd6YFTz1B88jPLlYZY9JArpOatoeSoHN87NLgP3k1hlPwn0eM_Km-IzdTeVe50pukWqjUEBs41PanWcpeJBCJY4GUCKyRBnDJdg4kcS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7Vd5x8coRHrgIhRTX7ZedekM1V2swMpIfhGbSFY41Y-EzkIwIFVnIVyyOtM2TKfhQ5RZHqbr0WeOiP5utJfTyk4LiYK-yF-humRDXbpc7au8O7J6eL5cF8YuJMSbyGvLDGuw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwF4jv3Dl7L4d-EAa7nsVB8g72x6r2fZrD9EjFFGEZl0VGHqW0PyWuLrfcakKPNsnmlKHinhkZ6P6zIKwqpWKQHXM5tIpqggFvZoQlwYvAj9fYoiXlQaxZTlJD6_H21-zEb0W5VdA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6rJ9Nb82CpX1UgEQiT8t25NyxGdVuSd93ucAA7omRvG85GuAOlYdLMnrTgncGovJBtr3_SnhRK2llv_EMHDbkfXJerhDpANJIp10klRdLzjod49RslZN-ADXvLQRbQNuEfUBB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWhLXwjOmnyKUVbDQyj5nJ6QWE-v4qEEQzW8WbCRZ9W6mgV19oTM2ghtmp7Mc2NsU-uOH0goc3Kw-ToS5TUVFN7JIrT2vlN7ObVF7sA_wFLn12wfspQJo75sjsJ6vtccfd4bw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSynkxZDSDg1gvJYflUggcWAlRJ6RTfE2_nYYb497v7AAy1GKqAoOXgx0DBq1KCJmnTFQyY-ygaPY5GnQjhmvpE2v9BavdimFV3e8ph57OKoXUoSGUes_I3GEqacRMG6Xo0VsXJ1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyeOQsSSevQolKp3uepm02Ba0FREbvAN6R_J-3Zq_YjxXsIkgrXP3BYymD_afyE2_6SMa8pJEg2dda4ayRlYguf-PJxnUg7uqxE9-AmjZrInBbM69HCtm54FSabTuWMDHJvapbJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPfX5XPxxT5F6TVieFeIisR2KNcF-ucu15qVvsB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwd8KPjtZljWC6nChLi_UP2rm-jEhnDQiz8k7bUZB3aVHnU6YWXGSeRNRXXsWojyZtO5SPCF4Q1Kgwj6EyVt1NM-1wyNxk2FvjW6Fwu24G5ltzItwssL3vJc8HJFoHG5xK8jwTD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzEggp9yrtTmAAKnT6rMhgkCI-lsKrA2U4K2h8M0LxgOWfQiKkCvJ0iL5i6hG_FC2Q6tFyZ2OmVXER49OgPn3bWR583_zzP9rb9nuTgPeFd3HHvdWpuhn6OlS4x0y5WisOJ0bgZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw90L2M9ioAohbCxehL_bfAXjHJHr8SeIHi5TGvaGUrwNLTIHg278KYHb6pmMYCsGA7LLu8sBvXnAvbTbhUV8r9A-WkD-PcnYrmiih99MVuWa1DSpRHJ1ZN6Itqdbo_lkUgUsTepg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwtmi1uahvApgLGiUp8j0-fVkuNcw3mpBBgAquspUqV1zvKdKpy36cdF53z3jGHPs00IkTcUCR9EyxaUtmqj95n8M2zByfcTOGL26zDS-z_zgPvKxm6pLTU9l3LEH9qkndb9bh7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy3-R3Yi7xHtDPGb3cwnfd1W2pbhMJ1kxFmUHnHke463IelXMs5QtuuDTYCv9-IAyXN2IvXbVv8RvofHet2_VmsaQo0xyX-T47b8C31Folpr2FGpmn-fDNZeNeWK0YRjSSG0DEU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyDuwFRC5c_bSfsf5DVdK8Z5SOpGm45buFsHMB0H-dHV1trtn4I26OiT6UJxuVQC756FhWJITKPU0MJUAidqRkdyx3MWBM9zXbp5BFer4ikKQNYM0jifq_73g5oC7NDb6MJLa4Z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzla43A4E1f1MP2RM3etS3kM7e16WSbwADw7h6dJMcTomJE8jlsm1AGXctPNO4t4Hu002aaisPg1ZCTwfQvH_Tn3TdNXkpN3eRRcQE_M1yKEgHS0EoFLY3K1SOEGBXNIkwQAS_e2Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxfVJ00bWpiIsr0bNbBJa_vXhHgEqFYfNrBIZHQzEF8FNFNc6RrcoHaLeP8ATEKxlub55X6qOD4XWeBhUpNe29PdbNXDzuOfjEnfhw-JE2mQQk0t1V-DGtrQhrHp3WYWvAClUCi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxi2LNBr8VNxwVbU-j-xaRJIS3pI7lMSNe3cyHwSMzDGeR-O6zmKSd8fnf6yfq-sIoj3BNCjgUcFXvm91C0bYHzqjIrC71jDN18eQzs-m2t-m4PmXVqPrjC2ynssq33QAiyim65=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOVaaorbj4johGV13T-iha0DHufd-0ZHSrTzJfB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMhNsrRbHzQxsFK07kX6iWBzrMXkromvSxo5pA2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxD6WB-qsBz4s6LPk_9l-LnKQ1Uou_RrewoxMKQIQDT0mktBIbIL1UR8BpDpRmkAvN4dcnH1oJ9ZCzMhw3Em_FWO7N77nxIO_A_8-sTYeYSs4rpoUiaYGVYLZyvKRAVHv7NyQZN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzjyqM1SnXcej63nP1DWnouubwRvIin3A2M-YtWmhWCJSO31ctmksNrovr3lkNFclyDjdtM0zJxU59CZmFDflFwW15KPDgfRDDF1fHCY81AMufkkQXSjZFlH4rjQGgkNbkEIWhU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlZXOMA7EEG91-bzgA-yOG4KO0TdimUfSwcIhmc5ZqYRlQKhsEifff-B8AqS7AUQSxQ06qcdAFU37cxP1L3UcAkCfk_HtKg7SIlfFea-KU_rB21xFGh7swL8AMXor_-OVRoiEY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyUhGzJMTF-wdV0l9jD3LO3sxdu4eMSpM0rEjQ5DdOc9TrLcdAA8eRVCfgur-ODT0mzZeSOVRRs0PrrSTd0rO0RF9jc6yS7_fwjRRe4FsN4PshbKrVD75Vnf8yQyytRZGm9pw94=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2UczK9fwoJnpcuJ2RMti8TnLA0Z2xvU606f3-F0OiX7OfINmtsadyM-m3c1xcRlqVSJHGzcvZxFB4ImJKIiKgHPRTtfuuoagIdunpMHXKCoS5WWqlidYQwGbOGETMo8gd_76O=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5oOFQiS2-k708Lyym5R7yfk23mSXxgeBKiytPQgQyY_-6j6IqpqanVV-W_tlnunSVpHZOpz2G42gYW_IT_19bPOehz7NM-9IdC-PZsc0oX0D45y9kFwJDzT2cDJjtOlJZyQE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxCXOmErFJ8WIux9mXCvxa8plPPPNGZjzeiD8TnuKUba42ulOecry7bmJvNbwO0_k-2J4YYbchBDDMYy2A987FsydgJMQ00QeYuuZ-Lm437APVKV0Wdm2Z8e-UlBNxprpcohaPrqA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy_AV7f0bYMVrVSJeD7n6lz_dXlSzrl8lIJLy4cRaAo4sLyCX7MJCA2EwnPRFYSYf6EjDutIUPbL7YQ123EuDDJ5JPnlt33RjmgLB6jtlLmdjRUHzSgdHWOPmKJedfWIIAF_sob=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYt9LljIqIK1xzcHIvzC-fcXEAZqL2bK32eQtJ95MSogYB_tPtapVEWG1U8pRF-EZpeM7lCM7tPqa7hY0C0naqsIqlz4jH8VrNy8VNFpD7opdk7YNVKUayFfmRM-dlMu7CIEo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHMCVxgF0hdb8eoxC7opgfNzU0rBuXOTV8vhpSW3pjTaO0nXHzoevYTM4qGmfyo25JcxRqdmSoN-2wvWGnUnQWe-_cy9zxaBm1L_HVVmbT6VowMxewv5FsywYJbL28GEsF7uI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzMfF4C-N9oOTJLuAN0mIWKzgwiPu0uy-a7gH6H_-LOcm7AXklhlvdAgXD5QXAPIc0vAw9dYcNP6qO-VEAZpudHx0_AdVffhL5dy5zsNSKLJb4ho5VzontJRp289u-MYf8qUDraVA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzrs67wJ7_HjpVHCA79Sl70fJXmDWklYNGTrEjT4aErOEW-AAAdfjrAS3VEneC5SROzROW8G0hF7lPSpBnmEKl8jbPd43jn7F-ByseqW4f3tq5Zl_hs3FY8XTi_36eaehK9sh0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxCfl6Z0Vdxw3t29sS3wHOk6JBZPtAw20ae8L-rm6RZftvVBRNftKnAL3H4Zcfb6TY9BoNHT6RwAC4hkxgjRwReL4ghWQRuBYlRq38bm8V21rr-kRWOrrCqTywqoOIHjHpre4aHFg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzMFrjmv01xeDC5yNLfR68jmc6Qa6RWulwRSkm_4gibjzFRmZLePXMjOt272NbRo4WZPbXisROVuo7FQKQAXDQ5ZVbBtp2maifAaFJFudGryagn5FVyNrl7Dnxj16gE47fFcphhcQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSybbc04ioCmKGpMNChJrJHbTvpfrXv7gcPR4_eDvBwnW6ogPr7bC6QBGZkyzLllQEOOtRU7rVnmvKlcHb3lZ3M_KEzKAwsz9DpgzdyoMC8Gg5A2ZgXTwLoo4GPPSrsAAy7ZU6GA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz2v-AQG_ReOBrR1XxWynPQ75zA2faDTDjJxK_0tyNSfa8lh1EsysUfwfHsFqmtJCSH2tlDRuIhsCaJK5CsS4_GW2braL3glm3U0CyMCh2Oo5Srq3DxGzq34NbRDqpVLJr8EO94nw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxkXdZ5Z2G7C0DAeeOuVUkhjdyAu8ZXHvi5Vcr1JWrm-bVSoZ7_fPg5ilKPJy8KlBPl3rtoAYHi8cMD1r79SiYYZ4XHtTIhv7jNI32xPYaVsD8WfrT2tG6Cid4rnvw1SyoX2b7a=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz2MrirG4fKOQi0k2S-OUuFFC1U6JQpl_VDoPRabyW-FEQOqAg5IO5RcsNNuNu9VQIj0I0kcZZV2eCFa3ejy8pF_N6sgzN07vExPPJlhMzWC4kCcydYGiBsF8KeWsoxKSmt1n5-FGXhBaqV=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Bình Nguyễn văn bình",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Mình đang niềng răng tại Anna cũng 2 năm rồi từ khi bắt đầu niềng đến giờ mình luôn cảm thấy Yên Tâm vì đội ngũ bác sĩ tận tình , kỹ lưỡng, nhẹ tay, lần nào tới cũng được chăm sóc kỹ , bây giờ cũng sắp được tháo Niềng rồi ,hàm răng mình đã đều và cải thiện rất nhiều mình rất hài lòng."
+    },
+    {
+      "author": "_Hannah_ _Yuki (Suzuki Fuji)",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Nha khoa Anna rất chu đáo, nhân viên và bác sĩ rất nhiệt tình tư vấn, tận tình chỉ dẫn, mình vừa làm mới mấy tháng thấy rất okê. Thiệt sự rất tốt đánh giá 100 saooo nhaa🥰 …"
+    },
+    {
+      "author": "Thảo Phương",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Trang thiết bị và hệ thống cơ sở vật chất hiện đại . Bác sĩ có kinh nghiệm dày dặn và rất chu đáo , nhân viên tư vấn nhiệt tình và rất quan tâm sau mỗi thăm khám . mình đã niềng răng ở đây được 2 năm và cảm thấy rất hài lòng"
+    },
+    {
+      "author": "Jennie Duong",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Trải nghiệm của mình với Nha Khoa Anna rất tuyệt vời! Mình thấy mọi người từ các y bác sĩ, lễ tân và ngay cả chú bảo vệ cũng rất dễ thương và nhiệt tình hỗ trợ khách hàng. Mình đã niềng răng ở đây gần được một năm và mình rất hài lòng về mọi dịch vụ ở đây. Cám ơn Nha Khoa Anna! 🫶🫶🫶 …"
+    },
+    {
+      "author": "Thanh Thảo",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "nha khoa tận tâm , anh/ chị dễ thương. Dịch vụ rất tốt"
+    },
+    {
+      "author": "Uyên Bùi",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Mình làm răng ở đây cũng lâu rồi, cứ vài tháng 1 năm ghé cạo vôi 1 lần cho sạch và khoẻ. Bác sĩ ở đây siêu nhẹ tay, lúc làm luôn hỏi cảm giác của mình nên không hề đau, cạo xong răng sạch bóng mà vẫn thoải mái. Nhân viên dễ thương, phòng khám gọn gàng, giá hợp lý, báo trước cho mình luôn."
+    },
+    {
+      "author": "Hồ Nguyễn Hoàng Tri",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Mình làm Implant và Niềng răng ở đây, bác sĩ nhẹ nhàng tận tâm , phòng nha sạch sẽ , thiết bị hiện đại. Các chị nhân viên thì nhiệt tình chu đáo rất ok"
+    },
+    {
+      "author": "Chi Nguyen",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Mình đang niềng răng tại nha khoa Anna và sắp được tháo niềng rồi, từ lúc tư vấn đến lúc hoàn thành đối với mình rất trọn vẹn cả về cơ sở vật chất, chuyên môn của bác sĩ cho đến nhân viên lễ tân. Mình rất recommended mọi người đến làm răng tại đây"
+    },
+    {
+      "author": "Sơn Lê",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Having braces at Anna Dental Clinic was my wisest decision. The doctor is super attentive. Every time I come, he always asks about me. The adjustment is very gentle and not as painful as I imagined. The space is clean and airy, you can feel secure as soon as you walk in. The receptionists are cheerful and enthusiastic. Overall, everything is ok."
+    },
+    {
+      "author": "Vy Hoàng",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "I am having braces at Anna clinic. When I came for consultation, the doctor gave me clear advice. When it was time to do the work, the doctor did it gently and always asked if it hurt. The receptionists were enthusiastic and attentive. If anyone wants to do their teeth, they can rest assured to come and do it."
+    }
+  ]
+}

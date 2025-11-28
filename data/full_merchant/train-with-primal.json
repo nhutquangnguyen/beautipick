@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Train+With+Primal/data=!4m7!3m6!1s0x317527b631438549:0x523c6159ecb2ab23!8m2!3d10.8026665!4d106.7346364!16s%2Fg%2F11fklcx5v7!19sChIJSYVDMbYndTERI6uy7FlhPFI?authuser=0&hl=en&rclk=1",
+  "name": "Train With Primal",
+  "address": "13 Nguyễn Duy Hiệu, Thảo Điền, Thủ Đức, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 334,
+  "phone": "+84 965 000 342",
+  "website": null,
+  "category": "Fitness center",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8026665,
+    "longitude": 106.7346364
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzP95U34D4QM93RJX22xnzvOy2mcAaPvLTyhVRAvY2rNbQyYxpMyXhs_cXusjYZmX9s4d5lDddAG15WUhFcOoydRaxWEfyu7FBVF5DUUVkD-cT8UXlNwm5mWcgRSx05FBvYTrbrDQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPxmA9COp7e3cLPwkTAMQuEo7rqJwh3HquwWPzX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw-ZsvvG4H84FkaoqKZEo8sJCklGEYlfXUc_6Fc3cvbf-k7WlsNYSmfCZc4ypkqhO9aJLNntIBaDgxv0KY0mqDHKyvq_h4o6F6lY9USG5ACvw8Edth-zSdpG6RYhfx1fBRWSaS6aw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzVYW1c423Dh50zB61maS5h2ItUK22Jo3fuOvvWGlIQXHv2HOZzuLUm_aOBWgCF3uf0n9LmtY8AtN19TaLBB00k5UNXD-PlHWpcw8Pa42eAZ2rvYHTos1Q7lNS1G1gwSoxhx4mqjw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVoRzAD1KkQdAfCjyNRcqrN4kiRMIu9pXWnZUplACKlVi4ZpwdhL_don34QZTxI-nKtrw7Kg0p4IbAXmIOxQBrMVrpwDewmYdBDtVmTGgPMJpWKeAdQybw8jZiaR-NOPrpqWlq1U1IhVQg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNVw5-61_0k8uigqwvHeEpisc1vR9qnkbkrjV_1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7gssMPyhgmGEMmLYvWwIZ37Sl7w5NjJ0IL_5E2Q1Z5sR92swE0uRe9_XOwyrsnkqZZFDS0B4zst6W88x6bIPeRq5G2FkDBb4AFOvdGz-gimOuF2H2eyCs4kivMpxlcKZEaEObixOvWlX6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyIdCWiqqncsxbrRm1iQh4NzIfNDbyTZoO1O7hQ587jU_iVy8FsiVGoN99SYI0ZCj9jfhFgNhqQM09mE__9Ax_POz5ftek_Z6IVISOqHJiH_a4WRNxJcex9hlp6hAO5uDXxZTUBfQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzLqC3JF0jYn6pQcORL_Tgx1DgHTEOsdm71QmeS1aN3w_twZrxwnFPGUrceWzAMcqVlaCtIhCtdkzvcYlwGAMxHTus_YelIFucKFbPWeKmvBLOKS-qb7D6teKy4xqAdiKwZpL9KbuPID9Gg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzqQ-FBeSaTvZ5g5GcprkDr6nYrlXZ4H1bRYjo6C8DLHqsJisGFmR_5qu3BzQQei9zPnZ6z9nYnAWHi5jKpYSfAM-rR-7Rrdu8xLbOJALNRedkfKZIQdix91_jz9DN2PTDPNcMYQEGTUn4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9tQZshcRf3jtFHK-3Ild8ZWiqqUQiLjgQoR7tW6O3bkIjP34ccuDJz7yTrtXrPPZxbHIFiOKupOLm2TLFlAcCmDLgcTSxPW7PuuK2Yxz2XR-XbI8Ebu6fXFCfHF2ujdoq3uPV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYHyqP6lqkWfK0CeHdepUORw5X-8iM339mJwA7G4Hhy8nmPUaWSU0WybFJuHMwX8DgLdzLwhO0VmnuUPeta03YcTOJC0vkwFDbY_uKFCRYk75MkC9jVVrbPvn_JQfoWFgrkrv4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3edSiFKKzQj5Zmc48zRw6c4FwpthaIoFY5tZmt-H5rt4XwR4L1Y3rZ6Gzn37XZS3UEzr5NIkQk4ZaIfkZ8a8CyZxv4NitatlkL4CuondYWCqDMLxJyAoF4fYQN6_8XsM5JdJd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMJJLJnGoFNuu0KV0SrFe2d4bnDQaU2JCwPqzWk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMv4a9PrwSWnSv5-685qrHh4AdnzPtw-8Id428M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM3bj64d0j9F2rptFqNAaMj0-JckytYCQieE95h=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNvMcV57Um5jWDZcpc0BJlfSdwoAFleElTSew3A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOuLLqPfGDKx8CHdPQY5OoaMMXxGSPJqPCWRtrn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNsDSpyCRYaH4pf-WkZm9Z_WKwzfSdgWS_W7LlR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx7BiiOOkyD_0e1ZnfpU1F7hrxTHv7hkymDxG16U2W8j7aPr6_JCfRZ0x5qbFQeqCNLcGqp3gdMZhrhb7xH5YAQLRvaqoih5J4vCoqpqCzaFBLVBNK_m9sapccqIKHrpvlcLg2d6Lrt9jVK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPFPYHQFZ93UQFiwwoTCuRbT98XsKiCFDXPm4dX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSweuFzKQk6RAi1EA4kU5iIzyIX4fH3VfDe8YPj9S1d_ATlsMjuml_W__EIUBWQKPJ-B0rBGd9u1jyKOqRt1GRpv3rP96SB-QcTZ9KlUL2kwlxSOjjHAJW6U-wzG45JF50ni1DKR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxXnW-DYFxFbMg2CQlXVPny-DnN7Rxkbov__CkIs8fsryl9K5dlApW4jPuds0S532uRaPk4D5MOfDNZ9rXTEmC0SiEbkrM55T5AT30JFGnj6Bs56vp-mkbQ7hAbBniEBII4UMsGcg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMpcPRV-0_69E0Hqj8FV02sE49Fze0St85Rgnvx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw0VtsruytbGQIv_sdImfokDP66rK8e1Bpi_szqRhSfHTgaJ1rkDgNV078DH5tC0dg4Km3Ho59AxOeZJOAJi1TJQqH_GyxTZDBPEDRU_FpBMxsBj2m_Lj7350DVxwnWBNJde7PToFthG3A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz0I0a2otDQ59A9Ze_sVG73T3rN-wuOTAAcQCaMuyZWYItNP6PN_hHADwRPQoqgpMyK_mPAWdlGH3LgsX9h-QIgVc7zeTVl3dPQHdI8QOATs3bPOJyPEzl2Mv7azM5vk2v_iua5kz8J5AE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzaVH5tN6delRbHBJXDn3yb7HeiLpUaprCD17f07TUJsj6lxoMWgB0t6J2C6FzgquKSudxGgqmb0Xmb227SdVOfHpead28jfADlvG1j-TnXDVHgcQ_Vqcxu_5ojosR55_EQxmEH8w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw9ttX6NAP2AkXpGQVXYrr8GGppMLApafg0kFMgFEmtJMdH_UJhGqcO8vEgMl_tNu3OamY-u8nGiU4nj5_LByV4fgzRz20ojZmx4cRAFUAXGXCDsTACb-S8PGn62vZxYf-sN40Z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzsCxbzFOXwhpn_cwnLaa7Y21ige3Qt_8-riBlw_e7Dd8kdNX_geVDjAqer68aazDB5-ZDx529r0yKOqlZCTZV2oS2xsWNnXVMXvHP--uzOeEr_6O5PpdYIgv5t7rHPfjSHXLjQpB6yMkA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzHCO7PyBCzc43fbuLdQdM1VTdKSB4S0-h7iXZXiPU-U1-eJ0URrAEydKk6WEFwYP4ZhD9Pi5rq774Gcaxxqv6NNZRTHOyjryEHxD9j7wkPfKNnpWp1DsCZ6xXQ2-dqnA81-vDK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxijslV72OzV6d3UqWnsGCgkGKFE27g5P0KKAvTjn5VNu3CB0yj-YhFxfgL8ltRvtG53BFRB-JveVSl3WZea4TZZHmBcJ3W3I9o9HczZtdbBlxfqQ5Nx3TRdIamlbybPFY_EczXNw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySAIleAtJpC2VYR1MEgU4i5VjCdXP2EKLPCNxgTKe0pVSAipMGPVTgyMGXazP52K9th5dYZg9bk7Q8cFjITZJUzkg7Qgo4PthIiBM2505SSv4PdOXr3QGW6x19Bad4bbefWpRCyg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPSn4kduygHijuJD-kLNfmr7oZWdhgK2ZTiKeK8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxTmCaEgqH0k7TNPXbJm1OYcoVl1L7VKyy9nhD1m77XdfLBV0FRrFBtsDq0bUzzo4EBvfm-VVAyfdH5r6ljfGM38nPWbRj1CuNiaTUaNIPY-dYXD1I5JSW0FYFbtVO4ciJ14ScOV919cTVB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNVQmwD5n36mDpFP2fqQlnY4MW_muXhCC0MEWSr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzRUqbHi9tb4zrZ6LwhDHIyDMfBBByfT6AGrcKWD-2EIIjx26GCeoufSJWiQ4bEx9KNaRMCGjSaVUbAa-iLUGvWUnK7BIOCvalS-Bm4xKVcxJ1y0I4US4bXcYK335r5FYjE6ahU1Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOFTi6RGBlgyfpJGe9CbnxDjfj0r9AhJiMxSMs5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNYXjYehE2H4Bz_uQsm-SRRo6DnWyDog4PWx5Nw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPp8-tFzrezt2XcUoAY-OkvjMv71YAzF1WhTgiM7F4ckcAdWvAMfYxANsVIomoqf4CDizbkFtlshtDuLrHQEJLAKw0Ds2CYLT498-GNMGJxE3qOLgrf5n2aglyBHynX7XKGVw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyWkKAdkfbVxkbSKbunZF764rL-JqDLlFR88lIltxQXKdXRnP-Hi1R-lBHzOKczprd7AC7akbnvywyDTheK4Lg2xZdTEHXlhJd8oyvD16b2bwlfJRWu3qDhC6LsdSycjYnrhTV2=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Sakunthala Dhananjani",
+      "rating": 5,
+      "time": "13 hours ago",
+      "text": "Love this place. Really helping with my recovery. My favorite is the magnesium cold pool."
+    },
+    {
+      "author": "Greg Prasker",
+      "rating": 5,
+      "time": "a day ago",
+      "text": "One of my favorite places ever. Truly next level with the Vitamin C Shower, the hot and cold magnesium tubs and the stone sauna. Great staff and amazing for recovery."
+    },
+    {
+      "author": "GroupX and Yoga KOI Fitness and Yoga",
+      "rating": 5,
+      "time": "a day ago",
+      "text": "The ice cold plunge is the best"
+    },
+    {
+      "author": "Win Bejrsuwana",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Very friendly staff and amazing facilities. By far the best gym in Thao Dien."
+    },
+    {
+      "author": "Han Nguyen Ngoc",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "This place was cool, nice coaches and services. Highly rec!"
+    },
+    {
+      "author": "Ju Lien",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Perfect ! I recommend this training center"
+    },
+    {
+      "author": "Tommy",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Best gym in Saigon for group classes"
+    },
+    {
+      "author": "Benjamin Naylor",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Amazing gym, so happy they had the ice bath and sauna. Felipe the BJJ is great guy, really good training"
+    },
+    {
+      "author": "Sunil Muirgheal",
+      "rating": 5,
+      "time": "5 days ago"
+    },
+    {
+      "author": "le ty tran",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Nơi tập luyện và refresh ok ở Thảo điền"
+    }
+  ]
+}

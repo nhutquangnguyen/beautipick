@@ -1,0 +1,91 @@
+{
+  "url": "https://www.google.com/maps/place/Massage+Bus+y%C3%AAu+th%C6%B0%C6%A1ng/data=!4m7!3m6!1s0x3175290c0ab83b9f:0xea98d9c925db3f22!8m2!3d10.7913627!4d106.6945922!16s%2Fg%2F11t994lldz!19sChIJnzu4CgwpdTERIj_bJcnZmOo?authuser=0&hl=en&rclk=1",
+  "name": "Massage Bus yêu thương",
+  "address": "37/12 Đ. Nguyễn Phi Khanh, Phường Tân Định, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 39,
+  "phone": "+84 392 158 490",
+  "website": null,
+  "category": "Massage therapist",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7913627,
+    "longitude": 106.6945922
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHQdMLDsKCX0Rs5p7SkjBSaLMh2F5s0CHQHi8kOsaDYGrMvD55PvOR9fqHq2pw8xE34s3BewM9VsMtppRDEK4XCdBd10KAh9ImGd-av_yU7nJ5fijo2DQhMGffkyHa1gz4dcor=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwiYPWIIJ6HLqqo9lwQVYfTWjKE--Uj0cgjvOL5vpCSRkKyScflaW8flVgAjc80zw_GgBymwpozwutPzVIMpu-wtzRX4zJ9sJ8Dcbncc_X1vLOQqW5OhH3RYxNOVYlwF2a921VVWw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz4hhfQiy0laJz-r5DjmKregPG20wQ9I5meGYoRJ4Ym78DBl-oV3058p6lQHYNpTgVSsi-Y4rKHPPbQrmxw2E-wrBtr3sGonIa4RJRT1OV_W8z_B--bBsgQBPmw5kUdK9BMemO8Pg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwxDAxdGecSieSopdiIUqEMeM7Ym4QOPlWJAy7y6VSBfZk4JAegr2qR_XifyJeahYK0A4Nk1r9vgRWwi-jj3N0n5-evO6Y2x2frWgHX88LPinAzL3YhLZd-dR9_jdwQEE4zRFNF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyMY3ZaZ71JML2F-wQjmGo5ACdUfeejKU2PQ-bysMETcTN5soELqD2hlS36ITiB2A2JUjA3J5iLl2gwe6mXCrhisGAcV-GjdzRjmQpaxckCNphARnADov7-wfumjVnMT_CqVELF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzD5XllvWLcMvTYLBh-zd8Sn9u4iwvYUTHFiXCfAEKS6NR4AUHrTy7NsGTWosaMJF8vB6EeZeHKt_NnQGihte1oEaL_JQ9PQhT5aUpx9MskNX3MJYDnMJCuF0JFoFKyOOvgeSc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwPazrDnAsfElD4BYweWbGeVNATE82VK4s9w55GmC4Sj88HoAOazU8RvECuCKoDeEK09-2xB_VBT9gE2hypEXw2JaTZUzw3zv0VXCMrQZM0kX2GdZLpBdg--D6BKIPsuuXIgVQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzIglTUCW42PiLKmZc3Ii7ByvD0zKc7Oe-OzQEu7Q5oB1tDXCvnzKNZ9pmqkc9SBe7l-s5uKEOIFlJWI9qhyC5q4ySSG0FtsU073CphrZHtLI-fk5_5hrlCgITPVi2JfanzTU3G=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyFI6QStSWH3hNbpyiBLOWDNP9BkWlUUNexdcvTbnvhI08arN8oVpQMLc4h0FHm4LUiUC0Mdq7oSw4ZdW7XpGPlpNCIMA-A7-4cg-Jt5XIwZK5VEMcdeuwPOWK-oRvIGZAfyGqwgw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzvhqBa2sVX40e5cGrFq7ibMJzfBXxdnYe2WJgYuwn_xbADvDD87An4ym4QGuM1jefUf8vDfslbTXdzOCYS7sxP0-5eWzV4d6AtRF1E0fi6Izp-hTuthI2OXyvUYEF5qqb3zQp5fA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxc87T1toefxzP7IHlcB31ILMnRLkOQSbpTiM0quHi1_ljVzcyFIYnKDGTLLmW8NBb1lIPVziCSXyA1eBSYiTtkzZbAVj8W2kony02WCTMv9fouCbhjIwPYPgcu0Y9VOFUspblxVA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwdaYM002ACQpDOFnai6_MRWIPbjFcXWNFpUr7Mc2Nk_2tkJP81uYvzdUUlC556ScFnBhJCcey7GZDqyW27iGGK_1ETXTPkzFgusGV30lgVBfVhK0Kavm82IRj8qrY0JR08Awol=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZCpSGojXlryeFLaiQPXUKf5FSNXzDZqjvOVIg4rS8fe6rQyF3ahqxiTfAC72NbWCxx1SWE4iw1P2PPaBUT8gwKnarY3lCpsJtLWUzTcOufuPiCCzRPBzRMlGWl_VddYsngzfA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzOdeveBmaSN3bvkYtf7VdnGFrgeYlMWMEPWX0iw3-j1A0dN8p5UfX4j_9xTbenabPhtNSU5eFeLytxhnTpn1Ya6O3dCVUObJ0Qw6pBOR7LkfzIcKif9BE3gxV2f8gm3SyN1i1F=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2v0k-CeZInokUZ5yuVV4xHl6f7Hfagv5bgssiyESEZj89UPLQnJVaMa56WBnxbyDKPZbGxLmCPVfPN7-yZF5rQY6RCpFcQADyIy4bNAdDmb2NxuoJJ32esFMTdql8g5ZtWG66MQ=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "VINH CAO",
+      "rating": 5,
+      "time": "Edited a week ago",
+      "text": "Ktv làm có tâm, bài bản, sẽ ủng hộ lần tới"
+    },
+    {
+      "author": "S",
+      "rating": 4,
+      "time": "2 weeks ago",
+      "text": "初めての利用です。料金も手頃で技術的にもよかったです。\n相方の時間合わせで基本コースに30分追加出してもらったのですが1時間半も施術してもらえず1時間ちょっとだったような気がします。\n相方はもっと早く終わったみたいです。\n足湯もなく残念でした。\n施術者の方とは言葉やジェスチャーが伝わらずはじめどうすれば良いのか戸惑いました。\n料金が手頃で技術的にもよかったので機会があればまた行きたいです。"
+    },
+    {
+      "author": "Laura Tuuk-McVicar",
+      "rating": 4,
+      "time": "2 weeks ago",
+      "text": "Great place, been twice already"
+    },
+    {
+      "author": "mano",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "良心的価格かつマッサージも上手でした。\n肩甲骨はがし的な、筋肉の内側や裏側まで全身かなりしっかりほぐしていただきとても疲れが取れました。\nまた痛くなく、人に応じて上手にしていただいているのだなと感じます。"
+    },
+    {
+      "author": "Lê Phong",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Chất lượng tốt, giá 200k, người khiếm thị là nhân viên thực hiện.\nLà nơi nên đến"
+    },
+    {
+      "author": "Anna Kostina",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Come here, if you want to get proper massage!"
+    },
+    {
+      "author": "Troy wilson",
+      "rating": 5,
+      "time": "4 months ago"
+    },
+    {
+      "author": "Andreas Schaak",
+      "rating": 5,
+      "time": "6 months ago"
+    },
+    {
+      "author": "Kim Van",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "Địa điểm massage yêu thích của mình. Nhân viên tiếp tân hay kỹ thuật viên đều dễ thương. Các bạn kỹ thuật viên kỹ thuật tốt, thật thà."
+    },
+    {
+      "author": "Thanh Pham",
+      "rating": 4,
+      "time": "7 months ago"
+    }
+  ]
+}

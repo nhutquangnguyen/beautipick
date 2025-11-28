@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Qu%E1%BB%B3nh+Nh%C6%B0+Facial+Spa/data=!4m7!3m6!1s0x31752f861310135d:0x9c286cb6022f7339!8m2!3d10.7554439!4d106.6718257!16s%2Fg%2F11j8h04vsk!19sChIJXRMQE4YvdTEROXMvArZsKJw?authuser=0&hl=en&rclk=1",
+  "name": "Quỳnh Như Facial Spa",
+  "address": "15 Đ. Nguyễn Duy Dương, Phường 8, Quận 5, Thành phố Hồ Chí Minh 748020, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 336,
+  "phone": "+84 766 664 505",
+  "website": null,
+  "category": "Spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7554439,
+    "longitude": 106.6718257
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyZgwy9cSSEvo_4lDrBea48h0RivSPkXQLyKtc_sZceNn9AJym468EV3Od2FW_LnMc98jbb8AaGBqPpW_W1AzgUh6nFBAfpBT034FvXLSytXwFu6j3SDi8RaSiRWOdfgVM4U0JWhw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx_IYLbllpP4T0CGydKWXsjSlsSUgz-f6fxcRWZajW3jBy_a9WFbRZcjw1nj25iFJrYly1TmoCtoNzCDLnKOps62_J9kQteoHFNqiIOnzZUrWxj1ZozcIVRHgQLXGQgZIaTrvwA7zMnRzpA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3QYtdagMjkgJrHU5NyjJK4ZFQvH_XzyUOeXCORdgJtBJyeDVc7CUg5pWjBL6IUEc5kYrc2Mei2HuYeLUibiTq2vM2KILO--VzLk-X_W3LTcthgtJBI1CDyBhryb74M6gojvUk_A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxLYFOwwyl6yTRPt-3zknEdR7a3Pj8Zm24qRj1uiHWFG4Dx2FvV_K8aMY3BH7hbpnP8DAtEdw-TPO0uLp8rAIBklB0BcO9z0D-jXIAa0lW4ScHtg8q9a0dpe5ESN07ASrNf5Zk9e9u477RE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOA-vVniJgF_xV9yAjJu-fSB_q4cGfo0HWwkd2K=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNluDCEqqnqsj5Ie3hxQvrewjfiAe378UQVkNjQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOwjd24RyzA_XtVHDztMlK7DEiGSE1lcOQg1hez=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwCcDOzT_SWqR15hteHdcULINLPiZL1uS2kn42OuGlXmd3r5w1xbuGPf1jGsVhQeKqBNKFeFLC8EH4qCCcjrrQAV9Q9cTxjqbUzWV4N30zpd0hZ4qZj7QMuFobrTE304wwCgt8h=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPS_n17kiRcA-lZuq08naqVzM83gxuLLlMTKzeq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO_gciw86F6TiKNHD3ia1J-61qXS5bn0JmZ_eUq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSze0IV2bqlJzbqy73TLWADP2-pSpOLXQc22C0HJlJgqnTjtLyGJJ3_Vl4jGn2nYcNIMk6HkTgA_Nmvw5n3cwaaAREs50dSQ0LEdkMwIKAyvBBsmUYhz_uuF1gZlbAP4MCMsIwI0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx5LU4yz49FAHGYFgM4K-Yq0KkD-LrtofXHGUwTWYf_6-7WPrTEeK8e3TlCwK7o6ppKdcajN97C9OJIs0FCf70_Abz7oLkJc-bWAA5lS0E4QHnu2s0M4crH8tNbgtWZZkagLFazjZ_jdQkj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMPm1ZlIbO6E49-NpY9sev12TTkEeJvxbqpyhIy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPhGTC_tsqFT5Ojhp6jpjqReBPLSLkirVR-_XXI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSypDmWdWQ8bNWM9gmFcAFNNq2f8wD7SiTazIJzoxDaZcJqXujjiEMjUKOrnLzfK1UN85RiFASgMNaYfrXy7vRObz1Iuf3WQd-clL4hISjbBiNL8qZ5lrcCoCAqdXgkl6w7oeSAd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy46kZ-Iiy0lc8TLX9nXCX77Fy5OA_I2rFjeI8ehrMYkg57G3oFeBj1JPaz7rFC_XH2mcpb8OZ9J9NpbcIZnVOTcXj7K4a0zHNdA5CR29IQBfuyupZJcp4kfbMN8lsiXtlMp7Ky=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyhu_ygjj-pFu-zQPf5bI-SGgzBuwGnzegLehYce6PWgo6KwdnhXXjoJzr8x4fLEe8JonGq_XAutvVt2mKukgyFb0nRxX6AJB-lyd9LLIa24nkGtyPJBAamVNNVpZO4o7ftMm0wtw-k1zuL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxXX-fFBq-2M6kp9s6ez4CruA1DaLB6a151MUA-CO24wqP3lERnoWBXeLx4myaSa_ProS13oWlZC6kOzXfWeEI2NLBwSmUWaVtxSr_O67wEWLuWYeowQR-JlAxb0XARs-OtwOqV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyv8BLFL5K7EmJS39Quw99ISFxz9ysC0jB98A7fm5MSDITlN5Gv0rnP4OLRfUlxCOikOtI5-VnSVT1tkNxi-4aUaLXLSFsigQ5SCnE5jAWcq8QH4_9-sbIe-_M86vhfrcooTP0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwHyu-0R7PWI3WBa6Z-qgNuhry61WIg_JsFSFptIPJQnhkcAvNmXfY21tv3pnHQO_db6CXETadZojvVrZkJY7hqiOXMiSn2eppIEZzv5DqHEe13CSpvJrYpisjBJTl3qxXtFXiE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw2DZbhw0IXg0NJIzBXwimRjkQoxqjL0gg01rCOqqlttmtpYe_8g1AkjWyHWAu4H65RSOAzsiq3uNPcSuG_dpTDcSpq_nq_fKGP5Pi6hBSAzjybPrBqBJ3XmktAhZOZU_EBS7SV6A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw9kUGwu56JmB7nEy-VAX9GHcj2cS0R2Ch566HgJ7ANxthBxntpTQng7SmCMzEdeR_1VE9owL5-slDLpL7Tz81EJuY0fzDxuJYPM_2mQq_O_vzv6F5lpYFBlErXhVmDrKwZHUjh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxCMDzWUphU16VZrBeXppwh0f3BrGFTUMkQ9Uzhteydr0pK0yvIIvyAcFry9J9vqHxwSsjZUXTOW7-4WvclZNOm07incOiouByiDRuQPJymYrtNImEPg7XH1RsEhXRGsRo-Ei0p0tBKkeYP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOMaTAzCfDU7izdsXvo2Mp1KqWzEibXHsYFZ7Oi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy0oZgsVUWoFQuES4Va5N0wbP88wTVaCrQCfz9Ax7YS__-6z3xxfEcwxhQzD5_F89Y6DzGSseb3yqpcZWkchRbbDuykUqtl8V6n4ceRYKSeSXd7Lo5amsQJt1fUWkjO4E9WpnGG8XeC5ZRm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNRp9sY8itWZAthk_jNUXLKVo84uLqGvcVhX7J6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOZwnv746rKTuNL3jtOmChalXcjoI6q0dRekAsQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPS-ebIelF_2GgMiqGJUDylKG5DLxo9nxQhYk8A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN6MCoDdUJGA1Y3rGzaGMxqh6KxIsc1Ox3nY0nx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzuX6Lczpg8v8zM2CXhHy82ncAbNUe_AZuZGmGkn0YMUgGJS_CYtSlwrGwXnb4eQ2VqjS6dg6o7XqkddsYmm56g5lzp4aETI9jmGxbioo0b52BjFAxJ9at39WZAe_Zgjy2HE86OJg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyohJDJ5wbPbze3xJZcZfe9FXMMW2Btaq4byIkj2ApIuj9EAw71vHzD_uGTclK7DH1YbY2wl2jVaA7-noqsCqD2LJf8WHdXTwXrZloZxEUhJ0gm2QX0lyC6ASp1KlJa2rYc2J9yPX0wHYm1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwAVh43-uJjdSNHbDl5MDPBnxC7lHn3yMZIUxXq3oxud6Uo0qKorrfHB1qh4LgiMnrkXMmyyB7VfIkoDOt-r0ffgrWpT04pxTK-OCKfLPeebSa_JWf1PZ8hVDIXPUVodiHD3ULi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzl_B4Xkby-rKYCoAh5emJhYHG5rkpm62vpw8z02ge6rap_e_bK1mJgZo6xHfEUxxFG52lmwoK-3jH7qrTlVsX2-QQs4xVgMcHnMgUsNs2TQH13ZkekFM1SFTQAyG1zlOz3iSM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzBiBaI2yio5rJJoHrqxInkcCTeB1n92i02a9MDvgTrLtOnzs1b0kYVNgVqSAq9FKUI2JjWmDDx8xE1qDC7WTEmzoMogqmjanP9-MokVQ_CnANJEzF130nPVAYBrhZ3e_RW5cHZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyG8pEmYaE3z7zva2oP9xGo-UKOMtQOeH--TMcyT88Z-FjonRhJJneKbIKZpQ18bkTxEmsVh8X6d-8gATlKyUYfWzAW2WkOPcbmgssOiZ3SrreODfyZFfvohNh4njbtwAjCHdk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwR5bjHuNdCvJv6-V5Ce81-Xw3SQhfE4dr8J6J5E9GUSXHZWrNFJ5oiaXkrJwHHqQv9p0j19bkxb_ixLCLOJgTK-jpC8RIr_BGBQlY2GjtEpt3h3JGzdUxGYmva-FYXq4OWxvDK2g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSykeNYTOlyRJpl1-zgHGFD1gSzugRCnrvjYsv3ielwTbMyprAManRpiQpbUY5EZYmQrnW0AYQYnnNo0clEnHaEzJ-NUY3GKfFaW7ajkO_S--Ry43okMS-Ipb8FoX-1WmpKTwayQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzrA3D2kF_zKnZICZWbayDrbCcpv0K3LocY2fk3Y_1AOzuruaZSmpBS74aR1W2Huwcxj01Gl_L9fEFrMjPNNMN4HncSPfHk4AUWyyV8x_MNT5iwingnPARI4-wObc5V9yZcCuj1rw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzjxsjyrZrbGbjYs2zWaPY49ScPirmOoutpcEqCIs84BrZK2VvLbrMl2twvtEYOiDsDZCt8T9CADnsMf458zmrlFutkiB3ubU6k2S5AUtRZL6N1EJGyH3pPLQEW8cfYRFGhD5lpeQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwkNO0bE6aVxlyrnxWRJuT1YMyheZVDz_oCxKBRJopFKLeyxkvEk0-hzjY4IwxjxeYpU6S80dw9YB2YUWqeIz_3tqHy6QVQHl9T4gL5uU6wzyl_Y-0VoDaNC7sUaKcp79K2ZbTs=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Dang Minh Tuyen",
+      "rating": 5,
+      "time": "a day ago"
+    },
+    {
+      "author": "Katherine T T",
+      "rating": 4,
+      "time": "6 days ago",
+      "text": "Đã đến QN tổng cộng 8 lần năm nay, trải nghiệm 3 loại dịch vụ Detox CO2, Single Peel, combo nặn mụn+aqua.\n\nĐiểm cộng: kỹ thuật nặn mụn tốt, thái độ rất ok. Mình đc 3 ktv khác nhau thực hiện nhưng đều ok, ko bị thâm. Recommend bạn Luyến, tư vấn rất nhiệt tình. Có lần bị mụn to quá, ko nặn đc hết sợ thâm có nói mình 4 ngày sau tới bảo hành. Rất chuyên nghiệp.\n\nĐiểm trừ: các gói chưa phù hợp lắm cho da thiên khô. Như da mình 30t òi, làm CO2 không thì da bóng thiệt nhưng hơi căng khó chịu, mà tối còn ko đc bôi kem😭. Làm aqua thì chủ yếu cấp nc thôi, mình thích thêm xíu dưỡng ẩm như ceramide, squalane hơn.\n\nHy vọng QN sẽ đa dạng thêm dịch vụ cho các làn da khác nhau."
+    },
+    {
+      "author": "Bùi Trúc",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "Feedback sau khi đi hôm chiều thứ 4:\nÍt đau vì nặn bằng tay. Nhưng mà vì sao spa ko có hút bã nhờn, trực tiếp lấy mụn luôn -.- Có bị sót ít chân nên lên mủ trắng và tấy bọc viêm , lấy mụn đầu đen cũng sót (t đã tự xử lí lại trước vì lười đi lại, còn viêm bọc thì ko can thiệp được). Thật ra đưa gương thì ngược sáng và đèn vàng ngà với mắt cận loạn t cũng ko thấy gì để feedback tại lúc đó.\nVớt vát 1 sao là vì thái độ nviên tốt và mát tay, mau giảm đỏ sưng, còn trừ sao vì kĩ thuật chán."
+    },
+    {
+      "author": "Tâm Nguyễn",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "Nặn sót chân, sót nhiều mụn. Đè rất mạnh mà không có lực, hư hết cả da."
+    },
+    {
+      "author": "Minh Thảo",
+      "rating": 5,
+      "time": "Edited 2 months ago",
+      "text": "Nhân viên nhiệt tình, spa chu đáo và dễ thương - chuẩn bị bánh kẹo và rót nước khi khách đến. Mình đã gắn bó với spa nhiều năm, lần nào cũng thấy yên tâm vì nhân viên nặn kỹ, sạch và rất cẩn thận"
+    },
+    {
+      "author": "Nguyệt Nhi",
+      "rating": 5,
+      "time": "Edited 2 months ago",
+      "text": "Thực sự cực kì tốt luôn, lần đầu tiên mình đi spa mà không hề có 1 tí chèo kéo nào hết. Chị Kim Tuyến làm cực kì tận tâm, chăm sóc kĩ càng, lấy kỹ cả những chỗ khó thấy. …"
+    },
+    {
+      "author": "Triệu Duy",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "My favorite spa. The receptionists and technicians are very friendly and enthusiastic. After squeezing, there is no swelling or pain, and after a few days it is almost healed. You should try it and you will be addicted."
+    },
+    {
+      "author": "Hà Trịnh Thị Thu",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "I don't have 10 points but I'll give it to Ms. Han 🥰 …"
+    },
+    {
+      "author": "Huy Luu Trung",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Co2 clean acne"
+    },
+    {
+      "author": "Huyền Trang Phạm Thị",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "The prices are clear and reasonable. The girls are pretty and cute. I don't know the name of the lady who did the service at 9am today, but she spoke softly. 🫶🫶🫶 …"
+    }
+  ]
+}

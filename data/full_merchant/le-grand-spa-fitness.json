@@ -1,0 +1,78 @@
+{
+  "url": "https://www.google.com/maps/place/Le+Grand+Spa+%26+Fitness/data=!4m7!3m6!1s0x31752f441f7033cd:0xaa67ed7bf20c5f0c!8m2!3d10.774153!4d106.7052751!16s%2Fg%2F11h0cczfx!19sChIJzTNwH0QvdTERDF8M8nvtZ6o?authuser=0&hl=en&rclk=1",
+  "name": "Le Grand Spa & Fitness",
+  "address": "8 Đồng Khởi, Bến Nghé, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 13,
+  "phone": "+84 28 3827 0309",
+  "website": null,
+  "category": "Spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.774153,
+    "longitude": 106.7052751
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzMYjeuLIpYxrEht0vwiOJAckNKvAkjqImgN5-qwLfh2LfiCnBu60l9BT3gwDa-P3lVXS-IzjyI4YNjJoxiuM2UsGbSdKQ3Ln4l-rmyuD7yFuwIiH7-RxJZtyb-IpRX7jZctgM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw-JIeN3pHr3hoYBreTokKV27FkOvy50kfBUyqTySfjsVIPrvdSA8Z3DN16cn9P24EL2I5RbX7I-R4QkrP9KPo0cAFtxb_PaevtXDF9Nck6LSvZ5R8PfF9srgjWnRPrChd4qRv5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx1zVkCqOGH5BkjOvY1o0BE4u81QMxuM2_I6Jt2EvHKFjGn7Txx7dEVjg3yrP9X0reG__r9Exe88LqMDKbBCnEg8kG4RvRDwbgBw2MJaH2nUxRBfIO6lO_TNLnwbprQ62WjU0MQkwe-K94=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "T MC64",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Excellent spa for massage, facial, manicure and pedicure. I highly recommend this spa. Friendly and very professional service."
+    },
+    {
+      "author": "Jonathan Temoschenko",
+      "rating": 5,
+      "time": "8 months ago",
+      "text": "Still open?\nHiw much Dong per visit?"
+    },
+    {
+      "author": "Thai Son",
+      "rating": 4,
+      "time": "Edited 6 years ago"
+    },
+    {
+      "author": "Trường Nguyễn Xuân",
+      "rating": 5,
+      "time": "6 years ago",
+      "text": "không gian đẹp sang trọng, nhân viên tư vấn và phục vụ chuyên nghiệp, nhiệt tình"
+    },
+    {
+      "author": "Trần Hoàng Kiếm Kaka",
+      "rating": 5,
+      "time": "6 years ago"
+    },
+    {
+      "author": "Robert Craigie",
+      "rating": 5,
+      "time": "6 years ago"
+    },
+    {
+      "author": "Văn Thành Kha",
+      "rating": 5,
+      "time": "7 years ago"
+    },
+    {
+      "author": "Eva",
+      "rating": 5,
+      "time": "7 years ago",
+      "text": "If you want to feel like a royalty, you must come for a massage here.\n\nThe service was just superb. As I was alone and can't speak Vietnamese, I was worried there'll be a communication breakdown. But turns out everyone speaks English. The front desk patiently explained to me the massages they offer and always fill me in on what's going on (for example, when the masseuse was on the way from upstairs and when she needs me to fill in a form, etc). The masseuse was so polite I feel bad (I'm not used to people treating me so polite!), she's always checking whether I feel comfortable and whether the massage is too soft/hard for me.\n\nThe facilities here are awesome too: there's a locker for us to keep our stuff and clothing (we must change into a robe) and there's a shower complete with soap+shampoo for us to wash away the massage oil.\n\nAll in all, amazing experience! Will definitely drop by here if I ever come back to Saigon again."
+    },
+    {
+      "author": "Ahmed Eid",
+      "rating": 5,
+      "time": "7 years ago",
+      "text": "Good"
+    },
+    {
+      "author": "Dr Hoang Nam",
+      "rating": 4,
+      "time": "7 years ago",
+      "text": "Nice place"
+    }
+  ]
+}

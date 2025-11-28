@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/Dannie+BarberShop/data=!4m7!3m6!1s0x31752f004ec9f42b:0x8ce52e5f24a36116!8m2!3d10.7705438!4d106.6927584!16s%2Fg%2F11x7cng1_m!19sChIJK_TJTgAvdTERFmGjJF8u5Yw?authuser=0&hl=en&rclk=1",
+  "name": "Dannie BarberShop",
+  "address": "39/3 Nguyễn Trãi, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 211,
+  "phone": "+84 902 443 420",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7705438,
+    "longitude": 106.6927584
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipOegzyma4ennSLTRgPzeedXL0v3VSAPzaLbtaOB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNm0XwH0CDZ38RB8eiJysZPOi_MECUm0pyDsHFd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyj_8nfsdhie8COaOihtBlTwXCbHq332QcFVwlHSjFBd4bhgFJTDpnq440i020ZdUiaqkB-q_-0acrnqumRq3tRPb73uDXl5MaN7Zb6HdRfgRm87BhCQQi5acXl5gaYjrQkNbXq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMtXO4BAJc1yN3o6BzsghJUc47MObl1oJTrtrIL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxN_WKI-aKtDofBGK3IN_1jjRqhfjoNnf64i8Wk_XqmtkgPXebRMcB4W39PKFN38HsNWhwSbwRYHWLPi-CrwAe_DwBcMLbAfN6HHehoVCQUJKKzfouepXe9NAlQV01_YG2ybe4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN8ITpaQSG3Hgjf6jbiuEFZXMUEjbh2EloaAR6n=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOHMuuRhJ5fc5yFxCBqGD3TIC8U0Nx1XKSv1xis=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOzu9bZQX8t1Z7Im2wm8ohb_oJESxled7w3SaQg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOemfTkCtu-cbGyaXOTfMtV9majoYFbjkj3wf2Z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxusU74Zw5GO6h1wIOQzxhe7JKjNNHYF0wqjnAn08b78ZWyXUitVYN11HTxo_QF0ldnuTLSP3x2GPSpQNM-KFxVx0ckVe7fs1JlE7_CX-iqFy2_3Z8wy4ESTG5o6OI13khMwPu6tJphFcNu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO1sUGYNwlbC1QO8lnFYibZU64nWRqTdpGRyua9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw8EsUTab_BFvVwLVHFid3a576TZE72eaA_JFG-r5220K52QcfUP9NoINfe43n-eLS7FolaaU3m1R7GigsV3nsA_mstefzng60x8N3MiGYTPcU2083yGzn2TulRRPUBK1S5J5GFeA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwfCpFe_LEgUwKXyTRvOixTAIyJAW0JQ9_Q-hV4S2_A5OGRGhepzdL7-nBKkBDK4NpUtE3mqztCFhRDwKwDJSiSsnA3XqnAZLy-IMczx_e1jRkziJil5zxJzES7Q7FTIFJWlFKD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPM5KnBxlU2Fb-hlI_1KRYFDTnhh7ENsD3EWjG0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNPP3xwl4dln9RJSf4r-ASmXu6EX32p3k5WNA3F=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYmcyLNrlENwkQ1VNJCpBesd0krL_MiLib5ZvQey6tCw0JK2xVDbjhpX5-tgl9GHdJocmOVHLdUUwDyH3XMzzGejWGD5yK1hcjmTA3LRM4yl_0eEAEdvp5pjNZpqvtGdxYX5WJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxPOzXFLnbORDIr7ADyzHQnY9_o-N_IaoPdBFvCsb2JupwdNUOWTOE2vbE6cNh8RuObmjIHC7wVmrTUthlp8jMG-vUPwV-sBncnUffvxfffDl6nCzjKRssiyo1MQee9xgbcvlFFPp1lIIgd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxv-IuJcDwSwZJyUhtx9nPK_Rw1Soun4vQkl7_X4cxLD18M7feEo9PyH5s4pepibzPpHMoU7mkSZOQXHTIDpdH1mmxACfR44z5_8XeD1TczsAhCdJ2vNRZw2RIDfj8mDw_ya5bY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwf_Qne0dLCx90RPiDpwXxHaMl4qVE3XCQZw1Dwqi13gLL1KrV3Zcx3q2uNxrzCjvrZLRTKtanbSnDQVOe_Jwjn4iYV8Mm01zWGWlguTafocd9fZ1ohQtkxdNQ3wWgG3eHllpQdSw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOJR9QD7vwUlUuH12E--ec7_OTeaMspUIX8WNbH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPxAP484mmo-hqDHo1gNIg40dGQ6VcAjLAhiG3H=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNZDBbC4nPdEZdOGK02iwntK9B4whZsmm0-KXPt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP4K71y60S59xU2Mu6wg8zqWFdDocLO3W1J-GV8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOkwEfeVwf1HxqoKn4FvSQ0JCWAfD9VXgTsddJ4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNfOogVYUsuGk00IFi86a0UebOXFUH1l2gGr-Hw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSydNkrdFI1tA1AY6omB6PUHZzPs5AA2KNPE4f80uJFT8_ZMTBxqlsScIfaz3nYh0UCFWUZ8A8k4aTe21fhDq9orN4mzFLL5maGx6mE7dDn0WMcQXf8DqEsAwePDZrQvj6AEgGpkAU_NPSg0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSypQzPsTzJOBfIwYY5UCliq5uk2taMD7zU9nHyGmK5dqd-DHIGWoM95-pJS5aX_8I45lGJ2RfMGf8AKl1LwCnmjmmylyCE5mSlZ5B4n3o1bV3bzciftpIuCWLVOmcuUjylFykJ71w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNeF0tMdcu-SQHGqiyPBSyRlFU6pQZe72OylVaP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOIvfdRBO7TLKHCDw493fMrXtxRzIG4dPnkpCqd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNVuzMIQk9ahKTOvHx7UBmRyPscEPCbyD5Ej6An=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPJtpuiabSiC3XMNA75FnIsEDnlLGbd8nIOXNw5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwmmr8lAdTTQy8pwHuqS43hw4CAyVfIy9KLKP4-tjU6-08hA3AHYB2FGbc-sGqdesSkrN3PvYtDsS8ACCO9ADZhP14G7juvyDvi3eHpLaa02MdKSq3-8LLR3kRqL4i-vhl0kn3uqA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPUt1gHfyaoN_2c_bPAnB9AC-3cvUcjZfBr1NQG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNBGzqkwBiv2rAm35Du1HUUTquYE5Z5wLFpucKx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM792FMHMszE72xkpRohlSs2-dCbZsdoPdiqb8s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP51l_j0Tac-139I1tXu93drZe3RxleFLtoSCHM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMmtRAkLFa00RiyxYr_PWyyudWNuuPZwQ8xaIJk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMts9VEObfkhp521Vaw7JZ3yxRVrUmGW9BclcMv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOgKshmIXtMviTuQpLOEvihYYm3tedpwtCjt5eH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN-W9_vjlXG_xtPcosoio76bwInEfyVLM0POPpl=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Ben Huggett",
+      "rating": 5,
+      "time": "a day ago",
+      "text": "Had a great haircut by Dannie here today,  was a great price and he was a good talker and even better barber. Happy days :)"
+    },
+    {
+      "author": "Richard Langford",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Dannie is a chill guy and an amazing barber to go with. If you are looking for somewhere to have your haircut this is 1000% the place. Exceptionally priced aswell!"
+    },
+    {
+      "author": "Tom Edwards",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Great haircut! Offered suggestions and came out really happy with the burst fade he did. Spoke very good English as well so made it that bit easier"
+    },
+    {
+      "author": "Jakub Koniuk",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Dannie was great and I would recommend his shop to anyone! Very affordable, quick and you get exactly what you wanted (great music in the background is a nice bonus). 10/10!"
+    },
+    {
+      "author": "izzat syammil",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Dannie my bro my barber!  always takes the time to make sure every cut is perfect. The attention to detail and consistency are top-notch — highly recommended! Cool guy fr!"
+    },
+    {
+      "author": "Jules Reybard",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Nice experience and good advices about new hairstyle"
+    },
+    {
+      "author": "Nguyen Duy",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Ali Ghani",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Pau Soriano",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "The best barber shop in Ho Chi Minh city"
+    },
+    {
+      "author": "Michael Wiens",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Good Haircut, good price and good music. Dan is a great guy, too!"
+    }
+  ]
+}

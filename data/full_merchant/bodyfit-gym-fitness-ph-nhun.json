@@ -1,0 +1,117 @@
+{
+  "url": "https://www.google.com/maps/place/BODYFIT+GYM+FITNESS+PH%C3%9A+NHU%E1%BA%ACN/data=!4m7!3m6!1s0x317528d3b897c713:0x4e4d2584a8e52a3b!8m2!3d10.7938065!4d106.6842965!16s%2Fg%2F11ngl0hlzd!19sChIJE8eXuNModTEROyrlqIQlTU4?authuser=0&hl=en&rclk=1",
+  "name": "BODYFIT GYM FITNESS PHÚ NHUẬN",
+  "address": "81 Đ. Phan Đình Phùng, Phường 15, Phú Nhuận, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 54,
+  "phone": "+84 937 868 878",
+  "website": null,
+  "category": "Gymnastics center",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7938065,
+    "longitude": 106.6842965
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMMt-o_XE8-InTDev_j99DoztCHv0m_t1Z3eo0R=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMK29YUj71fUSx5LptgU-UN8SXKAAWLck2jfV-j=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNfhXYdXONlY3L2FQ1rm_d5Si1vFkW2SFi_VmpL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOhIe_bjngaiD-q_bonLD7O0kM1RQq16tyjV2CP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPHXf7sIXAfANhH3cWDzF4_CXhVU5T4VkN8SHUd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOQPme_HLDIlIWhbS-09Oq8k5auHUw5JcTBhqa5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNrbsD4YPg-cx_aDrjnEPtI2N5znU5kZgoz8uEu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMfkpkoG-YVW2BK3oc_rE5mhD8vlu__wOGR1BeZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM0OLflk67JFOfdb4SB0yIoku7eGWN5RtlhULZ_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyU8YkFhMxlJ90a-q3onYDHQcUvshwqX4HGKsjMHJZUitro4Ieb2rXiTgVs7YvrPYYSgQkMFTvEmIL9uAmDG-wnBrgje1mwBQiQLMWKTmYi58rNufHD33tvyqmd9IhOkz36VzSR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNkYLgWTVT28S9PLU5_opttTsAJ4hHg3hjiFxsq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUcgP0MLUdQXaRD9QWJd0_nCIXsw86Bwh4k1n-4ozrWhe4puga-bWtAhUwO_5wcC0iXoxBm2EDg0dpAYJk4fkWDhqTjtku1JReVdlu2Uny4Ien5YgUwx3vMYxIRILZDYETMyJxc9JV4fKu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwUJ_KUnUgK84Qd5rXw72V_MxXwimTRJ_RoDKPK18NoE_LUbTbneWkSagdc06QqqoL8KqFeOKnkXU6jSlulnNWNkQM1JSUAZT7iZva-kX3xSnBAehLp6D0j1kMvuI2zMQ9LuZQUtg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOhvIhB8yD2c7xwFnTaAteU-k-8jP8AKH95BjmD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNGHkGXUQAfRfL2gn3g-FBK4m-pIq_LVL-amGVW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNk9KqsEJ1K_57qP92lVCyWZQS2gX7q4y_Ksik7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMpsxcTAeG18Uvd7j33hx7cYrAwpdrEYzEyfxbB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMPftP0oPycZNWK0_vYl0RWhkPq-uRRHuFgNynd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNiUQWh4gbppMVEPvkmj6IItUXcHy8cB6uAum2o=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPAGtEZ8-FLDO5-waJ69JtQykJG4awmY9kf4kim=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPZI9aaT9NUxn5NU3Jh1Mh5TEW17STOqqqKundc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP5iDBSb0ChVv691xnc0_-csXMaWT-k6bKQuRak=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMG5slhiH72-gqt926f-SLNlh4GfBN2IBhLiGWS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN3R0p_3OMo39a_9Ze70e4tIVVAXaj0wwA2aAIq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP1Ig_uSzhn6NPtwVbs2Juht0gLxg5XcXhB7di_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMfs2Q6TKc2aUMXr7Iy_JI8GNPvkkCqPQjXTmSH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOA1ahxgPr9FQYeDicw6CSNNBG9bM8PNicg2Yze=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPHwke70G7PF01--u4exQd-_gO2GyA4dn-9oOZW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM3EfMr5qRvtVrU8uqvzdhQaFLXZN97S-lX3VO5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPt_6DiwLrWHsZnmSF8-5yEyzhyNWoYTHgIoSa7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPzjKgXNx975iPWZVdi4M1VCQaA3APjxf8WBvsF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO3OJqA08Lx3cxyGgAZ6HkiLLa7qgw0gYWbJmZ0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPWEbiweksihMHsks-2otIPUAnWIhTafUorsN8hFvzL_tgt2ER3cqobYZW7a6exlrH0SnU3h2Ducl5rL44wdDWMYFfr_q0JzNVPL0iMza_8YkZ2Y6BYh5IbnQXR_jWTiwa9vXOnw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOayXAqeeegd9F_FfeHhYybb8z4Ewvc4mnZUkp1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMfC6lEKipNvZZom-FrbrXLZd42jIbgjzzPitz1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOJNaiSNeUsrWccvl_jon5z6PL9DNoUQUzR3e9B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPKFsyia8SG5Uf6NYiKdJ49bzfSyGtpGWYtUDj6JmQFVRESKO7Lmb9rK8a6abbKZ2Ch4yVAzUCmlCdWzzIHp20d2oj5ndHkE2sAR0ulkt-WKC-U3ZxTvTzaOeQNJhRgudjuTll=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPN2ScmtAYz1gstnTN18o4g-ErS6hHS_tHakjT4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSysBOuzA0mBzVBP7tJ2kaWslIUguZwWRjqsihU6nuF8Y9Wa9WnS2VIpCaOtWw1KLRPnXO9Fyci7EGn5j2l8foC_KKYSvR-Q9r15UyNxL44mP6NEyyAD0w_-w71aZiYqsdXK42mYlw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMvumQooF-m8Af_TFv87tWMuIpXsIgsyGKrRhnR=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Nguyễn Nam Huy",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "trãi nghiệm rất tốt , các anh chị rất nhiệt tình"
+    },
+    {
+      "author": "viet truong",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "chanh nguyen",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Thiết bị tốt, nhân viên nhiệt tình, dễ thương, không gian sạch sẽ, thoải mái"
+    },
+    {
+      "author": "Kenji Cloud",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Anh Ân PT hướng dẫn dễ hiểu, mọi người nên đk tập để được hỗ trợ nhiệt tình nha."
+    },
+    {
+      "author": "Khoa Đăng",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Quá tốt, quá tuyệt vời, quá sung sướng, quá đỉng cao, tôi yêu ngày tập chân với COACH THUẬN, tôi muốn cưới leg day, tôi xem leg day là người bạn đời của mình😘😘😘😘 …"
+    },
+    {
+      "author": "Hưng Lê tấn",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Cảm giác thật tuyệt vời tôi yêu những ngày leg day với coach THUẬN"
+    },
+    {
+      "author": "KHÁNH ĐALA OFFICIAL",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Phòng tập thoáng nhân viên thân thiện ạ...!"
+    },
+    {
+      "author": "TRAN VAN NGA",
+      "rating": 5,
+      "time": "5 months ago"
+    },
+    {
+      "author": "Công Tặng Huỳnh",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Phòng mát mẻ, sạch sẽ lắm nha mấy bro"
+    },
+    {
+      "author": "Nam Hoàng Bảo",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Đầy đủ tiện nghi, mọi người hoà đồng"
+    }
+  ]
+}

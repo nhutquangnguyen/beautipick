@@ -1,0 +1,96 @@
+{
+  "url": "https://www.google.com/maps/place/Hair+Salon+-+H%E1%BB%9Bt+T%C3%B3c+Vi%E1%BB%87t/data=!4m7!3m6!1s0x31752f161a8d4a35:0x153b8f3729c3657c!8m2!3d10.7669241!4d106.6930121!16s%2Fg%2F11fxxy8hbf!19sChIJNUqNGhYvdTERfGXDKTePOxU?authuser=0&hl=en&rclk=1",
+  "name": "Hair Salon - Hớt Tóc Việt",
+  "address": "77 Bùi Viện, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.4,
+  "total_reviews": 38,
+  "phone": "+84 902 639 496",
+  "website": null,
+  "category": "Hair salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7669241,
+    "longitude": 106.6930121
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwTP5rghJlDbrwRGTr9wGhY-MZTqKz6x5Ci1L7Yy9Rvnth8TpQ0Tl2tzW1ewwmEMjfFbzV60ZzJdGHTnrfSOm7ieA6wzR5hTAFZ0QjEWhg99gsWAypDlm0PXbm2zogYCo4dw6wSvrGkaOje=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy56EDOjo6-KGWAuFc0jpwCbNQnY6LRw7BQuHMZ-thTBrecKLmDIIj3A9n43MVyNuabfshuaZmAzd7cwS5EQbRRHpDz4oEL3WYh7hG-Inusahn_ToNY0gh1YUN9etinIWunMJQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyNQzDaFiq3xan8rdjGRmYl0pnSxeW6PIdfDFLspbNPZLqzU-nCHv9J1YlIf0jBM7BLZMuD-KrXJ6v-1TAEQkFQQ2_LNZzhFROHrsUAQKc7wsIqd9Q_5c9xmDcGx83MA42-xyt8CA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwpQnnzs0QLgWmJSwwlJqjb1c3DZTVzNMp7gdPKLSau16mkZWpPYCy93EXeYBT7vb56GbXGM86AjMTlgLfnQIkwWRRah_q1QF8UlD6wWbGRJXiwNtwSkwZDDObtn78MGZORuh3t0WDtrlAs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSykbnxDlXXlWM5J1uNdGQ9CrR47hZUjOsuGPNlyJAio2t6sqRmnTawTfSUJgBIeJQs2v-E70pk44KhTu4Gnkrt6zlJEAMZUFPISnxQhFOKD2DTMnLQhTVnxSSHxZBGXm1hMosM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxKNvaG5NzXGC8IqxaEHef8iRNR5bIQehoXS9ribZA6IXqsHEb1q-Bn1V1vEMaDO4bHnZF2iR_xLknEyKyf3T6Yo5j7qGThFYBpQqypYEQL3-FOxUbPdWBQ_1nlXQX0ssZXrfx7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz7tq4RIsxd7t07kuSzI7iG31fTE1HJL0fR3uxm9CDrLmanK7bZpyhatAByiI6dLyXu36Q06MosxBKgV3-Qdt80X12UQjCvM7GzIpoLWcuDzZFTY4Yvf__jaynYxdlMfv5z-Rakj1PyMKAV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzAZtqIXBEsUMBO5BPwTjRH1pzc-hhPZQLh0oWusmXV-r3GlxslOmDWvuxH7mh47fhd7y175sAHpnmHQ43IeCHit-dtW6maFlj1x9zDXAbeM8aqgZ7CMO56dVyOdVXjeC_S-Y3-BA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSybNAl86O-FSnDmCRxZOw4B_xPTcXcI08UNtZhlaUdVR_2UNMLGigRif-tKVr_zSszKkuNCMe85rfiUsm-CL4PjjVeYYNR30Yc6amSE8Ldqzbwhap53s4IEsXsVVwo9eZvHfM-xUg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHbidcXe5A4a18P-Bvk52YwnfEU4np7aUiAStNlMbsCHe_pTUMJuG9qg0OQlgBWfDdPz1j1xOFVVmi8j_xliqJ87kWMKcBy1HkQ0hH993MQtupq-RasWIfzDEg2ilAOJATSFNz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzfbkDuNOwOuyy2jocdJFdhJXJlkfaDllqxBrqZyNFLkOguWMqSfuCUesoQY5w98KBkxR6CxCXBJOLzkDd-HcF6E_e1K2Jx3dN3NAgYpWDAa7QKBs5WrsOHhpgme0lwVTIUHguWdQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyhPto-nU8dJ_XxYzcyaStKH9d29tmU4th-nBVzc6Ub6xayFfa48qmHWkO0I4HFRxgaELvD6qmLTZPv_OEFOVmcfdpJCHN3a0s7zxfu93kH3RO71pcyXgdWFwA2Vdic9OCKBOrQgQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyZ-KywdrWaB0o5MDwSQF6uSyO1pNUXkfHzJ7Xmus5o3xyCjADn4ePbvHt35nI-VAChy0yiLJuw8Yyhy3zIoWiMQ3XJa_UXd7RXe812CDIzynP0zoDZX-IOYNL2N6rIiRb3Y9Pd4Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwD1J5VoK82keZ2RCRw3B-C71cjFtlc3riP943ORA-ruMSF_YYLeQ8_rHRyHmDkQ5TjS0zlwseEwq95tWqKOheDu-xiNdsBdkwlTjzb2S9f4q2hYIR9EDFZu8hpOcyIqBSCaGk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7VUfyEXdoQJIJN2ajEd2xUrWgjan6vH9izoyXCZMgEmXLjEt0x1iQNlX5F-r-dwydguDqVLSLjFQC_4yKhSINp6AlxP8C-HcfWtPQTNuK4yzYHm9hHdWKckzA0Bdi1aKVB_H8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyhnkWQk6X64UkY9WBK3u88P4jhm5NoQerRKS5448O1NKh7XcgKpCWPRwhIEWU4LkZJPLEKZ8jDRrNAGzY0nIMPDUzG5ZB_WUMfhQLqLad2xMG4BlPTkUpi8h3DdpeLqp7qDEtB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwWUn4xMqG0VcHAiCBsupqmXvGduTquvChCBpiT3nHfPMdqiNSQfhJMRGSwV2dktxZCwSIIXsBk7I7skjkFkP7ONEEPI7xxPRHGSQE-dFasm2oMUnkDBdXIIOWEDgSIe5bLJx53Z2f7hhc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyv8z3OtEN8JuLUxQBN6jx2V2nKHpnpktDY6G1U5HuRaw3MUqAXiaEjsuNN5F1IxHbPMIaMj8VuLEJJuLJ2DZ9-SZjdTnFLGU6q0MSUX571qPVxiDngv-7j6VqH_YITl44KzPw7gw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz76UKtk69hIDW1fbpRBIe1m5QDdlHIXF1YqcioKBIJD2DFW6MDvL_eHt4TVUgOZVS3Zo7vLCFcGlvFHeqxQetvWT9qysCbE93Ao_2XBc2NoPzZe_sEOd_mDhyn-ypzwxu_ABLS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSytZm_CN5VlWCiU_rdWXnQrGMz34faPpVxxSL_QMHWHjaRnmJpnYnYlJ2V3jm7fGQLXdss8WdCX5nlWCuNbV5WqWrqc_zhMns0SHeWF2TcwLKBuWmNaRjgGDTR7qTKlH3AO8W2U=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzr5TWm-89yg_tTE1Qrtago9hcyN_Oe5lfMjqghHgxUBFXvEf4UH628rhtz8yc_pP4cQ-zVs9kEMkUwyqAmBeXEM2yXLkKkEdQIIWWjAbnr2Q4ivBS_6quMWDE9wyJn7j0Btp8uQg=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Dat “Nguyentiendat” Nguyen",
+      "rating": 5,
+      "time": "5 hours ago"
+    },
+    {
+      "author": "Daniel Harrer",
+      "rating": 5,
+      "time": "a day ago"
+    },
+    {
+      "author": "rudios belgio",
+      "rating": 2,
+      "time": "2 weeks ago",
+      "text": "Je kan zien dat het een goede kapper is, mocht hij zijn tijd nemen, alles ging veel te snel (want er stonden nog twee andere klanten te wachten). Alles bij elkaar 5 minuten voor 80000 dong. Geen tweede keer voor mij."
+    },
+    {
+      "author": "Simon Sawtell",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "This was the ultimate experience. Facial, shave, manicure and pedicure for cheaper than a pizza back in Oz. Excellent."
+    },
+    {
+      "author": "Joe Licciardi",
+      "rating": 5,
+      "time": "3 weeks ago"
+    },
+    {
+      "author": "Lullaby ASMR",
+      "rating": 5,
+      "time": "Edited a month ago",
+      "text": "I dyed my hair at here, pretty sisters take care so good\n77 bui viên q1\n\nActually they forced me to post review, haha but it's okay. They are still good people"
+    },
+    {
+      "author": "barbara carroll",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I went to this hair dresser with the hope of getting a decent haircut.  I had been to different places but they never cut my hair as short as I wanted.\n\nThe owner of the salon cut my hair just the way I asked and I was so  pleased.  I showed him a photo and he did exactly what I wanted.  I also got a facial and face and head massage - divine !!\n\nMy husband also got his hair cut, beard trim, facial and finger nails clipped.\n\nWe are so happy we came across this place.  All the staff were very helpful, friendly and attentive.\n\nIt's a shame we are leaving Saigon in a couple of days because we would definitely make this our go to hair salon.\n\nThanks everyone for a great experience."
+    },
+    {
+      "author": "Eric Kocay",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "A tremendous experience.  Hair, shave, ears, feet and nails.   Been here numerous times!! Eric Kocay"
+    },
+    {
+      "author": "Allseen",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Vishal Mobile Solution",
+      "rating": 1,
+      "time": "2 months ago",
+      "text": "Fraud Alert     10 september 2025 i visited his shop for facewash and he charged me 100k VND Which i paid But same day i have to fly for china and when in airport i see he or his staff picked 900$ USD From My bag 11 september i call him on zalo and normal call but he didn't answer and after 10 days of wait when i see no reply i check he blocked me\n\nCảnh báo lừa đảo ngày 10 tháng 9 năm 2025, tôi đã đến cửa hàng của anh ta để mua sữa rửa mặt và anh ta tính tôi 100.000 VND. Tôi đã trả tiền. Nhưng cùng ngày hôm đó, tôi phải bay đến Trung Quốc và khi ở sân bay, tôi thấy anh ta hoặc nhân viên của anh ta đã rút 900 đô la Mỹ từ túi của tôi. Ngày 11 tháng 9, tôi gọi cho anh ta trên zalo và gọi bình thường nhưng anh ta không trả lời và sau 10 ngày chờ đợi, khi tôi không thấy trả lời, tôi đã kiểm tra thì anh ta đã chặn tôi."
+    }
+  ]
+}

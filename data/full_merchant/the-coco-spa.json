@@ -1,0 +1,83 @@
+{
+  "url": "https://www.google.com/maps/place/The+Coco+Spa/data=!4m7!3m6!1s0x31752f29d00bded3:0xd68fae09afe55a29!8m2!3d10.7712434!4d106.6920674!16s%2Fg%2F11tjqx6n26!19sChIJ094L0CkvdTERKVrlrwmuj9Y?authuser=0&hl=en&rclk=1",
+  "name": "The Coco Spa",
+  "address": "15 Lê Thị Riêng, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 20,
+  "phone": "+84 707 110 382",
+  "website": null,
+  "category": "Health spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7712434,
+    "longitude": 106.6920674
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMnYq0FUjiTo1xNOMU-T2_hdaWdr7MMInAeiaxg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNOhjsLA4G8TJNdHJ838z1auTbmhKZiSvZOrT2c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzvG02BD5nGoa36Y-VsOX7N9f4vkyeNItRBz51gcKVtitQcDJfmMFrHv-e56CcOgl88Dd9Y9QHbc4ZTFTmf7GiFIxSSGhvRwCZQkAI3A6M2R1RTGs2MrUCGM9SMK0r9xRVClq0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPMMG5IrHN0cmQlr7--d7ZnoQFeHzGw3V8ObQF7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxP742BAcatcCdXXvoVevqc8NgehrmLiKJwmli6m4LjpB0ppiP7zZyTMyWsSFmI57lEGFtOhHKnvl6EfJ0CqG5CSpgVXYwZFmqcmFBdCk4ZV8_nfkffXMNtZLqJE0ck5QlRGQY=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "김세진",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "스파 받았는데 안 좋은 부위를 아시고 집중적으로 마사지해주셔서 만족스러웠습니다.\n직원분들도 친절해요!"
+    },
+    {
+      "author": "gin gin",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "호치민에 오면 항상 들리는 스파~♡\n오늘 5번째 방문이예요~\n호텔에 있는 스파라 정말 조용하고 고급스러운 분위기에서 받을 수 있어서 정말 좋아요~\n5번 모두 다른 마사지사분께 받았는데 다들 최고세요~♡♡♡\n벌써 또 받고 싶어지네요^^\n코코스파 정말 정말 강추합니다~♡"
+    },
+    {
+      "author": "권태호",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "1티어 마사지샵 같았다 고급스럽고 편안한 분위기, 친절한 직원들\n한국어 가능 하신 직원들도 있어서 소통도 편했음"
+    },
+    {
+      "author": "HYUNNY",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "The staff are friendly and provide thorough massages. This was my second visit, but I regret discovering it so late. I plan to visit again next time I visit."
+    },
+    {
+      "author": "동그라미",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "The single room is clean and the massage is really refreshing~~\nIt's on the 2nd floor of the hotel, so the facilities are good\nI recommend it"
+    },
+    {
+      "author": "an H",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "I was very comfortable and well received. Since it is inside a hotel, the atmosphere is luxurious and I feel like I am being treated well. There is a Korean-speaking staff member who will kindly assist you."
+    },
+    {
+      "author": "Kihong Kim",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "It's a hotel spa, cheap and good service. The massage skills are also very good. I think I'll come here often."
+    },
+    {
+      "author": "Lillian iLash",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "I loved it here! Check the place out if you’re in town, great customer service"
+    },
+    {
+      "author": "Peter Nguyen",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Good atmosphere,exceptional service and super friendly! The result at the end is not what you expected,my skin from before and after is so much different!! Much whiter and clear!! As I got Skin Care - Ultherapy to whitening skin vitamin C . …"
+    },
+    {
+      "author": "Lindell Counter",
+      "rating": 5,
+      "time": "2 years ago"
+    }
+  ]
+}

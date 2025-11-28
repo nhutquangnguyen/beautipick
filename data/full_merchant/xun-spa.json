@@ -1,0 +1,103 @@
+{
+  "url": "https://www.google.com/maps/place/Xu%C3%A2n+Spa/data=!4m7!3m6!1s0x31752f46246dce51:0xcbb968e655d3cf80!8m2!3d10.7775425!4d106.7032876!16s%2Fg%2F1vh_5wnw!19sChIJUc5tJEYvdTERgM_TVeZoucs?authuser=0&hl=en&rclk=1",
+  "name": "Xuân Spa",
+  "address": "Park Hyatt Saigon, 2 Lam Son Square, Bến Nghé, Quận 1, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.7,
+  "total_reviews": 20,
+  "phone": "+84 28 3824 1234",
+  "website": null,
+  "category": "Spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7775425,
+    "longitude": 106.7032876
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipOCsAk3ol58sF4KKxf3qEhte7kAn2bzOvrZ9mj7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzZ2fLkqNqJwSa0UQ6G7AUINKEB9m47eJHPVVax7m8QNeuJvGfQM3Ue7jWxQe4oUPl_YT5Lg6GKfjvGmhp9i0nyXeuUQC7r_YuoUBlVQAC7A6z7G1vycw-76HG1MsakLMR_fnywbA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwcFWOd8P-jo58x9W9gf018ntpdEQ-YH7skTUNgtHzVbsgraVOaa9QzIhW8rnujpI5kf5iHtEceUDoLBs1ZAml1r_oAoJ_9ANKqQIPI1JE6mq0lihFLTtq2DjZJ0UThMup7SIpa=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOq1nQO_GkPOqXiTVQl3RbBAU2pCWys3VwcCHaq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw2EIZfvjNf8YTCA-I2YG8thojLMK4597EcDqLrQxDVvpw02rMYbRfXHegRuOEekHkZQ6t6ES-4vSz_DfL3jj8-Qq1WMNZv-aNVy9Tg7wvk_LdpZD13iNGmpFvhZcmD82pNOYGbjA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNZHeeW6UIAb1dRSxJy29Z0Q5oWldhr51L_WuXK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMAvpmRAT1cq7giU8nIc1LUnC2tyF-52C0pFNOr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwSJBPXQZjYU4R9czdszSYbtUuH5diyKhyzC5yUN6qSDolH0uj-mTQ0EQV3e4bHJ2mWfiDKM3dhffERwVBTkRsBZJjGdKcNmuHk4h2Kp5Bw1BORaYkCe-cxV2pcRVG4uttpPwT30Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM9-9bZeuHsgxz81YEyg-WeUYjDtQh7D1uTRDWQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOwfa9Mxiu1zLXN7FYCf5YZKJuel9aacpv65K8D=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPgoL3TBkW8xa7CtKBU7d4-EJw0OO2Lw42nVvin=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPFi1ciWGb3aNocIwPbnj94pXpEdjIKqgNhOEX-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyyZnw1Vc4-hfjQHdX6hC9a2M7Hy-vtcSr4etf0WDlrkD_sqfwLAGAv6TPKrlrGysWysQoECYCD3VihQanvIovzVxYSNMWPX0dPXYi1UTn2l_hCUhzXbZWnwGe10AiTwlwJ3QRF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNa_o0JBk80OrMognKJibxyw4_lVW-uIDO_9SzM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPOHhkbhM-faAiDxfRNxbp5lvk4SiAhmxTNXBJ1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzUf34I_QgbG0YH-wFaXCRznEOju4QNXLvFmP8sXG8OS96DbclX9jCCEBhF-l77wOfH6_ogxh4hCsgMpTXtk0oE56LK-Y-qfQvUYP86cbbr7qCRPaK_urNH7j-aMWSHPYyyrEgM3Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP1eF3KdtYO1BnILeqK4OC0qOebv6i2GF_XcC4A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzxF8QgLQpEsnCz1agpnzY0fPhLqu8ntqok7AQ2Gtxjum7n4qhOovSADeovz9Y0Iv-JJ6ErekdyAg0uOhV5pRQm70g4shAulOdSmLaRUJsaAlJG6-XBPBBeVeMzvzPf5xonao0o5swo6LPs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMVAiFsAUE2k5xZRhz83O6g8WS4vhAZiT1rrbF7Y7OH4M0QLofNGForpVU815_3KgryUrR0ZsV0D7L9OQ8rgprIjIT_eas7JnZKHU8rDnSshcooOKocCvQmkHI3icWbleU06-R=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz690FTcvxi-Z-1ATNplMDY9VtJg3JYijOAOfGpjlxQoIx3ifjE6m-7kmni9Vh3MUwY1HPlXsyrDS3191VTeq1TYfsCWppFZdtIEUgxzazLkC2SzqlNrDXGdvSJPpEQrJm8T8SP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwYYz9laLi-Ad7GRXis0zmEvuZwY_y49WvrOk5dom59Lv8RYFZfv3FrPH3OgQyejkPJwbIa3ddYP3HZBtKM1j9C5M-dIY9IzB6VscqaRelOkdOR0CHZoW8NNC-BW5XCnnIM3AmrA9dFLl43=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwrA1pl5zhZHom_xMsgmu4xg760iQleRjbCG0677IFTUnPkpXCytL-vtlxtXbtF5-4S8q4Ta7jUnPP2xFOaRwqf5p27PJQYbt2mZypWmQp1O0m3zN50MFIxBYNfofKH8ZM6nEb0xleZAA8A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSynZKyYlTf2L0BF67KjtpjF0D21dpYOD8Wjln4MZdTNOE1dQp1v7TqCVROLgGQ7uh5QBXuviaRasBP1EkSk6cZy2-6zZVk8jlLmH5A_DyaifazDD1RzV_Fqbt4IEcybHH1Xd2Tv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPfWLuue4IMn5422lUDyKCQsOa_Ry9b_ts1j-_M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMM8zppYZ_iGRPbUwtXBhEd8J41rqAO6d5pbZsW=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Jasmine Jang",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "spa đầy đủ máy móc hiện đại, không gian spa yên tĩnh. Nhân viên chuyên nghiệp từ cách tư vấn cho đến kĩ thuật rất tốt. Mỹ phẩm sử dụng rõ ràng, rất đáng tiền khi trải nghiệm"
+    },
+    {
+      "author": "Hermina Turcotte",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "My vacation ended perfectly with a spa treatment here, it was wonderful, everything here made me satisfied after long sightseeing trips"
+    },
+    {
+      "author": "An Giang",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "spa có rất nhiều tiện ích, từ hồ bơi, bê sục, phòng riêng, mọi thứ ở đây đều rất tốt. Gía thành có thể hơi cao nhưng rất xứng đáng. Cảm giác rất thoải mái ở đây cũng rất nhìu cây xanh"
+    },
+    {
+      "author": "Anh Khoa",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "đã sử dụng dịch vụ ở đây rất tốt, 1 trong những tiệm massage hoàn hoản từ nhân viên cho đến dịch vụ, bể sục ở đây làm tôi rất thoải mái"
+    },
+    {
+      "author": "Lê Xuân Diệp Trần",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Luxury spa in the center of Saigon"
+    },
+    {
+      "author": "Ness Phan",
+      "rating": 4,
+      "time": "5 months ago",
+      "text": "Lovely service and great massages, though there was time where I saw a staff walked in the toilet and walked out without washing hands 🥲 abit of a hygiene concern there, otherwise overall good …"
+    },
+    {
+      "author": "Moscow Newyork",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Ok, this is insane but I’m leaving a review after…12 years! Can you imagine how memorable this experience was?! And I gotta tell you this was the best facial my husband received in his life! He looked 10 years younger after that magic …"
+    },
+    {
+      "author": "Sangmoo Lee",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Good and clean"
+    },
+    {
+      "author": "Cen Nguyễn",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "Mai Nguyen",
+      "rating": 4,
+      "time": "a year ago",
+      "text": "Ambience: quiet, private and comfy room for couple massage.\n\nMassage: right technique, right pace, but somehow I didn't enjoy the whole …"
+    }
+  ]
+}

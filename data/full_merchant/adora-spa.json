@@ -1,0 +1,102 @@
+{
+  "url": "https://www.google.com/maps/place/ADORA+SPA/data=!4m7!3m6!1s0x31752ff38d20d0b5:0xd834edd6eaba57c1!8m2!3d10.7744062!4d106.6968138!16s%2Fg%2F11vf9grc1p!19sChIJtdAgjfMvdTERwVe66tbtNNg?authuser=0&hl=en&rclk=1",
+  "name": "ADORA SPA",
+  "address": "42-44 Thủ Khoa Huân, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.3,
+  "total_reviews": 121,
+  "phone": "+84 908 173 488",
+  "website": null,
+  "category": "Health spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7744062,
+    "longitude": 106.6968138
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipPMM4ZweQhB4LBfduYZT2xliFrCKpsDp9MClnY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyrXwaz1zklaEqmUQe_zW96Vf1Tdol7PquoG52xcHPBCtv1PaHIQm9a1PidK7entNejPKcDZ2a_OENw3oMfMcCPvbTxjB-spPue1LLAQ6v4hUIO0cMBHz39OYBmV8KGh_rFMe6e=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxXDXzNFAsCqYEOtKRaAOg64OtGDvueJNn6tdBhTupRfKtLidTcNPyX3GCphsY187AvoDPnJLbatz5lErRV3AFlZYldGpRnLdpI6Icxp54sVOzmV3G7B22oPcF769ckQohghJDmKw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwqSILdtQ5qmRzIpl2cih3GUcWY83rGOBtjCK5IQ3eRft7pnRd-xK5K1T0ztZ8RpXrATVBfs3dZdqdI-r-gw21gw5KNfrZQDcHuCwwwgDMGbbiQWDfKNk4JtHHUajni5xjJ7Q7Kg_F4g8BO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxHqzO0EwbrGntycZTbtrorGWIGmQiMeA2VrMTJ48wow3hiUwlKK5sV1eZdQADuTYrhTMYoQMM72oqSAIdXDsjpXIr40CQH5Wc4ZW5qWljXwOrjiyEwy3kBrdUP5S6DeGIR-MRynw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyldYPOhcnZ3xLzBB_80Oyl_2t-8M2s6NrikGWE3XBDo2mQyBAZ9k46Pq6zOMBByCw1es4vidbJbYfRTXGHONZuqu0aAipjQg01pU_oJ8nQ4Lj14wRFRkjBectGyS1DgCemqwJn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxnTLPrNQCYFdQY0VPalNXk1yBL6XFD9oRCb_bFqobRjKYYcG1-b1brPSlZzbQFIstUC-VjARVINgVN5AOgN1KYm8ayyGWzJoI2gPZ3sSuQ1t1M-gof1z5vq8_2yLqvTMZsSaJANfi52IJ9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzVXc68v8OnPaYsmrzu6fvTjCSl-TNj2Z6jRoAkSQXuSYbzS_K__5h96O5wISu9B7MNFLMisJ-0fYBP58Pl7N_mMbRmXh8zAmQQnUOzbBml89QUZhNX31TS07n_oYbErfiwW1UGHAKH7Xc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSylnhaZauXdCWPyhv0S7w57q3elSKqD16oLuNFt1p-swsOI4s5qh-fYkyr4GvOR-pR3i_hJsjvPn8RwE4QV8MdC8bHsXgaZPJTjhymXBk77zf65gRqDU21ytW_3qXl9IaJdqKI3cbG8HWes=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzUJsRcj1-Sq2Wo81a3qKtRDJ_B5B9ZhZ07fRUzeq4pjjQGy0QNJzE-YXgx_ek7oTIeGp4Az1QTe267kqNTUF42GQ-aMtH1Eoo123ys58YEI0GmNniTULvhk65WYSok9C2Aw0nHQvbzaTN2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzimEcLOMBMgzCSCkt69F6Q02RKrjLFDyMN4sHtspaHhR_uLUbHdkCQVAjsBB3OX62cra-AHk-Ai73g2OaLeitZUa1M6twQlo3ouqlunBc_qAtqKi0m4U2nXHaXHdC9YFep_R7bjq4KwmY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN72fLNkub7K7ra9WobfIS2Xiykw0475H7XuA8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3Cy26UVAnJxlWEbAeuvtrFS0E6rdcF8T-2KuYsxv2XTgFhyZiAZetOH0EHV36KyqB6-khz1dRhSJC4X1LUn8zAvBesMFjJAycjSTKD65InzYtJ24pzWG67Z42x1kkdlrdkgqBx9Npn7eF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzNXfLSZjydpNREndb33PkHoEchGG3k375MALkoeVz-QI0niqS27ZhJq3XLx-t0WPjS8YxpsRHduUbY0T8F7sRmiapcyRw0C5dzfSkKF1dAjrek_XNgawDB8j9S6OGUXiUuCIQWuJtkIva8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxz08ugP0D1mDpLWBuPCtTMO2t0Sn3qkorl6v5s6ok5ihl5zfFfqLpxK203n2m68QErspAxCwIF2Y8oiBmsAOHDt6G-NJ-L5dvXfZcCTcA12H32c4Pz4rEQ4wrIIkFVOvZMvi4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOLw5EV9rg-qxFeCwfDLNpIsS1R7QjdeGyEWLc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyMLdZSdaU1qkZ1rVeOoduos_2QB6kxalVa1xveXm_BRag-tfI-4bUvbSZv4HEBxNcPwsnqzIxVZuyXppVEz4JbdhLshm-G0EjNwsmxmRDFCvUOOIlM6kIiaAu_aM5Cz_tjI1rn85snPWBO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSztNMnEnmfteuA57D3eFMqG-rr0Pw1H6tAQgqUiZ0hx7gfQfNNOZlt2EVb2M1WGNugP804BOOtlUmNqhH_OEWCiRYp9brVtvNgB4gmTFX93IUDvYlciZfX8WS_NNPoNfuzqdNDUFbvVKueH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOM2_vPtNuKU6p5fKIqerjIJWHwB6pAK6jePmw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN8FZcr7-QrG2rPj3wyQ3KG3Y5sm-keQw8yUY0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOuYNILB8S8hNUQmSGmci1KiVmHKE2kuYVutSI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOXhwbgXsPUCTSuZUyEn8vYxuwp1hZD4YwYGd4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOjF8iKnlzYfseK7HjDpERcNzxZU_5oryzhZU8=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Thornest Streetch",
+      "rating": 5,
+      "time": "4 hours ago",
+      "text": "Absolut klasse! Kräftige Massage mit Handballen und Fingerdruck Wärmeumschläge."
+    },
+    {
+      "author": "Toàn Trần",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Trại nghiệm massage  rất tốt.nv rất chuyển nghiệp.tôi se quay lai ung hộ các bạn"
+    },
+    {
+      "author": "양승룡",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "호치민에서 여러 스파를 다녀봤지만, Adora Spa는 정말 단연 최고였습니다.\n마사지 가격도 합리적이고, 직원분들이 모두 친절하고 순수해서 편안하게 마사지를 받을 수 있었습니다.\n어떤 분이 팁 문제로 불만을 남기신 걸 봤는데, 저는 전혀 그런 느낌을 받지 못했습니다.\n여행 첫날 일행들과 벤탄시장 근처 다른 스파에 갔을 때, 60분 바디오일 마사지가 30만 동이었어요.\n젊은 직원이 이상한 제안을 해서 거절했더니, 나이 있으신 여성분 두 분이 와서 마사지를 해주셨습니다.\n그런데 끝나고 나갈 때 팁 10만 동을 요구하더군요.\n첫날부터 기분 망치기 싫어서 그냥 드리고 나왔습니다.\n그 이후 여러 곳을 가봤지만, Adora Spa만큼 건전하고 가격이 합리적이며 마사지 실력이 좋은 곳은 없었습니다.\n분위기도 편안해서 정말 만족스러웠어요.\n추가로, 베트남 원두커피를 사고 싶다고 여쭤봤더니\n마침 오전에 손님이 없어서 직원 한 분이 직접 근처 커피 전문점까지 안내해주셨습니다.\n수고비를 드려도 계속 거부하셨어\n그 마음이 너무 따뜻하고 감사했습니다.\n‘이런 분이야말로 진정한 베트남의 현지 외교관이 아닐까’라는 생각이 들었습니다. 🇻🇳❤️\n\n호치민에서 믿고 받을 수 있는 마사지를 찾으신다면,\nAdora Spa를 강력히 추천드립니다! 👍"
+    },
+    {
+      "author": "Aung BoBo Khant",
+      "rating": 4,
+      "time": "a month ago",
+      "text": "Staff are nice, you guys should try to get a good massage there."
+    },
+    {
+      "author": "Andrea Bashfield",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Very calm and pleasant couples massage. The scented and heated wheat bags for eyrs and neck were excellent."
+    },
+    {
+      "author": "林水果",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "不是按摩 是摸摩。我自己抓癢都比他還大力。只會一直摸，時間也不足。 1個小時只摸了40分鐘\n\n第一次在越南按摩，以為都是這種摸摸風；結果隔天去另外一間，比較起來這間真的爛透了，爛到想留評價。"
+    },
+    {
+      "author": "Quỳnh Như",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "massagw đã nhức náchh nhân viên làm nhiệt tình 10 đỉmm"
+    },
+    {
+      "author": "Ngọc Giàu Ph",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Massge rat tot. Nv vui ve."
+    },
+    {
+      "author": "sang pham",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "big"
+    },
+    {
+      "author": "Junette T",
+      "rating": 1,
+      "time": "2 months ago",
+      "text": "We had a terrible experience at this place. We paid 200,000 VND for a full body massage, but at the end they handed us a paper demanding a tip between 80,000 and 150,000 VND. They wouldn’t let us leave until we paid the tip. Very …"
+    }
+  ]
+}

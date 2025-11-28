@@ -1,0 +1,104 @@
+{
+  "url": "https://www.google.com/maps/place/Ti%E1%BB%87m+H%E1%BB%9Bt+T%C3%B3c+Trung+Hoa/data=!4m7!3m6!1s0x31752f163e5adf01:0x8fb1e082eec0c06f!8m2!3d10.766861!4d106.692464!16s%2Fg%2F1hc4hnr6y!19sChIJAd9aPhYvdTERb8DA7oLgsY8?authuser=0&hl=en&rclk=1",
+  "name": "Tiệm Hớt Tóc Trung Hoa",
+  "address": "142 Bùi Viện, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.5,
+  "total_reviews": 100,
+  "phone": "+84 903 830 662",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.766861,
+    "longitude": 106.692464
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwBwiUmJA-BDN9bRTXjQShLDcq1rzQCw5H0EwMAx329ZWWu1EN8kal4fxkxH3ShNKh0TxflIV_yjcM32Jwc5MqQYc8kMPLnqCEtrQtBL6ze4Nv7AZeXffxKQyAzzn1qTNgERvrq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxAUV4k7Hd72jT-eXyJFZkCbWEPF_0banG3B0WBuON8UPm2kUpzjQhIYImLyjNOM3sHrKz1eCuxH4R25ftKyZB8KZcYlPe1mVM05_RtyhKkL3XkL7GV5j4jtRRSmRYoUVs4r4M_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz0Ing9R4jAy_4ZWbgx4hb5NkpNB-TRG4BYjb_ofCrZ0Fd2NszXzwU7El8DEM95uAHYw8YiUjUmcC_gtCJa7BzcX0RshZjFZ7lvXiJQeOFdiSPaj7CUFTB1ycdhJ0X4KkG8425_oA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMcj2aXVhRzq4aRFTItpC8ppNyZ2rhV9qS4ojELV_KkyTHJDNmOJkIKL-09QwRknp4TwEJXRs2WOixTNdw0UiwWASWDvsXw5fRMAAHBsQZgbpHVODVB2Pn3AzXLVrUlh7p8Q0r=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzekyFkBKQ_zp5RxkYlv2wZL_lakQbqJoVe8LB5ULaohaHovVxE0uK1QNJVmJ7WcGtYWEvUUGvX3YmyHTreYeHsuhmW-SVfGGCxYdkGiCuvsYrigVu8R9_OPZEerSImZVLbsm6OdQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyYgZuCFiHf64iJeF-5LV_aa2FARLBS8d0XTcOOBXF5T6xXS_VRkiJaICf7C46WNWA4hnWL5pyp6IcjWiL-YzRhQkPdQbfTKFqbjk1kQrIbgKf6Tj4kpxtL4W9eybtGG8VFgtXCxg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3RcFGYH_1GpLBfZB0BBHHAjWPpPCgSaxu4-a7PjymaXfu7GZOG5n4BYh8e8QLFAiBK0SdeD1A5kypDfchhe7KhrOtUSnbPnSHDJnPupXCd3dtgz3kmHvlbKcgVDMtrs0VU0Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwPeKQcbZi5_stING0JilOK6FtbpJjb4pHffn1a-gSzgQFk9KOYkfFf5tatKCkPH6bMKaQWziXuMcOe1wHAgT3hWDI2PG2iff3sEEkUC9Ab15JFzCFaRZyF-WbPMeYCnNGhyAQB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzVaIedhwHP_2Fbn3LeidTeVNZN9R7ovKqSwxlHKelYtIsoNq7YEJb9kPYRQRLr0PnLb2xiq42ylhGxoU0ez5LFacYyqxmkgSYsg4KtKvyaaynKlpXBCUc89Zy4Bwo2X-Gwx80=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx3OZ3LLTXVIZJNyYD-IJU2tk60VeFf8BBkUJlD4mnDfeMdDfYKUSnrY7UYa6BkMS9uO2tM94xXMbUe328N6OvgfFbQPBIQSmEokK_lq624Fq2dyJi61VvyZBk5GRgaP7fstM4l=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxD4c9oazwEC6gvkw4-HhsAIFnb4wWEpro8ZetECbnAfPRv7o4qvlA-Is2CFPZKkMRvXRPuo31vJ5NTtnavNFoMhmzA07ACapz7VSnq6A1ReIJxstX1JQD2zTWoYvrSgDJqQGeb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyilLH69psbhDqFEzd0gE4cLn8FH5IxZdUVFWt1uEwFwdBizHWh-RB4VhHOKZ5OTjQF002JOhXyoQBGx4Zp-5AGLgCgSuZlqDmcO-AXIWl_oYzVH0MK0XgkzELtnlWu7YdYvVUT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyZlTxewPsY6hPfG6hXRjY_VrgfdHrrbIvLW560GpG0mW0s6uIOAXh7rRwWIAlrRHtTb7iRrvRTe_OCBktwLytatw30Uf8HE8RrjisjjhJehseyHot8idpXKK2lu-MPE3gk8DIFsg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVU9RMfsfx-Jli4_Y7SjBnZ1BnEzzITmqFezxIFFX-Ytg67REkP7-Q09WqB4Q2_2UWGYAVa5RXiAkIhikSNsu4TcAnkXfDmzN4k8sRwPSTpjDTMayZ7p5djgzilo2xiYHujXh2Hif4lz9h=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxC_ZAHtvPjwLt3VDpU4j-eDHGMdkp01aYgIHYAToiwmdsdffuRNNielgppm_2oeLWvo8HFsUzsf76QNgaIQE-zcufPpwbOE0IbDPDAMbjwv6Fe52mADTyr6j2nRME7_C8gfiJiLPcFR3Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyCAw2A4eaOftM1lOc_WpJzwg1WIb_1ohkhqyzzDm9e3xvsfbPrRTf0Z0uQfylPGI2ZqUGiNplIDfVV_aI30KsZx45HByjlIFkfTeDs6QPE6WKmvWLfGLip2MiQIkHfeheAcgfI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2M1BAywftTaFzXKuqA2mI5cIvlFNmZr4USc0v6vtdkiiNbhcdgNoOHdNFq8rxHeOn1oTJDfkZn1HaWtA3sSmunX9nzBpvinpCmG20uJW7fD-TGN25Awic6SfUrCjYstZhiuh9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySSAgktszdT1C1hxZP6IlTFfGf2kjsb0dIyU3CAhBXJQmELNiodrqIHY3ycBToN4z2Y1ugNnjTI-pNLq5vX6VnY01M1Y466C2CT_Wx4EOPpU6gcTx7sGeOQNVeMsy0ydimuqOdBuem4JkX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz6Q-VCfuptvyw8DO5-w85Ks3Tixib6qVoQnx4iKuKv_64MRvVCkCPbgFwQPUQx3lek0s52BYC15xxOkmftlGpWeC6b3cnFM2EPGu4gv77US4A-WxrxF0T8cG3cDeVxwnwEPtZfvWAMmB4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwDzmiSsZO4sQ-kMhwDcdFVn51Ypu1ue7pWnc2okZCrhmwh3vLsNIG9AVvgBMtxh4SDDaHvli4CAlD_Pkpdmhi15DuujU96OlaJSxrXfERvDDvxpuV7zuKnk8a1nDCUGb1-eu8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzcqmwRDANmEJMw3pitPn4SN6C1p50R9qB5qY4PSoX2dRBXL33tGbSB1IWJXulHbT-g0AIg4Q0_oxVuSzxQ_EKHoNfkrO-lVYYWTJ9pcpBvI9Ko4oJqOP-ivfGTyMPSxmaQaPk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxgE-AtMQ8iaEKThrn21bLSVA496YtJkP2XePwXsSP4j2K06amwSe4X-rJHpOAiL3Pg0N7cTRxdiRbDPJ3_H_r0hOb15qmCZ-sUcRDmwCZfrvvoy56svsWKwU0L00KPrYX3Uu4gOw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyp1lK75iYcFwyQ8GP18Dkv3Ap_kv1-Gep92FgvB6oUUhT63jaIkTBMpoNl4PMaU61g93UXSJwv0ShbppqAkv1BEXHvJg2ZdY5ShA9vl3ia5DMd82bdq4lHyzE0H55cexemtJWHJuxItpWM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxAIXraUtakLtxGwhWRRlhGJXdZXHj6_BecZ3BV9yCkw-ctBZABw957FwVYO0S3LE-MTyRbOVMjZ8qVMdCHA6pMVHon2tNYjNcwEfacMUq4XamloErlt-8A3-fITBpzX8erq75aJElkx4FZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzKEdj7Xc19-4ol2ty2eV6ydlTY0AXVCOxJHZU4l8fg754URSKu-OYojI9ULA30WeSEHmcFhSbkxDcIWEQM1uAyWPlnju2DopJvc4jFKM_t3wet4tSqYMnu-ltDOxChEMap2cQ9=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Dondy",
+      "rating": 4,
+      "time": "3 weeks ago",
+      "text": "Quick and easy service"
+    },
+    {
+      "author": "T S",
+      "rating": 5,
+      "time": "4 weeks ago",
+      "text": "Good price 150k for a beard trim and haircut. Friendly Barber, would go again 😃 …"
+    },
+    {
+      "author": "Tri Trinh",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Very professional and good pricing. Will be back!"
+    },
+    {
+      "author": "Clint Canty",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "No waiting. Straight in the chair. Haircut and a razer shave. Staff were attentive and extremely friendly. Highly recommend 👌"
+    },
+    {
+      "author": "Serge Boudreault",
+      "rating": 1,
+      "time": "2 months ago",
+      "text": "I had my beard trimmed here by the older guy working at the last chair at the back. Wow. Never had a worse beard trim than this. Ever. He obviously had zero idea what he was doing. I had to try to save my beard when I came home. For anything related to beard, just run away. Fast."
+    },
+    {
+      "author": "Khang Lê",
+      "rating": 1,
+      "time": "3 months ago",
+      "text": "Cắt tóc cho con trai mình 2 tuổi bị chảy máu sau ót và bên hong lỗ tai vẫn lấy 60k không lời xin lỗi\nĐến khi ba bé qua nói chuyện thì kêu xin lỗi thông cảm nhưng vẫn lấy tiền nha .\nKhông biết tay nghề bao nhiêu năm mà cắt bé như vậy nể thật"
+    },
+    {
+      "author": "michael ross",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Really happy with Haircut & Shave with Mr Dat. Approx $9aus.\n\nReally happy with ear cleaning by Ms Ali."
+    },
+    {
+      "author": "Jonathan Bessel",
+      "rating": 1,
+      "time": "4 months ago",
+      "text": "Don't come here for a shave. I was cut pretty badly."
+    },
+    {
+      "author": "Yusuke Kashima",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "丁寧で上手"
+    },
+    {
+      "author": "stephan yip",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Quick and good."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Vi%E1%BB%87n+Nha+Khoa+Th%E1%BA%A9m+M%E1%BB%B9+Qu%E1%BB%91c+T%E1%BA%BF+-+SAN+DENTIST/data=!4m7!3m6!1s0x317529f4f3286175:0xf6ec3d24fc9d0cc9!8m2!3d10.7844059!4d106.6830765!16s%2Fg%2F11fj0tw4pm!19sChIJdWEo8_QpdTERyQyd_CQ97PY?authuser=0&hl=en&rclk=1",
+  "name": "Viện Nha Khoa Thẩm Mỹ Quốc Tế - SAN DENTIST",
+  "address": "05 Đ. Kỳ Đồng, Phường 9, Quận 3, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.6,
+  "total_reviews": 367,
+  "phone": "+84 342 282 828",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7844059,
+    "longitude": 106.6830765
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipNY96rcqTZ3fcPIHN8LVkxYf3lsza358RGch-Xe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwcytojKZcfnVEochYAHH3hVuLsF1cRfbN4c8LN68-fquzvQnHazKSKRIN2t7lclRWg1HFnQlcjLvsfR9yAa2ibQm4qvD1ZTfrr1uRnxA4BT-GcAmOja8Yo9gYDlW7YHmVgvdnT6Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz0BCqFDEBvBjlqXYoPu_mRnZmj720yTAGo-FMOrx-VpuJ3DJuzx822govmAJFXh3atvP8flAVCmpdLBiI95k3jdmH3ILiNJRXpbed31Hqwq4aTrQwvnnABMriOVDlCC6OqLoPO3Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN5O13CjOisAz6xKhLq9sCTT9TNNHeeMQ3DwW-8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwS2OTVzb8OjnQS1ncnQG_w_z_h0aT-H3HWzXgh-7mlTSfzIMqKKiUBAJLq1fJqXIlYbrPt7befHmN94tygvSOG5-xRys3VoGMGntes8AyT8UQr9uXD3nWEL5rtI5But1IpRo4Hyg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwmhv-wAVfNUXpeYQmiXUlESwiUvA_45I0GaHV9zBYn3Hw6hqRKpfswFnkSMBbnXY57XpELxqPcSbGnbVVCIxJe09Vs68VUhmCNDm3YNunZc07QcWw50X8ATuuL3T9cHGp-zrNtpVMWhJsF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzdKV-41iy_WM3g11ApasW2ozwkDcVVi3n53Nv5IAoxVXrNcbcNOnAe525p7BTgi5E4i99sv5XVe396tH_tyum4aaru6dXXv5rtk-mALLIC1qpnpTvXphAHr_o9j_SrnSsEdkwN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIgjyPi3CS1ywI6TDo8kxr06nmejXuLcnun1Ww7iSdB0mi_C0hygvCAJz89TYskolrEc3BzvlqXnzDeP9fAnuqLdHytkWWhNHYQk6bl3iWQ9rQKCCB2xwz2P8dpwa8nzPaGCATrw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx1PTQuzgqYT9SBg32cJAD9mDDf_u0QePnDrvxFxOOwlT4wun17BbpMpxxm1LzzA_gxtZx9PdxbQHYCalS4zJ6cVRuNuDbdACmMFTwfAyF_n3z6mw3Nt7K04dP11UoaXDoc6xpuvQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzxZSHMIT4wFldHgzLRPo8FGiAnzaKNDxIBAmeklefO2Izyo6kCIKW_MVO0EGWIiKdNkjeCW-iU32H2ABc1bYlQ8BcOxaZc7tx7kJi0wf9uN9Dfn6tV8jXccGfEvpoQvuAKeHaE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzoqEhlwR9FZtgaWiKNZTfeA7IUJupgfOS27vs1gSgkrG81wsFix4Wgv58FmpB63jirm_owJNKhelMcn7E8h45MX9YUzUDoGOCBqvGWaYih4BWzUrRCdDDm-RBz2M-poPD-XhwS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxzg3EDYlCa8jMJhsT6o6fjjipY6-QdPt0aTKJX8wejxRrIgcns6rfnMqloTrLs7hWmi_YJwzbPl3_UQzbcTdESd3G3GvEw4OtBW1IzbJ9BeOkNwe9b2rR394I2EGf1cBeyh7lH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyhKm44WTW03u7PzulqyqxydSSxOFd5CxTdGThHX5Ol37JVjfb9Ie_TATm2TdOVHHoiEPV_mQtG_-L62YAHhF4rnc7w7_KYASAAWyI2Ta8fghetNQ2KgAqwesaiAdy1V9C2EMgk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwYoZanw8KDR8QJdBWQg6uDaOyvqtvVpJf6RtaTunSuvftGx5mDaSkk7c929V-Nj4pwDJMS-Ep_XhRo3tH8mYFleH2V98Avil4hfJ_1chOzj-gCO6-PO3VkqhzR179G6b6C906MLw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxa16DKAXu0SsU4SQvyewJ5FsVtBey7U9D0ku4_HeZ7WuP7V0YDc605yAu2o-u7vH0_b-3JrG1LlW7Zk5mxKg0S1NgKcdxMviD0i7KrpfjkkHpe4YprR_khr1PecIQ55VM7WtVjvXWzUXkx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzyEe_xpePCfNeOeYYuFrbVPhABMZpsrXf9W1UQ9Pt_PE_MAyXCC9z3veL0DZqsGj8_dNp_e-LSKqewbyt5dwf-g0q91ofNJ-3vg71vqbL89oUxuM5GPaHRfb_gBrTPFeVz50y1FA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzv7NEQMjuGiGHRRLQAB_71ZAYkF5RKPj5r5z4iHzWGZcO6Co6dzCIiUMA-FN6A9gKltYEDXblYh7bqBBdUfGZFlwYws-pssuIL-JVLHzu6GCBgA0Bi30Ukqed31nssg4fDxbGv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxaceyhUHxSUz378re4sGNUj_rvzpM0E2_CYzhi9qkqsfyHOPoqI5Lgb2_oh6nhIBtcrT5cXeokpzTnPGPH2QlI2ItKDkPzBmyhbzqBeGvd85-6NLqYwKc0gQb2T3jOq1YUkoI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwoSW_nxNVaTqfFCwXfk4ux2Ycb8_AXw8UuE5MtEAF8bG-7o_TpzW_WkolIha8PRfViSyT7208ebe30rp_jsqhu4rNtSZryOmADuoUcYCthWnOLqKt1fO53-ghHixq4FS2bSQvScQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxs3tf4HBM_vC7r3n0d_Bv8biLL62Sw5xhyYqJYiAEZF7VTwblTLDKysSLkhdi6B4-W7WYEakyJ42Hw8zyoGWm7SYS9g1RSbHzcjqcV8MPWlIG3tYZcXZp0H_Box48BHjsw0IhHQg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxqEX8IM_JNlPFM6L8aS_fEwXaav2LFhkHB7v6KrmSusjCpGIFMAVTqAwTioC6kJor8WAaBQH3ShEfrRuQaS9HqduSMh6_G0eVFUnqhl494-7FvlAqjnl6NY8Q39sq3xkfea4Hx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyX19Wrnt_rZHtm41cfwBaQrpDz5mIZbLSSzsgb6UOOUxRILOmT_Soz7TvZN4Dk5FmMlUmnHXbDaw67TRZxOPazZUvKMcvS_wFc9GSkd_IRZpvZSIrI-bMc7R5Vb4UG0JU7h8sh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOVx4yg_5qepHabyViONotqU1lCcp6uGU_TPPKI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxodtxvtEI7D2ntuHLW7s-aIMwTyOEXaDHuCyd2B2sLu00g4j6F5jrIBdhGhEP4jAhe4QrH6MUgRv0gNlzTR7dO7ktjAncgJk9ha2qJJltZm9Q_QmntGxuNg_HsD_TN4YNo9cr39w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyYYmj2Jz2d9ifbKF7ZgnI5LLLyiMsbtWjzgIk-lu9K2ClzfLw06wLIRkWVgaGGJ0gRsvHAvUUPCwJJmoo56U2o1CbM4ViEgpqFirkzZpoV1tkvg5aL1iR3VLHkAiPAexW7-O0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxKMv97lyNmpQOwok-kC4lUtbA-LHuXRW52biiONboyUjzH6gBaklBHwF-27YDBaO40l-Bwwjj7e5DlNAgtIHoQfiQh8GyHFJThvK3H5qtW7R7dl92Hc8dHJCZkafy31k-1WrmdAg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwou19E7yQkUQiTqK1LiTnbSJVSPvZHDMvX7wX4OVpM32CT0epGFwTbpkKIdZ3BCGUddWcJPl2rGiJKL8mWeZgDtbNP31I_3dFMMyUDu88fQ4vjW9t1mjOBfsBoE0hUBpT0qkyHMw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGGJkeyjRXqZDty6C4rbFYliq2FPZTFNHI5L2qol64bfmKQtZ0_qB6cZlWpgwc2Ro650wLZDq7IH-l0_2Q4DtLcSX0xrsWgzAiYIMn97md--ZzfbDA5K--rDLhWoRdc8-1XS_A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwCg3fo2tQyLITs5ea3xD9qjgzmQaHYHMnxwmo4Ouy4BiE61c5wRdMtVOgISsBlHEnhvFxHsPNTIHwryvgQoG7-q3vWc0EH-uSkH3YqMfUEEbSaguIeFzLOGP6PXq615vHPuWRS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzHqQFNPjO96sApuipGXgio01qDL-oLFwZEwcSw8_R3h_NyAdt5CUIPuuo7eRId21ZdOJCOl2kaTwdzAwV350M19p4Jdsn2zl9ed01xM8ZBFlHkZJIo1xcuCLoHauNDY5X3kFCBVA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwCguxH9tCtvrhJSQDU6ISksS3e3cnwE24wjcZVS9O6eDwXm4mEOOdPckkDmwNdYou2LWy95Ss6wm098VRSbN9wTm9FbERNajQjV-lHljecL6wFhioXBQOCjjbm_ovx73CSwYB_Cr-CzgQu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPUz9zvXO-cwPSTErwnOQmX2iMYH_XyMQxnIkf8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNk3XHYvMpmuLaSwLdcjs51odgTLX7kU5Ok4h9E=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPx1gFznPGVJOUWl2nPd96j-0hFLGBzCDfbtqSg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOWPOFDgnoCdfoZASpcSoxQEkmQoB4K1JgOKL-c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOIsdSLVe33ZJOyypCLOd-jsR6_2lHGTnIcsNVx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx7PHM_Z76nw6MH9BYhbbAuEJAtbi5ILeOhWlsLcOLOooseES-nC0j_yd_-scffns6IrSIBKrXH8bX691ZdUZBrFM_GaDeRkDWC_r22S6qjcWot-tJ4ETu29hFK1ZZs6GJaGG5DkXwiuiRt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxuy5uEJGJ3uu1XjnUtf_V91qCjruurcos45DBE45wRS4VvhsMEBjH6JajsGqARh_xwl5dIRG8ueUZlG_4oFy3BZg2jutcdf3jyjjQzg3E4SmI-OQ4AsFNlccASz_h-Bly4w-4FkIhm6U7n=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN0MdzRdOXxMBWKGMJy5lMeHybOFJlQtvUQ2Xjz=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Yến Linh",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Mới vừa nhổ răng khôn ở đây về, t thuộc dạng rất sợ đau, t khóc um sùm luôn nhưng mà từ nhân viên đến bác sĩ vẫn nhẹ nhàng trấn an và chăm sóc t luôn á. Từ bước thăm khám tới sau nhổ rất chuyên nghiệp. 10 điểmmmm"
+    },
+    {
+      "author": "Vanlanhservice",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Dịch vụ tuyệt vời! Chăm sóc chu đáo,giá cả linh động. Nói chung là ok lắm"
+    },
+    {
+      "author": "Nguyen Thanh",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "1 sao thì thái độ con nhân sự âm binh tên duyên, coi lại  cách làm việc của nhân sự này, nhân sự mà làm việc ko chuyên nghiệp ko nên giữ lại bạn nhân sự này nhé"
+    },
+    {
+      "author": "IRENE ROGERS",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Absolutely loved my experience at this dental clinic! The staff was super friendly, the space was clean and modern, and the dentist made everything feel easy and stress-free. Dr. Hoang is excellent in his work. He spent so much time to make sure that my teeth were perfect. They genuinely care about their patients, and it shows— Thank you Dr. Hoang for giving me a beautiful smile. From Los Angeles, CA"
+    },
+    {
+      "author": "Hà Anh Đặng",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Em đag niềng bên này , phục vụ rất tốt"
+    },
+    {
+      "author": "phuc Luong",
+      "rating": 1,
+      "time": "4 months ago",
+      "text": "Tệ thật nha mọi người nhất là khoảng nhân viên. Mình có đi tư vấn niềng răng ở đây và thăm khám làm sao mà khi mình nói đến có tiền sử khớp tdh thì bạn nhân viên bảo ca này liên quan tới xương gì đó và định giá mình thuộc loại khó nhất và đẩy giá mình lên loại cao nhất là hơn 40 triệu cho khoảng 1,5 rưỡi niềng. Phải nó là cực cực tệ không có một tí chuyên môn mà vào xỉa xỉa vào khó chiệu vô cùng. Tiền đó ra nha khoa của mấy bác sĩ uy tín còn rẻ hơn và đảm bảo an toàn hơn. Seeding ở đây chắc cũng dữ lắm\n\nXin phản hồi lại: tôi đi khám cũng đã 1 năm và bây giờ tình cờ đi ngang qua mới bức xúc kể lại và không hề đặt chuyện ở đây. Sự chuyên nghiệp ở đây là chỉ cần 2 bộ phận bác sĩ thì chuyên môn và lễ tân thì ở tư vấn chứ đừng có chen vào quyết định. Nói chung làm vậy thì doanh thu bên nk chắc chắn giảm. Câu hỏi đặt ra là bàn cân sẽ thiên về bên nào? Uy tín hay lợi nhuận?"
+    },
+    {
+      "author": "Ngoc Hai Yen Pham",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Niềng ở đây êm lắm ạ, bác sĩ và tư vấn viên rất nhiệt tình và nhẹ nhàng. Bonus thêm có ưu đãi xịn lắm nên tranh thủ niềng luôn, ai ngờ êm ru, ưng ạ"
+    },
+    {
+      "author": "Ân Trần",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "✨ REVIEW NHA KHOA SAN DENTIST – 10 ĐIỂM KHÔNG CÓ “NHƯNG”!! ✨\n\nHôm nay vừa đi nhổ răng khôn và cạo vôi răng ở San Dentist mà phải review liền vì quá ưng 🦷💯\n\n🧑‍⚕️ Bác sĩ nữ nhổ răng khôn cực kỳ mát tay, nhẹ nhàng đến mức mình tưởng mới gây tê thôi ai ngờ nhổ xong luôn rồi 😅 Không đau, không bị ám ảnh như mình nghĩ chút nào luôn!\n\n💁‍♀️ Chị phụ tá tên Nhi siêu dễ thương, nói chuyện nhẹ nhàng, hướng dẫn tận tình. Mình sợ cạo vôi răng bị ê mà chị làm cực kỳ êm, không buốt tí nào, thích ghê!\n\n🏥 Không gian nha khoa sạch sẽ, sáng sủa, thiết kế đẹp mắt. Vừa bước vô là có cảm giác yên tâm.\n⚙️ Máy móc thì hiện đại, công nghệ xịn sò – chụp phim răng xong là có kết quả liền.\n\n📍Bạn nào đang tìm chỗ chăm sóc răng mà dịch vụ tốt – bác sĩ mát tay – không bị “hù doạ” tâm lý, thì mình chân thành đề cử San Dentist nha!"
+    },
+    {
+      "author": "Le Viet",
+      "rating": 1,
+      "time": "7 months ago",
+      "text": "Too bad, too bad: pulled out a 3rd tooth with a prescription without informing the patient, only told to eat cold food and drink cold water, not to eat spicy or hot food."
+    },
+    {
+      "author": "Minh Trước Cổ Thị",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Good and dedicated dentist, enthusiastic service. 10 points"
+    }
+  ]
+}

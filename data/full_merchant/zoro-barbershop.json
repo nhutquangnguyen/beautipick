@@ -1,0 +1,83 @@
+{
+  "url": "https://www.google.com/maps/place/Zoro+Barbershop+2/data=!4m7!3m6!1s0x31752936198eb03d:0x662e525e3667370b!8m2!3d10.8043271!4d106.715258!16s%2Fg%2F11v19hx8n_!19sChIJPbCOGTYpdTERCzdnNl5SLmY?authuser=0&hl=en&rclk=1",
+  "name": "Zoro Barbershop 2",
+  "address": "109 Võ Oanh, Phường 25, Bình Thạnh, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 52,
+  "phone": "+84 353 827 483",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8043271,
+    "longitude": 106.715258
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipM-kXXo3O9OJ9LT2WCjIUfNueE9V9xPpdZasYLl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwSF9OYoWQTu-TeArb18Eh9hQJlEjWKI5vcxnRDIfQxBEvZeqa3WHawOFpAO1qjVDiak_PpuSIMzvmNntjg22_E1WEzhoxruJCjf_-hslSUIuW3RJIy-QKxO0FjySwxPEjvQtOE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxU_ppFlTk6gNAavndngVDNvM1Tc9Q91DCDv8iRwiYfkZgXfDLkK7iDqw90D2rnHvfjc6srp8xLhemA2yLz2pncuFOGEd1GAfaiUvLCMOS0pfC1PMY1AnRYeuWOoi0GjIwnT-c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwkOqAF2OY2EwJTmFZVHuwSpVKTgvx6GIEnyfAR6U4j-7zkQ_zZJ7O07xAiB80HVmCdSOTgicXQPypzTP-BCqzhZg5HWvXUcPeUHMz3NAMX8w46uwDk8EbZ7nLJOTbELads4FQfFg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzSfl5Tx9MTVjecShcAJ8klo94fLParPChFcdGL0snEtiIaFIkJBM1jyMX362bgL0Z7hw1acp8GSQR9aiKfA5xjenFfVV8WGytfy2ZPfsoENGOy7PWOF0lwEhz2bx7G8thJEbCV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOIbKvl9Zv5xv2iBDknv7z3mw5dZufWZmLppjDB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPTVdVGxXOAFMu0qN4dLiSyobT443d7IFKXGEUD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPaUh11DjqwxE02SaBpgTTQERUYHMdl3n64owKv=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Nguyễn Hữu Nhật Khoa",
+      "rating": 1,
+      "time": "11 months ago"
+    },
+    {
+      "author": "13 - Nguyễn Võ Quốc Huy",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Chỗ này cắt đẹp nha"
+    },
+    {
+      "author": "Quang Huy Nguyễn Võ",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Anh Kiệt số 01 cắt uy tín nha!!"
+    },
+    {
+      "author": "Quang Vì Văn",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "cắt tóc rất đẹp+nhân viên tư vấn nhiệt tình=10 Điểm"
+    },
+    {
+      "author": "Hiếu Phạm",
+      "rating": 5,
+      "time": "a year ago",
+      "text": "Thợ cắt đẹp và rất kĩ 🥰 …"
+    },
+    {
+      "author": "Anh vy Kim",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Cắt đẹp lắm nhất là a Nam"
+    },
+    {
+      "author": "Giang Bùi Quỳnh",
+      "rating": 5,
+      "time": "2 years ago"
+    },
+    {
+      "author": "Thành Phát",
+      "rating": 5,
+      "time": "2 years ago"
+    },
+    {
+      "author": "22. Nguyễn Đức NGHIÊM_11a2",
+      "rating": 5,
+      "time": "2 years ago"
+    },
+    {
+      "author": "Huy Huỳnh Công",
+      "rating": 5,
+      "time": "2 years ago",
+      "text": "Rất hài lòng"
+    }
+  ]
+}

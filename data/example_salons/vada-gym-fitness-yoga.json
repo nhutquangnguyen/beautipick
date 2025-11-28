@@ -1,0 +1,116 @@
+{
+  "url": "https://www.google.com/maps/place/VADA+GYM+-+Fitness+%26+Yoga/data=!4m7!3m6!1s0x317529003e2dfa9f:0xabed6f6aaa884ea5!8m2!3d10.7959662!4d106.6917399!16s%2Fg%2F11wc6npdr8!19sChIJn_otPgApdTERpU6Iqmpv7as?authuser=0&hl=en&rclk=1",
+  "name": "VADA GYM - Fitness & Yoga",
+  "address": "290 Trường Sa, phường 2, Phú Nhuận, Thành phố Hồ Chí Minh 72200, Vietnam",
+  "rating": 3.8,
+  "total_reviews": 54,
+  "phone": "+84 931 871 248",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7959662,
+    "longitude": 106.6917399
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipOLn-k3hqnKw5dLB8RaE8g9W7f5msz49Tr4v49Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMu2RKyBnLMDBh4JWoKQexcvlqUYqTg9OuUPanv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOeXlfB_-sPtWrB5lO1kfpSB9LVgMS0u_wQKW91=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxPlcBXJtm-3N0Ev6vIVDsnWsJDUynT_QPLnsq8ZWbVqKCMLiHgA62XQn5BSEkANz3zCnUZDJAlNfxOoXgwzYEKoYVspmNwvY0VcPArZV66Tjs_bVeHNt3ZBRKHBIeN7LgkfRBX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxqZQKM3QoOGmw0wjvHkUu7HIo0TohJLf2xb09CnyfyejHOxAJEkcd57jklCU1ednofO0t_NARq7Y3DPrTgPj4YrywBChzGjqtW3B4aiKQzIRmFtrtJP4qKrZqEeiKMjDTwuWdSAA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwDXsKzmtfJBX45CDLWmv4ID9Hl2hVIHjgiiSZtir0GBqmp0Rh2d89P4EopKx6rBXo2_lEByOUfu22psYTcNMk5rj-qEyubV1hXC5FQaF5Cn23sGsS6_nKP1AHyZMMAY9U1gl7kmePIrac=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3u4z42gSr9OEsfDwMiC0dxEyEPFFU0RpT0X0Q6QHA-5ek-1uprK9koEQBqt3fDX9zul23BYJKDNGZvzscVg6CDKbyP3nP3kgQHtsL0HVSYb1RTp-lH0S7OORj-agP9QaLsCnkJ_QeOZ0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyVxx3mCZM5TIH7aqb5QyF3DlP_TuLPL0c0zyZc65Imnb4HVwhJ_lb5elO-mwhPXbuvU-9c6D8x0U92hpDPxqjIXGTwjNgS5JzmByN5yr0bX9CKKL4I62OhWPfchSIxDqsfLuY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzK-QY3mfQ4Bhfh4dErANwwuIiJEzIxkWeMFx_4VyDfXX-BgCRPGACDsPa8qSZOSnxDNj5_ZqUcZ0NCg1R84WvsgIHhwq73rS3iH1y2FU90zUL_qV9kfISHE89iWidZc6BTMOk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzV7RCF-uooSfLExQ08VTDV9pYTZWXS6RlG7izmWKySqE90tDc0Z8-wXHLSSdvv0Wx4SC5uvPdaRr91Qvc3E0gG-p-87BRXd0b06eqsFZC-9o0LHrA7ZGPJnipEwVchYMuNEIA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyc5LdCyehr1x8Av6r8Ay_XrTu-g9wAUYkXmdzugahYwO1u_n7ZnIwKV7KXmRbFKyW5PmBt-fPwdwAFvNNFYAeETQGBcawOz6628Az123sGqoR3Djj1oSIoQcutOgnrPnHhhtgH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwIKVESgR3c_cmiZ_LQCLED0qrs_PRXk8iZKo4f0B7QlOmcq7RK7mDY0q2Wk26MIdZHpS-DJiwb2ifRdhl5Ui7OVUT31YQp1fF_1DZ4qnfKEU8D6nntFXBWNcF20zLSS2rQS3n_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyiKd50yj9N-stJovjWZQoadgzJY_EVA6i8VOiS-DH7j03IhLt7iJfwpeI_mmXHJmToeIAFDWNhmaJU7zRPGNrelZagUV9crQKGekjbB9AJSsBSNpCG2QLRNw57xtvhW3R1cHcPKHLVw6Y2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxCoebGPxafoDPx08N1G7brGhNJbJQmHaWy8mlmHkqztDq8D67-QQ9jdEfwkFsrKD_dz2WCAHsn4mEtcpOv9PsrxIpDlJbrzlJb72o2UaOmUl6f93mXzo30duboNl-ogEqUw2v3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSL5tjpxz5P18ikKifSyuD_WdFkrTdQKhvn-KUNhp4jZY57JgYOhlU-TcKO6Y2IQOC9c9fm4q6lP_tWR1kt6TAn60XVZWGy_NvudokrDBdWEka-Izc7MkMSg6wlRGWgvCOQKykeQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwsKnTTs5cEHCz6Ic3-qCVaVeQFJe4UfrJhBQOa4SUx3y5_cZddMb5Kv1IK6nl_uf0ky6oR6zISF6ktZW_pTwH1pItsNpi0c6x3OGZyJxskc1NJUUERFOpZ__fzq7eYi4xs6owy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7ABgiXn6jdid-P95EAbKENAOTt8xa83Izfg9F26uJLZyp_AuaxtqA4JY3uEEynWbZqtpC49oIsWi5zT9Bbo2fgl0V_KPPMQq6IxdDTSFVU3dmyB3R6BrEXUM0451I6QeALkY4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyIjrf2e563OE7skHM4PXLNk5z1jKlRgGI4265xdDcSVjco4lZx7XefSGjtyCMtlkvugPCXmIMvc28VPCpdCm_By0Q971WW1m54T_h-FGOIJXX05V9O-YOqn49_kPhh1Fm8AcJYVw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOqBLpVh_nC7ZLAe4ksB0SSIvm40ApVm9nUBC2w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzzpKYaUt8bBcxKMmMuzhpEgVoqgSrE3cDJMygblaZ-7k24gKHNcWHKgxkjTvCxQDDaXQZw0HBpmgY6LarxF9MOFqg5VCsoyLkXOueGFU9gGn2Hte4iw6B7c2oZgXQqtkDjmAZb=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO3bw9BsE2f979nIzRc1HACLNoOCd8mlAJJylfg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzXs8fWr4MX7Dbo9svPdTPqlo3AxWKxJ97sasdy8os0BNMKppMhb48KUJD52F-xRl30170MA4UG5mBhiZCFGvxPwRvOqcb1q3ZdeTv0OR5V5KMQ4v3Yig4JWJg5ea3DXQe0ZjLw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO_TaWl3rHYuETVVwHqAhTDJY_fdcsjDCOyiC5N=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOudOi4kMseij5nYVVHSrpjGqJmOqyUfibP-lnp=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPT70z-hMCPidhNUZvtaskI3042ZoLi_pmIWt-X=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP9bC4_eDrgpTVzsANB_ruxV1yao7CU1ox7RPBE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMVW04a9awWRr5ZShYjE68H0FXg2ribymq8-3Ce=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNVn_z0pv3oMAVyrpS0Uj2RIGNfuijtWtSx_kEn=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPEWl6sMEfd-Ky6npGVpk_BaoLip2peGe3PaV2l=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPz_Bp6teR1tg4QuqA7z6-cOAnGquPHl_XdVAOW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSykHWPzyId0qExX9_zptyS9WK72Z3q_KOQuxaBOKH4bW9nbtyt5ntZdxTwTE1tRscBKtPtj7J3t7NVcvaPUZLzdrZeKCi2xmzXiZD3vuzEpSSSyuhn9KKpDBGvlNSItIXwZ2V4D=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN3murZ_-N9cKXNMvZyclaVhz4lLqOchcHEV46I=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNcg-wnSH-DCO6NT2pUtp_4RiEpNL6IfKIAlFcV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySPNQjmqQkCTLU66is4ilf-Xsq0i5xTanM6zNb3mlepEKL30mCgTktHaRdXkoXCaWLPQPusaJ3mSBqQb0jLZvOkWdw7FtoLYMDXyye--qp__I2M2wP47N5JyO3yu9ZttsMXjk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSweJat7XDcVYBCgS70xsaUfC7IxZMv8x8n5YxAm2RzPyqT35r0Z47ZVW7Vwa8FHwyUKojq2Qaln6P9o1izltG30OHKj2pgq_JZksZt7QsglyU6KiGN3NxG-13V-Ncj3kNnKM4zwPQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz58UeHIQEIMYbPu7lTW7pLPGHrDgy-EcBvLZ6PV-1qQ_axMNL6Tq1T8o5MfQFXXmV1kVS17ZLPsCFb7VuxlZJvwteuL345PLNTu7NqjxR4vDJDubqpKtlWFG_CXOIGu3NVTk_k=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyCd0t_BGDJMWFcN8x7Os5sDHzpA2bsmtgPpwHJgvcrVtAc74izcULHf5bI8B60uEq-rcp0-mI-xlmlSBJup4F8b9Ejh4UJqgh64vZ-IXCF-PLld0DIA_jq-PKUFmHPVvbpKkJ-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2uc8pgLuzk8OmwB4n7gnyjr4R72NUKFNebubfRMCI6TQVOgYWEeZ5diOGJYV_a9B5ByT40-2ly-EXQORY4hkgXa3dgg-ifcTZcnZdDQflA036dvDCxMJakvwS4Eh0Ot1BZ-M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNxH6sVfmU2Jv9NSjdTbyXoWHZsmQd3MWoresac=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMLp5D_dZSTjMvyESKhA8SveTc5q7uB7GUtnTPF=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Nhung Le",
+      "rating": 1,
+      "time": "3 weeks ago",
+      "text": "Tư vấn không rõ ràng. Bắt nạt khách hàng. Không nên chọn"
+    },
+    {
+      "author": "Thu Vo",
+      "rating": 1,
+      "time": "3 weeks ago"
+    },
+    {
+      "author": "Minh Văng",
+      "rating": 1,
+      "time": "3 weeks ago",
+      "text": "Nhân viên tư vấn thông tin gói tập, chương trình khuyến mãi rất mập mờ, đổi trắng thay đen để lừa dối khách hàng. Mọi người đừng nên dính vào để tránh tiền mất tật mang."
+    },
+    {
+      "author": "Hi Nguyen",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "Tư vấn 1 đường, đến nơi lòng vòng up gói , chèo kéo mất thời gian, rước bực vào người."
+    },
+    {
+      "author": "Duy Le",
+      "rating": 1,
+      "time": "a month ago"
+    },
+    {
+      "author": "Le Xuan Hung",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "Không minh bạch, văn hóa kém. Gymer shouldn't come."
+    },
+    {
+      "author": "Bá ôn Lưu",
+      "rating": 1,
+      "time": "Edited a month ago",
+      "text": "Ưu điểm : Mát mẻ , Vắng người tập, ngay đường lộ, view đẹp\nNhược điểm :  Phòng tập nhỏ hẹp, Máy tập ít, không có PT hỗ trợ, Giá thành cao hơn so với các phòng lân cận, ít lớp yoga, phòng rất bụi mình viêm xoang nên rất nhạy cảm, thang máy cũ và rất ồn... Trải nghiệm với mình rất TỆ\n\nMình đã nhìn ra được việc phòng xuống cấp từ rất lâu rồi , các bạn có thể nhìn lại tất cả bài viết đánh giá thấp mà đọc , còn bài viết đánh giá 5 sao thì nên cân nhắc xem có phải nhân viên phòng đánh giá 5 sao hay ko ? Cá nhân mình thấy tất cả bài viết 5 sao đều được phòng seeding . Suy nghĩ kĩ trước khi lựa chọn 1 nơi uy tín để trải nghiệm nhé"
+    },
+    {
+      "author": "giảm cân tăng cơ cân bằng cơ thể",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Phòng tập đẹp thoáng mát không gian rộng"
+    },
+    {
+      "author": "HQ Land",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "thaiphu1",
+      "rating": 1,
+      "time": "2 months ago",
+      "text": "Quản lý mất dạy coi thường khách hàng"
+    }
+  ]
+}

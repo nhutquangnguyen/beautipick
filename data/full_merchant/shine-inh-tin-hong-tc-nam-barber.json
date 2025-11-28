@@ -1,0 +1,116 @@
+{
+  "url": "https://www.google.com/maps/place/30Shine+186+%C4%90inh+Ti%C3%AAn+Ho%C3%A0ng+T%C3%B3c+Nam+barber/data=!4m7!3m6!1s0x3175290b2538cb5d:0x199cb40d4bcfecbf!8m2!3d10.7918729!4d106.6961165!16s%2Fg%2F11s7s74mgm!19sChIJXcs4JQspdTERv-zPSw20nBk?authuser=0&hl=en&rclk=1",
+  "name": "30Shine 186 Đinh Tiên Hoàng Tóc Nam barber",
+  "address": "186 Đinh Tiên Hoàng, Đa Kao, Quận 1, Thành phố Hồ Chí Minh 700000, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 809,
+  "phone": "+84 906 910 275",
+  "website": null,
+  "category": "Hair salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7918729,
+    "longitude": 106.6961165
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipOKMhOfC8akzbJfmYtD16fURHE9OMcgpMUyHZER=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP-qi_0q_qVmuImkGhYiNALnWT8-R45Lx-kpIQ7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMDVOHW4nZDs75chFexTgdEKoeZL8Od4OwKIImJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwuRKkz4EKsPRkFQW8BIRrjiICNb4qTf76oQZKWphjAl2Ba8RsyFLAhCie6qI57QjcWxVUYExi7zIkOk0kw4GnZca5FSKq-YtHaWZdqbMUWXScGOEaqdEStiISpn2LPok69IhoosQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzrbs5-b3XWg7dCvFgAwrbVS4Ztlk3ChS-lGe_-56Y7Hut3fYzor0BAc5A47m89zHZX3bIGyZI1cKlvBMKogs0v-nVZkxrUleeunPS2YPWji_104DSS69SeRuy1qmgTKHWP3pK7=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSymS4HtQdI9DxfOH8x4FVd1cU639B0AanXAjom_dnE8pNLXEMmqEpbdAyKJrfdLp3ddiuJEYSdBHyVxRNKV846XX5oKtCYfPEF9NxYm6ZAMIEc6Pd4XUStrCReEJ6kF-r29wT6x_oFPnY8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUydrcJy2rZV-v3Odaam5Y5IbC9_t7rp3rVIwudEVnA7xxLyDFCUD8JkASGgFWLiyr-3-OYrYx0tJhQFPrQnY8QefKzS4_19vfWbk8gZcavKnaufBenE0E4Xn8ZstWP2mkpEf55_n492MD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxWSANajd1Y9XRQWbflhVnBLNL2xMR6UBDxi7iBVz_ZmaG-RtQhzzCPWEQ9laFDOmJyrSTsOUHLhDbucgfbr4_IrZD4oouH9YrA5lsBI7Dl5WCXxr7pUdbNLHP1xNEgA9g3rRU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPPvMqAOLSRGTnqVAX9zzR5qrBd899SEZjZWt-i=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOoRdvWWzfMp2J5D8noOzFKZxa5dBEsU8rTLA5e=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw4zHs-cUaAP_Excwvx84vWNaQDOaUtPqnZcU_UFf_AxmTUskl9k5fb9qSoG_FmJCsEdCM-uY-zxzRbqmT8u8_y9O32n7fWwA5sIXuWZ4Ti8gipKxHpVymc1ihnSz8sV32YL6HJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOmMRXma_dVFnRPtTjnKWyxGEbKViEdMARbUb4h=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMuRest3wFYD3hVLm77DCZskxEAfWy99RCiieZP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxwX-vAmpl1qdIBM5pYLXKYfvhv2Z1zim9vdwvmgR3k4iRxM8dxVoygGxeGooj7CJIWzzvUZtI65s4eiQg2cZ-g8bpufuMaOJrXP0AOkbWfocMmU7hG3GKfQtHvSoO2d_HYASI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_wSmc3s3h5AqT2gOY8UtWDUnpPI6_r-4s4SHtvP7KN1JcrBkaEc1cvFaFqtkBM0FEZPxT2z-8YNFUF6gan7yfW7Xe5Aezkzwxwi8aXpr0Wqc9tkvVyRv80T9VQcyLTSU_LHwoEQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwrakhiZ4wkAAAdomgoOm2dMlXF7qtDJNAwEuxpzuTjHgBX-xJSgtD9scfxMBVs9uMDUs-KW85e1CZMmKiWm8Eugvwks6b0qogmTJVRZQmcDEOeCK9X400MfOo83Tn1mGFqtY9Vjw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPDZjGdtu4I-xHWQQVhD3gt6-CNcOkeNxGyeeJ6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy-Irtaonpc1Is1EFpCO751xeJcfqEIdxL-3YD4we_cq62MQNzYsAcOwomjUxauRrwBWLerMH2mTzuER0A_p61su-Kmq46LMNCW0lqa0VoE9duyEkw25E7Ia4wjxahb6guy2SgK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNXuTfm7jCpWTkpJHU7BXWfxwceNKmtpyD8Euwe=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVwbvdEAc1OCx_QeXHH6YXhiDjTYZMg7rBQEl6wYckcsRfnJFpvgS6h3MEWUDJopIQOFZzjDkCVNcHgjJ7I0_dWXP8-Dy113oNRKFh4urGzitzJ3b5bhKDetefNBw7tgpYPavNRnHPBUo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOD5UsAGfFmgC-uYr0XnSRZzaE13g4xqFWaebdl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7KyXyGjU2cPYhelGgRNpO3ED1nWHDLXj28V2rOLQOZTtMGsnfEoKAJrsO5Q8SNS6xMONzWXjVtzmn0nu40pfDxrfpYt_SxIJ1clTo74I01RJH0_1Lopy2JY5-Z6atfi5NysC7GMtbp4Q3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM0H0dYaL3s9B9iEnUJPEzhb_MzIYnF857NFR_U=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwlvr6gdOq9wXiyvlQHGh6ZqqBlJOOGjDskNUmI0Z9yDnN4C7XaP-00lJjNk3SBzWCNnuhOX094JgHO3OZtKIqoIxbtGYqT0tcs4FEd9k95D7bYPcPeGZv_T5FDbJA2wgWsv47A=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwdSOs2ONQAVli4mNtNKKSzz9QLFbj69zbwXYTCajMZp3rQOkkOvoBiO6hGtXJFZ7GaAUosC3zDaASgWPNYAzfDLQiKGx8-d_VcA8Pel2ci3r2T2SmfPe-q6k2o9jXog397Ma1O7g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyeLeB94o_bpliMbintwCzYxp9o29677xYG9aJEQN0f7I1xIXlEvJu5a-w8ETjBy7Te8LTWRO35gCJ9IfDH-SKb6OEOudAG-_D-d1GQawieR_ozufDXaHLw5I42N9D_0AqVOF9q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOyN8RcWvy10i9w1tUQfBZ7mnN4bHIuwmjpkLc_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP3_zS3Sbc3PFvCiq2mi15EQBXrLQEBOs3WVdGv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNkfaXAMVwZjxyClVCcSf-OZbJY0dekqYHz8r_s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxb-QhCetXdlaQjgeOTRNxWamdJ8JMrFhwJGHaUnDhPnbxIG0ESPR5UIuCXFB1V9u3_ZtV6UoEn_ImhvfqWMpJEcKZrZbDjxs23qTazZGmHatuazk9IAH8ijvhNeQi_1Dp063WT3w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO3_J5xBE_pcLYR0Vy4qli2JoTNnlmxov12qqyW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzcgy74Zsa5_vMW3065sKvWFNpJqHzlcD8hccg4Bsi6H6DwBjdbgHW7x2a1qkp0T4be1O0SL15Lm3DGGj5UDuQd5_m4CtGdOte_cA4wx7abWAOzm_pUEt1wNesUcf2cFK-SSkMy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVhvWlFMtMj9n7CYR1Jx1u--P2mRSxk0Zyjl9xey5xIcF4raKO1z7siWs3cBmuH5gBVGXRL5XH6wZe_XwUp6jUFonPib7CsfRSIsI_Hlt0rsOXbwnleqQbA3latFDSgyFAcLRaSw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN_y8g0LxSYp2h2_9EXV7xmgmldZMR4rr-tk-Q9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNPlc_9f_7GczOwrM5KgQ5iHVx_Lv9YkBPc64Wl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN_f4hSgQobVqcHm6i24acHwYTzTaVh6VtJHdqG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNssqhzhzr6AAAefX2XqP7sxKu1-iCCuUIerc9Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipO8IC4djhzMTm8ULn6wZBv3C9IfwLqExQkny3YS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2wEJ2R3n7bom93w1cFh-WSFntfGWhGSN44pL8_fmcjYcWZQAT0DRC52PoTJD_RlgtCv-QyB-xfCqgtGRQwgb0eSTQN553mpANC9zm1FoPsAN8Q4sfOvf_kPb8ML6fPqNZ0iuu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPspitLTw3FCnJDMKBSRw07dvnKSWKeQtpukBFn=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "于誠王",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "No.1 designer in 30 shine\nFantastic experience 👍👍 …"
+    },
+    {
+      "author": "株式会社Y-PROJECT",
+      "rating": 1,
+      "time": "a week ago",
+      "text": "事前に電話で『足の爪切りもありますか？』と確認した上での来店でしたが、実際は手の爪を爪切りで切るだけで、磨きはありません。\n足の爪切りもありません。\nサービスは良くないです。\n今まで行った中で一番サービスが悪いです。"
+    },
+    {
+      "author": "Duc Hoa Nguyen",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Nhỏ hơn so với các cửa hàng khác của 30shine, tuy nhiên dịch vụ rất tốc, hài lòng"
+    },
+    {
+      "author": "man mai",
+      "rating": 3,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Tùng Phùng Sỹ",
+      "rating": 5,
+      "time": "2 weeks ago"
+    },
+    {
+      "author": "Huân Thanh (Mưa)",
+      "rating": 4,
+      "time": "3 weeks ago",
+      "text": "Mọi thứ đều oke (gội, cắt) cho tới khi nhân viên quên mất mình. Ngồi đợi 30p và ra về vì đợi quá lâu, khá thất vọng 😌 …"
+    },
+    {
+      "author": "Phong Nguyen",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Had a great time with my stylist. The hair wash technician Tien was also very attentive and a pleasure to be in the hands of. Hopefully Tien is still there the next time I visit Vietnam and return."
+    },
+    {
+      "author": "Kalich Huynh",
+      "rating": 5,
+      "time": "a month ago"
+    },
+    {
+      "author": "Hảo Đỗ",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Cắt đẹp dịch vụ ok"
+    },
+    {
+      "author": "Phước Nguyễn Ngọc",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "Today I went to get my hair cut at 5:30 pm and the service experience was extremely bad - the female hair washer spoke rudely without subject or predicate - washed my hair carelessly - washed it just to get it done quickly - talked to customers as if she was talking to friends, and the male hair washer worked rudely and asked personal questions - styled it carelessly and cut it just to get it done quickly but not with passion - in general it was bad - I've been getting my hair cut at 30shine since the Tran Quang Khai branch first opened but now it's closed and now I'm back and the experience is terrible!"
+    }
+  ]
+}

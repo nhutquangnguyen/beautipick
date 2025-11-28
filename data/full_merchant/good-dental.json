@@ -1,0 +1,97 @@
+{
+  "url": "https://www.google.com/maps/place/Good+Dental/data=!4m7!3m6!1s0x31752fec4abf9feb:0xda10317fe64ed5dd!8m2!3d10.7622769!4d106.670789!16s%2Fg%2F11h_ss5vmh!19sChIJ65-_SuwvdTER3dVO5n8xENo?authuser=0&hl=en&rclk=1",
+  "name": "Good Dental",
+  "address": "317a Ngô Gia Tự, Phường 2, Quận 10, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 324,
+  "phone": "+84 28 6279 2222",
+  "website": null,
+  "category": "Dental clinic",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7622769,
+    "longitude": 106.670789
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSlDNxBb8DwGwwf-pgPc4I_AFpMKn47Tqh1Vb7R05QAdfS2HYNq1RvVzeQSAIB6ejslcXPzLgWwVAlpOEWzl97OD2t9i09D-RoTUiujPEuBzZ4kr0EnVKl--WmlyXCf4O8Gts=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3W48q7flbAXjGik3PC7AK2tY5X-OHbyQS-P4xvsON1CnSNeJGwzAcsRlaG30eL8fOtCDsHd5Shfo0pXHebuxwKKzolEyvD2FJa2BXi14VRPx1T8dkaVfQFk5toLsBZg28IAlX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSytsMzXSz9qAynl8kFNQPgb-PPE_gFiXAAB_MW4oRSCThR53Cz0qpRnX0Njgl7fq7eKmDSgEGuuxvyNrLZMCA0h9W0wsKrCvpaDCazuVZAD5mqcoyNOqHR-vFpFsnrQQn0Niec=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5CWVV5UXJQBS5pSqRiJcGP_IIU88ymq1FdkJz8ED_qi4uh11XeoqB8COZ_N9VcwcGARrg4xAnZl2PeJ1GYWWvL1XjPE5_hqlsE6kzOtW5ROyU2K_RUrg4A40wPvJWuGp3bVUS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxoYQcDVEDTOtDSq0Aef_ztBBDd2EalnJIvIaG5kprDtvc1ELAEKJKrr59iCqsaCFO-v2SDdGpAnTWiU35Q-GUSmVH_8jJGEoO82gzUEZLnl_wp4a6QKVQgcM0NZmX7uOd1JNLJmg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3vgF4FSzr1Gm2jFLpuPKtm5fXtylcKBdE2V--4pFSE2UcBRo2E_Fm2qATTQDNxrzBKrQZXLPvZ6IaplvFA7s4V8_4UWvyHiYLYDOeX3TLg6NFvym43j2sJtHk5YGnHhEDr8g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxR7lwDfj_e0KvG2uFFnxrst7-y0k-0avsyRoZxpLNqW2xxyOa_AVESPWBExL6mJ6SQ2ScyrifOhck3geIIKzabeqr6CyIH7oSXMRQqrATKWPxk0EjFLzv7fwSDDHl3z4dt4_3WKA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx2cCRjISf53IQQUbnh509fYX5QsGFatN4MsrHH1ArlDNUOU2fWr6QskD9QvzMNJ0tzVWkDKX1sEkGCjvWe4_qgrv2dEZhfuXB4IW6q3rXfEDYigcy-sSSoL4E4CWUC2XW4ktc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz0ISI-hHOSccFdUjnToQ0LNH6jB6Z6l2N9KUmtdnZfYkcOciWoSTjprAgp6GY1UUn8RG-08D_oZEeI45siJmQHogynGANGt4oLi52jn2OuoV8QgoTRym7VC4F3URkbCIFKO4Jcsw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwScwBFjVKjLuz12Yr2lmVSKDlJ-7ywK9qlA-KtrdWk0rcnd6loiFaxjEN-Vc5YThf_qBbsSGdwM2Wy18YY15WR1U9k5rBwA1hPpYi_JkJK10ZXy0Q3axfA0PmhlMeqNyugSwCcpg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyazIRXrjLr0d9QuFTqrftVEBJHfrB2nq_JeQrWEboX1Q1_lxxil09CkToamP2R3-KQuqosggl0eMzpgeZmoqz9Wt_JuOH0YY7MUsh7P4z3zYQP3ycj92Ksc-2YpVU0BXcsQ3v0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxMQ4OPBisszlDA0xymauTbaAW53yyoat880tPnHaiHakynEuATbHJOnHhKZYz1j3v9-df3nekUfcnAtCMoWiNtmG9lmowefMLw0tLB5oM5MqJWhpCZWeqEgZ2JF_j61BjD7_8a=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy8JCO-eH-hiqxHitXOL38qzQ5rqJRPLjmhuQedEvdbvksRP7gXWj6wdpWvdzKIawQ8QldNxbOSOyW1vqvzccGdCt1LOJmGI6cADUsGpDz2wkgw0oScRtezbbvdWNmz-qH13d0l=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy80zsGTj8qRuE5S1lI2i14L7bRPiVDTCBjAbebjBWMbD86Karsx-t9UZwV-Aa9qfX1xNvmb5foMzvxWLRNY55DC_B0QyBujT3AN0XGMC9oXGafvV3z9Rew--Yn63Ylxg2Nne4B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwjDn3_h6IZjvSO6OhAy6_9eFrdC6FZG-MiFtpqNfD6a9z-599XAWlxUVqDst81jN5kJj8D86ABRtMCiXnOzY5QYWTPhu9DBZ5adBqT7jWqbIFZ3TT83d8gORbCei9SAemZgdiD=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxiWtVDZsXhpLj46xQSm57yodDsqORRjjKu_2M95DhTsXkNGJXL_qZi6e5S60H_7gTVS99rDB_UARK8H6_7zeVpYIXjxGpLa8Bvjo1aF3vSXhs-QuK-PCTYqPgzoInPQSdpsFw6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzaei9w7o_zuJPCo5iljjTCDcMDua_RqGuZ_6Rf8O6z-rhIY5g_kn85ZxBEK6tMXcGPk_u1kB3ANLc54nRl02hThsFb5ZkqPwJmShkkPVkVu-FHrUlnvlU9n9Gy96MB809RM3QO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx4uNtqo6UKJZlC0c8zuRleFtOnTe3rxaswH1BqI-y0etvafZ3n6mRgBrap4TxDKt-qhxXjInziVlCjToiJaZP80bEI9M5Y8QmQ8YeXQJclPandZg__0_wCCXp0UXnINKZvnDae=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyEZgHgS_V8xmZvKzRP9Vm7RxAv6F7_Mv7P_dkR-pEhYQV1YS6QxOg5sBFouPtDdXunMfL4QjCQwLfAqyBoMAHizjrOr3KZGKnfMY0UWEFFVAsqejXdtrZX1TkoOBFbZhDh7vt1Ag=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzI0TYkEUOxDprMVAoiGui_WupiP_kAwgKq45rEQ1JTqwWDhGl3VHUr7HPf7Nnpe9DrjstEygIyygIeCgGtxBi0WJnK-iWRnoxb2_fKQ3JgEn-npnmChHPcsueWxHG09RF5nbm0=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "chung phạm bảo",
+      "rating": 5,
+      "time": "a week ago"
+    },
+    {
+      "author": "Tuệ Nguyễn",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Trải nghiệm tuyệt vời, bác sĩ làm nhẹ nhàng, phòng khám sạch sẽ♥️"
+    },
+    {
+      "author": "Nhi Trần",
+      "rating": 5,
+      "time": "10 months ago"
+    },
+    {
+      "author": "Ngoc Oanh",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Dịch vụ okay"
+    },
+    {
+      "author": "thuyvi nguyendang",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Dịch vụ chất lượng tốt, bác sĩ nhiệt tình, chu đáo, tận tình"
+    },
+    {
+      "author": "Tú Anh Nguyễn Phan",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Nhiệt tình, chu đáo với khách. Trồng nhiều implant nhưng không đau."
+    },
+    {
+      "author": "Khánh Tr Gia",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Tôi rất hài lòng với dịch vụ niềng răng tại phòng khám. Đội ngũ bác sĩ và các chị lễ tân chuyên nghiệp, tận tâm, luôn tư vấn rõ ràng và giải đáp mọi thắc mắc. Trang thiết bị hiện đại, quy trình điều trị an toàn và minh bạch, không phát sinh chi phí bất ngờ. Đặc biệt, sự quan tâm sau điều trị khiến tôi yên tâm và tin tưởng.\nSau một thời gian điều trị, răng tôi đã cải thiện đáng kể, mang lại nụ cười tự tin hơn. Đây chắc chắn là địa chỉ nha khoa uy tín mà tôi muốn giới thiệu."
+    },
+    {
+      "author": "Thảo Vi",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Dịch vụ tốt, cơ sở vật chất tốt. Bác sĩ rất tận tình luôn ạ"
+    },
+    {
+      "author": "hieu dong diep",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Trước đây mình đã đi làm răng nhiều nơi nhưng cho tới khi tới good dental mình mới nhận ra những chỗ trước kia mình làm rất ẩu. Bên good dental luôn tận tình giải thích về case của mình, minh bạch về giá cả. Trước khi làm mình cũng đã tham khảo nhiều chỗ khác, thì ở đây giá cả cũng rất phải chăng tay nghề tốt và các chị tư vấn viên cũng hỗ trợ rất tận tình. Nói chung là 10 điểm không có nhưng ☺️☺️☺️"
+    },
+    {
+      "author": "Phan Xuân Đạo",
+      "rating": 5,
+      "time": "10 months ago",
+      "text": "Tôi vừa làm implant ở nhà khoa, bác sĩ có kính nghiệm. Tốt"
+    }
+  ]
+}

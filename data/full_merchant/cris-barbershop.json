@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/7Cris+BarBerShop/data=!4m7!3m6!1s0x3175293b9b9961c9:0x5b2729540828ea3!8m2!3d10.8037597!4d106.7120632!16s%2Fg%2F11xnpq1mw5!19sChIJyWGZmzspdTERo46CQJVysgU?authuser=0&hl=en&rclk=1",
+  "name": "7Cris BarBerShop",
+  "address": "328/56 Xô Viết Nghệ Tĩnh, phường Thạnh, Mỹ Tây, Thành phố Hồ Chí Minh 70000, Vietnam",
+  "rating": 5.0,
+  "total_reviews": 266,
+  "phone": "+84 983 279 379",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8037597,
+    "longitude": 106.7120632
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipMVoysx4w6ZalwxVQg1Yq_5-TetaNt0GpWCnVIB=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz72nihbE5jDZXaTg7sn21FSLtdTcXOdi43B-Vainid9Af1-wvHw4e3R_pUXIbFQvAtqKE9LW7-A5Oxd-Q0Bl9YCx0BhGwgnOVGmRG1-coKIRQcIMFcZz6RK3PBeuf0aFgz0cJsPnkbj-r2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyN7Rj3IFHodJwtnfztHOncs5Axm9eHG0GJLWdNJuNd_Js0sk4w9lFn45GoZJGrvI1nBq-u-h_NulKnGDXAnjUwKT1cju1kbgrrwDyJ97c0vbFCXaMF3rAjWFtnZo1kxIcNFDW_yY4Te4r5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwx4u73F_3Mp088WOWdXFPJu3ezOCOgjg6f51FVvvGtIb9ep2pEsC0MCZY8530g7VIn5VvfilRvOR0f6Awg_q-HV9m5TjkmnnC-P5IjSmGADVMjf4UJLVY7aROd2YRiaVGtBRjmr6jqI4Mc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNSOmrwCNos2lwrBe5vz3KirM_7XXfxAnjEsJ9_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVPH6w7X2TE0WPyAce4aJx7yFFSuOLwPhvimLAkp2iad7t10yujC4LKsPGLisD0EXyAm8lg_eFY6rnX_ZlylGcOZkbAtiIR-MaDTYCsaANOJdhTwSjjT1ApYN_cCzGelH25RZ_Olgxpfzz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN1pGRSahNsved99s8RImifDRuthZHtCt7rAbnG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNp5b46_5-M5samsBY4Jacp8L9VA783QdbSwsRX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5YMsdmEJ94Dg831i3YzlqwnP2cSu2hs2jj2qzUeRwX3bGSKzUqFMAXpWXIxNMVZ5K0ays3uobsRhnA6cec1scucIacadwK5xE7oPrnYAFKtL5rbasX5fzWB2qOtiHw4JSPL_lWMBtjYg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxzB31bf0ndM1elL_4-k5ZfWa8J1NRkO-f6E2rhLUtfe3lFMf_STDDleyUq_T9Zb-HnloBs99WqX-FBuPi4Q7EVd4ztUZ1337MvVk3fR-MkMXdPqL-ynEcVVKPPEDRtyYYkoLhuPeuaAUg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNJQnlaIor3wyW8xDm2MJ8RUoHf-Xoy3XMwIwMx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOYuxxx2KJqk3FvhFOJvLPaeQ_Db95qENMphEcg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPG8fwIgi2WYF8urjxzD2skDonYIZTGIBo2yegW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwT3FYUXhGPPVtSyipSV6M5Xc2F2DZMlBM8lOsCGki3EL6w0yvOtVjyqY8tuQWPSI51Lm21iHKFK8VeS7-Kc9TeG4PTl5auGKHsVz7mNhNhbaltqDnuhHjMXlK6VQblj9Mwyk9Is9ies74M=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyGjSFM3ihDyoQlDKutB9iTgQJaGn9j_TTwkxCF7x1w4X26-yXX1E0kToOHVioH5qQPun1_gF0BOofLxVJ3WsQhhinPSLE1ukiNoIjqnxAn-FenpxVZU3aSkoAixQckQ0K62hTjDUbZKAc4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMyIbaoZthyk7ha9p2d3PPz4LjQGSlGXCmU9NqX=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzSmYcBKIrEnTI9Y_0MxRFLFmgBtn5CTJn-_aCiI1iJaSZVS6YQbF8vJfbshQ2uP3moLIURwEm-0BFcwuM_rxiuy7ag83V-q7ViW_hRYvnpO-HyLUekQRtvonpVZX0zE1FWYM5Pgtq2a_U6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMnK0AbDB7sBEKvFJxScQT6dQD7Wrncxmvzx7QR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNtHebiiswNtq_MBQERA1aJUXYZhLefMIus21ZO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxy8lFYfZLewGfxtCBTtlXmsaLiHWaezPcJP7a8FTppqq0gK0FZOpojUZSMGJi7l2Qi4X9SM0t_0ZqB1pVBr24Ayw6k1BS3h8sJw2-octX4DCQV4kTBD2mS1s6Z4_gM5TGAjEhNNzt3CeNF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwM2BioNGdIe_CvSP_3UmITmjoH7NBf6_jWPdZQtGnW9eD0TF15y2KZkspgtc3PhlE2lfRh7qysivKOX9s34Iku4I2wOBMz5DAF5EeHsHHK2v-115lbOBFIDNK6yLKla99-13HqwEtZLagq=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwJop7j_rnJEX74gekFIuu9SbcJ1lw0k_PdNmSzjFQ3kWPzE4aG9AiDkndwzKDT6MHRufX4rlLJjcVdExNZmELIPVHqZgZL3CV6fjVFNaGzQkrI5FyFhFRFhN0pIsGAwa82kTfGmIkoXTtA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOFPP01gukZN23luKUOW7OKjIeT7EO0HUyEcAcg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipP-dSaNliXkQid8UCeL-suqgxzBr7xoAFC7_S6y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwgTgl-W3p_DqN8wX759oykiH2tYG1KoT___UBPunBA6JaUdqH3hBeTC0LJKqZ58s86tHgjez-VH4TGSWrTBLkjfYXfz2SSWMdn2kZsEZHD-8aSGtwnABTtuwSVEXYoBjXcuGhZkqRPuv0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwSyqBk_HDUnhawB3fcOzPqWGGfHFzmedLxB3mp3pPBcI875u6RLrXvDH9icPbKDh9sQsGigfmnaXf83pnuEUy3v-kLeoyFvwTjga0CaX46Podv5VK57mjCt9d5mU4iMYTjXEeh0YP7i6G-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxj5mVKGosimAURzpQ7bS8-Ut9ueir7nFqLFhn6MRmxeHK20dEjiJoZ-m6hjBLWP9oltNjLQ_pjQx0pEyn55BC04et76_S9TWLx7IcedKnCH7Kwn-jGjdZUi00Kfqf38Ntn_bzZV8blf5k=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzDHa2rbOXPFlTDru22CmVGl0_EGOmt2lnFNtEg54O4Y_RaSrMtgZzxgGIVZwh7Kbqj-PXQA4SFPE_EoOSC-B_NWEvwitnvmsSAJS7KKPtzl1idJLFp_Dcm3zTEqDV50nKoJe9q5zZtQeol=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxCCihSu9VKyT9VvxXAim85034HPZh_T2CHvZVfsIrGot50rPD989e73vs-jrSwQHCZQ1shr7_qfpOFr5gxH3lOARdDrOjWqZ6rpv8asONf6hdWnqwMl1VDbSL-xjplIrsTXf1icgp7ijuY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMV0T8t0xz52bqoyGvcVgI7tkrYtdKF5APDJVXu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOJOqYIgO0mt6eeEXu0gyUVrBjRSfOSaY7Kb7pY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxNOwCkkGXMNUjQtEuNV8dy2dvKqSnekABAz3dOeLFjkLiCKw92SJsEMgefTKASqyPHKc6YzYUAZP63BX1gY7ys4J1_xVjiOx9pz5DGA0nS0PBLenUgnbojOz7lbw4mlTeZikcb6YUSuTHL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxZrJyRqeCtWWBz0BMQwJacv_KFOIJQUFwRPMW4VJfRSNCaVhOTFWJUviuKkl21cvV452lvOsaWcVyjLTM9GOO-iTnu73wHLTWXN3ld4KVvAjMW7FqlXCcKzs7WewtXT5NIcFwlWjmYxTI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyGkc04fKd3Bsoc1CUPUO6YQUR-vKvZIPGwCIcwNvd3BX_qi9aEVIg4M_SbG51HSDDwjRn9Ds1NO5uzRuYBIVw884_RHmPPNMhB0pWi2kSql77b2FhCQ8qkEWNlGIkm5giKdY19ugPCXZk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxBEWnXQKK2eMNBTN91ibKcTFcvN3P8j8rWMmroqEuj82V76CkQ34iymN4eHhHyRylx7EwzFtDXBHAr2WT0J1SiGIj8oCL0zZwYoBZ33nFkegtgFSE0RqhW8P9ckAgbOthM2sjJXYP7GkDY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyy7HY6UC1GLKRETeko2x8wJ8EkmU6b6smTUnTrhzsSoMkEwevWbbmZJj_NKyU1ShNU-7JWrFcZMSDkSz3O5NW_kxRoWMC7N2rYkjfft8IVo7BBXx6YqCf5gHTFCtlTcvy2Srtb-N59t2o=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyOpSYwuHE4QeVuEdyJ2JHoy6CRzw0QKhXxSpZ-7z-QUbJm-7dIAFHq8AkxXJ8bnfmwcxygOlUuW3GcCjg3endIvw3hfY8eQRGCWqSZXvifzhn2bppY-fYo-T5M8AWXiWkxK5d86N4xpH4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxwKuhnNm_ySmrWCawwH_cB2x9LHU_MhSs3YaGNopPPS16IJPNiaEUQ1wUMzAqjFTE_V8goSpiiz8mVuYXXwLVn9Wza0-R7okZdDRpskOVu1ra0JoDRxcNUINi_1JXYCwUEYbL34AUQcKGZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_h6unUR7i_uWQhjU1mec3pzD1Clw7x2Vh4tvdz_rUrmPCUCWR3WJz9lD5HoTnKHgt-FzTh4deQK9bXm66qWrht34eQRmvSl4QzGKmsAG4W2Tzwht9IcNiiSuUkOQs8sxzj4TBW7TJZCdf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyjUfFrPgQS9GUT09ZKTdMFBVmAaIULw6H4e-bQeFcSDPze3awEbGWVlGmhgBhmk34D-91yvlDf37_QoVlUmv4u3m6jmjOiTACqcETFlKLSCmowcnuVD0YGWYgcvA-000Wzvv4R-gttebT2=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "23510501417 Tran Quoc Phong",
+      "rating": 5,
+      "time": "6 hours ago",
+      "text": "Anh Tiến cắt rất okee"
+    },
+    {
+      "author": "Sang Huỳnh Phước",
+      "rating": 5,
+      "time": "2 days ago",
+      "text": "Chỗ này hớt tóc rất oke nha, phù hợp học sinh, sinh viên. Anh Tiến hớt rất oke nha mọi người. 10 điểm ko nhưng"
+    },
+    {
+      "author": "Tran Manh",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Anh Tiến đẹp zai, cắt tỉ mỉ, nch xàm xàm vui tính, quán mở nhạc hợp gu, 10đ🫶🏻 …"
+    },
+    {
+      "author": "0664_Nguyễn Hữu Tình",
+      "rating": 5,
+      "time": "5 days ago",
+      "text": "Anh Phúc Vui vẻ thân thiện oke nhaa"
+    },
+    {
+      "author": "loc legendary",
+      "rating": 5,
+      "time": "6 days ago",
+      "text": "cắt đẹp, nhân viên thân thiện <3333"
+    },
+    {
+      "author": "Phú Trương Đình",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Phuc cut my hair very nicely, he's also funny and handsome."
+    },
+    {
+      "author": "heo gaming tv",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Mr. Tien cuts hair beautifully and gives enthusiastic advice."
+    },
+    {
+      "author": "viet hoang",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "I love you, Tien."
+    },
+    {
+      "author": "3572_ Võ Minh Đạt",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "too okay"
+    },
+    {
+      "author": "T_Viet",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Mr. Tien cuts beautifully and is friendly kkk"
+    }
+  ]
+}

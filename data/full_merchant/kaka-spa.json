@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/KAKA+SPA+2/data=!4m7!3m6!1s0x31752f46facaf3b3:0xd7f9a1353b1af09b!8m2!3d10.772658!4d106.6990379!16s%2Fg%2F11k3y6f3yj!19sChIJs_PK-kYvdTERm_AaOzWh-dc?authuser=0&hl=en&rclk=1",
+  "name": "KAKA SPA 2",
+  "address": "114 Lê Lai, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.6,
+  "total_reviews": 233,
+  "phone": "+84 768 465 645",
+  "website": null,
+  "category": "Spa",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.772658,
+    "longitude": 106.6990379
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwnkDKJJDBitPOpS0O9BGYLTtYnUeHxO3ZHqjni1wwJ1rko0pQo0UDtJrp_bpYHNB9G2PcVCSXwnOXQsOvOS-OHRBOk5IFdW3pjQQ9fkHTYqXmOagHR4Yvw7oUUVuVBvy2mwYq-VGOzY3Y=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyFZznn66P46sJZJ0HQeU3H8RwU2QqiMW0EJlC8eVTRf5yoahfEVONMYj5iUWu-ykZ0NyZ35GEWkZcyFMdAzZHReHy9HVDSh8ZNVd-pCTbqKHBsFhm-FtyHZJcGreyj6f59Kpo=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwt75X0ay4YHOC0YFDcxr5bOrfE85n6VN2P9-JvTo8EBoDvWD-2WxxowJK_jx6gIUcW5XDaDHSpvZWflDIz7aCwEf003ZsLhzld0g9WJGkuDHqRbm_KbCY-tDVU7ECqmNZu-HQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxktEKvmtiAnyd52n1j0NTlqg5qdleIgrIlRgPE8mZqibjxLCxnO2hIMR_E3RYlUMt2caN-A6IwZWQyRqSKr6RM3rO6sGzxyHRDbhPe1AvgL4F-kjTF4rA0iJ1bYiaOHCl3EZ29nfs0hecy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWux1R13w3eKQEicE89J1oPzELLsJQarnHIrI4v2oKKrxzAFpFeyfq-R0qXnZEhnqJPWko9gMUMcyt0YRUs_2asFVajJdbaf16TGjlsr7iphb27Q-5GrlCnqDX299u-1k4-78avg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwX3fjJy6xYHSy--ird9d-KLkiw3TtDL2Ih9D1OsLRX-oNGrEzLqQ8zrQsE0vmzVWkHLKH6UgjslRh1XQM5ilPsoQ5miKzbILG7Z6E8fZMkbq8gmBmIRvR_t5C4rVfS5Jw7xLK7yw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw4UwQHCnoHIlRTxI9rIHUmJadU4NzUdtUy6ExaRhsw4qKNE6KRfbJO2BEf-MCABuuQFmtZCVNF6xowujh_vCBVGF-OfGGRehH-ayQBtR14CuVLinBCQINZvPAzlZGCmpmq1yQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx-1sHxOzAH8tt_aBuHSfmu-keC_AJX5ySiaoHS3A3QMtn6tTlnuFc0mdmPTQlIC7sEuE3dWnlSvdkgikJnFHR7t9cebi4HwdeJXy0Rr1jpoXwtLN3r2ZUQeXRMzHYVlAwAi4xG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzllB_lKLuVjc2EhfpGNf5NjVz1VfGXl7NLIbSjEUlKKm6pcBPzuGNYb2WvXCNTQBoDri8d5V-xfWFDy7NwEcPXV4bYcpjmW833EgKN1QKO4AEx2uLQsu9NqwJeUKPyeyB3g2sCdZBbKgm3=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxuHfPjVGo9zPMwyv86g9WFI9kHhWs4FY1do598G3ZA3qhJU4LCeYvRxaWISmWv-1vqs5SzJ5FvPMXsAhQnGRafzQkN68CN-O6h3xcmyhtfrREfOcDKofoqjbk_dTUBX1MMSTjvbg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyfWoMgLJYX3BNK3smtUqJpzawoMGGxN7YHzKU-T3OUONbv_izDRB2MWQ5PigHrsAqEJ0o8uaKTrc5WPGoGUzPB0O_0R9jcCGkENqHCvW67C97A5cKp6JZcM7ZX0WRGo2TPgg6O=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzngwL_fS2uF0BEsh3wfcqliyOShbNqdHqAqc7ynbFDVeNUIGRxcIMDJ0_QA-VEz9GChZ7yLsWpVY672mMFZHb5x1Lw0bNRVq96vSDCZ0-QaPX4eECMGaiNmijEmbcgHuQL_JHL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyx_FE2frwflb15mlZt9c6wi6xhw5lw0W0rn7buDkW7x9GkdYXZB2-tnnhUk63sbmt5L_gEdeMXqUI2ubOYK_dk-QAvlMvJvSpftBh5bmETzHBjqibUVUnDaYJT47WqzeWfvkA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyp0BVR-ij2EwlunQGh4i4YZRCC85qnQXWa7dU05jl8SP7yOn2AsYO6dX8WO5b3TI-Y8Gu2A6oJI7QEH-poMmmgjr8VkQ0xEUJb9jROTvCyVz-khRa_yBNQhRZnX19R6Y6OV-CH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz80P_lX4a9EWJcnkmw88bTlPZXRf5-3a_Y09a0nLvPz9XVU0O_eBScNK0d7NlwI3Agew_OIIFEZ8bSc9lcXS0vi7GTxkJy2j9NaVBJpvTPSF2QxC7JCf_XRH9QV3qm65aioeCiG4Oar0wh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzIsSfabJF0iZIja-EgueLUzHGE02ajryo-7Vo56bpp2jkEjbm6o9aRmdIeltKDu-rJPxTZKrUstlyIyUR1Ll5Ie8NXnhn8G5L_AZYxGs2tvyFTg-UdE981Yd_JPHSR2DghrfnM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzhUzsXezDwmXHvvaanVcLKCXuBqCojS7RhmkJZYZD9cDSDO2Ji7C_NwnS_wJUVATgebJBjMBcgbFzjsl4MlgnT0tMqrbP2EtZvwYexWjflpuL4up1d5b0QPe0pcUEXtDce4ouZAQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyqyzZBTUL6jdHe2Ytuth6c_R7XA6WAav73f_V02Sqf7xWga_aKIM-4YHAimMuTjZIiTCV6vK7fYTLviH9Sc_AasA_zrWzgCdGmMDRxsOfR4g94aB8XIfX8LvDGRtCxWGYvzcPz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy2DSn1ogSJ09JFnlIY5Z8lmYSONKLqSYFTuWCiBwLBDpPJVATwIs4kjNy1TGQ6ZzUaT4C6uWiSpLq6CI8RPFCq8BLC_Ly9Wv0wkuGJC8ZIBQqSbWpPy5km2bYcTT0FfxXAvuI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlhZWOKJULi6cbSfrpFEsUDktrWRzZN0Wuhgm1WZsiOrnMmkt3IpaecEo7vk6bfkmQlL2EnX4TTpqbXJiOc_szbOI9nepF0_fUAEsQLmjc-L94iXlcxaL_APceCaib7iLu1T_e5w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9-Ca0HlG5QX30z6n2mIL2IIRR-ENPkNah3TkhLeO2asp1BLdgHlSvI25RtshpPak8qusjt8gXKuI4NKUe6PA7f6YlVX7-Xn_9rbGVCzqIRtmfpM6GHWfRa41HhsD25HQjHy6Zz56uzzs1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwPhgFir9S0t1eHLV_hoVeY7GdcYOVdNEpFWe9M31zGGKAyKaF7XrTt29tLlLhaOy2SXoCQmSccatRK_fnY1gjz7ZHWahDfaigo0SJ4DhtXpMIb9ufUu69j5exM5Pa9JYZxhSe9QbwhTps=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwn_2TjP0NJLEoci3Irk_PMkogEBn5gjT2EjJ2_b6wqUIHUNWqCpwrbzuHbYosZJSzo9_fn6Gof0qF5qk-4_debzLV4SmcG80AoVpUQmRp_3k4y8VBSqEpK3nmvb-1AF631UlW1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzwOLMyfix-6UVa7NsbWSQkKTZjVL58a54ngjFzsv7Mi5WIz81MwndXhxHpTWp0J70EXTxWBVE1UFoRWMPdJvCtXQ42aZ7anjAY2VrwWizy-VbA5FTwHzQD_yncgKoTQXUS05J8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx9WcnxsIGlV_JdIZpw6i0rkHcV67w7n04h2XU6wqw4Hauy8I-IpB7_wfnVFuxAGuIwiX9V0cksn-4cKJGnEgwSkps4MQIG1kkp9UgriIorVmJn4B3EVnuHS-lp_DXqfS9CIGRemNMfa30=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyF78zmZJoJ3p-4CK7qLCFgaLug_lQkEOQPGG_8g4NnwY_cGg5Ob45pNdg6vai5jKpLiS7SvMWDF9GEXB1mP6QKRkwvbEUxHotOIoCsGKsRCzOtawBmezPGZ5jHlbLx5xQw6w_B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxDYdJJas-fsCVziuHSN3XAqKiYy5YOUlonJQHbDWFL1aLx2UmS99N3QKemZnwWU9LgG9OqxNVbzbsau986kV5Mu5EIvdBJev2kEV4_3BzrdQJxyAAMrLMAaQzZsQKGe8YOXFVtIg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxDeRUDIRGlAnGYrBn4ggubI98TbXUcfoai0nHHXbNRuMXBkpn4acjeFgYqTxWOAsZL_6_p3TS4gwYAZyiA_bYDd3bEFX_voKl2yT_MSkCG2GBJk_WTy7KZWLUMVX8AhdxKW5L5cBckpDSv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzcu_LjerYqQFcia-IQf7TVbGB5GXSTWwbfTFC44iIlxZs2RaKR38xk7d1OcilpW30JaWLxCMlXLdUiZgMH5iuDnvwVlECSVxQCeniRT-mcHctUDkxREo_rJLCc0R0_3QIhtFPR-OL6RqOE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyWe0k3SPbgf0e1NSZgR6NEfKFaONmUFKo9QzUZ2qt4kxI3m5sh5C-pXaBTMwhHBnfYam3WPbx0wr68RleYwBjrUp29aUNXlPxl1vIrQ89KFGnh_0L1ljHNOHNJin4-cWRrFVXpINjFhVT1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzwwTDriJhG503Atr_Soe9EnKyOu8o0A7KVjuOpJ1V1fpfSq8X4cL-56CCHCUcKE7w9eEpYe7Xz-BIzpF_wjMfL9Zo-udrgImCwGmDQ0Hen606DWqkyoSetq6ZNaj46le0bKLtS=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzgZ2YWvmbx9N5V4wuLF570eh7ZP6D4i9Hq5sK9mSTavHJbNzmeuL8FSDw23od_luFF2_2hZRGGpEgHXVKkxBLd2ItjDRCoWL57761QyfF8xdv6yt5NBWySZsujvQ1mt9LBR34HltXv36v1=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5mp51r90sudBR8Y3h_oWQCHmQzRFC_aNwuL3_AlUMqFZzd5Bx2hTqhLijjWtujgX-bf7VVjELLdEu4Wt7ChXR4aGYnfFaojKu5VKWMiK8oDUmCYOwGWix7kD3vyTWPxUpV9P01g=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxxH4mgfo3YcRwCWsnamnYpgKHKM5lsN7tE06_0ovUpyhcm5elVCZghz8AOYOagFOr5au3qRT5CeAWyaX78l__xtxTjd4VSGkCc8A-KVVUumbkwevQkPDwNHthxHjWbr4DO69wmrRlKfAaA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy5iH-1ZFqjiHfyyjM3wPg7BFLmHUWKfC_9bndQyM-gzhVNznGSCUBkVW74K8YZt7uh2RxVRR5P63FF5067_vkJRs1sn4W_wxu0eAbbZ0zLfsMeIK79JbgRnEoIi9EKPKA2kuRM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmJumu6TLNK-Vn36r-KYsUouLxb3r54It1_6p2E5q3itB0HcYwIkUpKbijsR9QLIuVNBj-lzlRFyuNHuQ7M0S38BlYPMvNZEaYtvQrJMqSaspyV2hg90DCAPRbmmv6W-ZRbiXi=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy7taarANlYWF3qzKBNChm6MFknN5FgbNoOexBhlXlxz759WB2mrwWlN9btkwy0p0d5nUqprIo3U-MaHKj2wqzidT90odGj248jj2LhsX0D2pitY20mseRWr0-a2ugiMRxd9YBl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxvwzK0UWoU2KNA_uUmZ-l1cTdL51X85Spj1mwEQL_er70I-KUfb5x9_fcJ_JE3GvJ7NHgmy-O1px-PZKgVAtLQRXGqgefKwOI44iaZ_Cmf6Zx7ThQuhs1U49mKIJKNrxzr6ZnwuimIWvR0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSySEbQ7c6NXC79jz4LqxI1emtCFCCWxe_bR-_u2A1RSDHdrJQ5ZOouKYlitDg8SK-gTZYX8r6UQA-AOMX48slh83CpUkJQfOWIqWdv1JPelPdmwupCPTaxfYjYn6rz64VA9lfuLHvm0IZs=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyKklyF2k9F0cT6DFyUmndwiRr9TIhivWLb50sY_2culwODuWjomXMDEz8bZXrKn02fTj07d0NXINXFgSoW-mg6f8xE555jARCqeFrv2AUopUlg12mWdiPvbc4yfekvEqqgMcqYzBfJOI4N=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Grace",
+      "rating": 5,
+      "time": "a day ago",
+      "text": "Meow amazing work love your professionalism. I’m from Australia I’m glad I stopped by to get my nails done here before heading back home tonight. Rating 10/10 Beautiful work and very attentive to details❤️ I will definitely come back here to get my nails done when I’m back to Ho Chi Minh. I’m ready for Christmas thanks again Meow🥰 …"
+    },
+    {
+      "author": "Sophie Hanselmann",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Wir hatten dort eine Fußmassage und waren sehr zufrieden! Definitiv empfehlenswert."
+    },
+    {
+      "author": "Ke Li Tan",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "MEOW is absolutely amazing!!! Strong recommend her!"
+    },
+    {
+      "author": "Saint-Didier Maëlle",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Thoa was amazing!"
+    },
+    {
+      "author": "Abbey Greaves",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "THOA was amazing. Did exactly what I asked for. Exactly like the reference photo. Loved the experience"
+    },
+    {
+      "author": "Anne Westphal",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "I went here spontaneously to get my nails done by Thoa. The service was very good and everyone was very friendly!🩷 …"
+    },
+    {
+      "author": "Rosaly Lagrada",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Thank you meow meow for my nails im so happy and i love this nails🥰 …"
+    },
+    {
+      "author": "francesco crispo",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Been there few days ago for 90 min 🦶 massage,the lady really hit the spot,I’m a big guy,i need really strong pressure and she did well,I also got a manicure,will definitely go back before leave ✌️ …"
+    },
+    {
+      "author": "Jonas Neimantas",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "I don’t recommend this place, not a good experience"
+    },
+    {
+      "author": "A&H dance",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Meow did an amazing set for me! very lovely service and amazing concentration, definitely recommend!!! thank you so much❤️🤍 …"
+    }
+  ]
+}

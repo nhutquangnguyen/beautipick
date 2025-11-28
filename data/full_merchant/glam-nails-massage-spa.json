@@ -1,0 +1,119 @@
+{
+  "url": "https://www.google.com/maps/place/Glam+Nails+%26+Massage+Spa/data=!4m7!3m6!1s0x31752f83c02bf8f1:0xb3095153f1f829a4!8m2!3d10.7714636!4d106.6914673!16s%2Fg%2F11tmrwfhrd!19sChIJ8fgrwIMvdTERpCn48VNRCbM?authuser=0&hl=en&rclk=1",
+  "name": "Glam Nails & Massage Spa",
+  "address": "74 Lê Thị Riêng, Phường Phạm Ngũ Lão, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.8,
+  "total_reviews": 402,
+  "phone": "+84 848 776 686",
+  "website": null,
+  "category": "Nail salon",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7714636,
+    "longitude": 106.6914673
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwu6g_-wZYubS4NVNodD6f2cdN2HsuLvpBzGv9eTfBNJDdjh2gFkHnjIJzcJmeSBGHzIFT41euLge_7fwFdTrM-E9K-nwbCzEiZ-bC2T2LG-pUYVUdr-uCft1XEjvtVOncB3OIk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy4qO1LkZAXv3rXaWn9l_hOROMTTNE9wgqrVe2FzKflAbBADxn8ms6YQ1D31ATjaW-_9q1YveGkEXmzNNPoZrfoLfsGEEv93245ZDweRPE9tC7jq47XQ5_d1MtNdhSD-NyhN-0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz9ymQKXECdm02DDI0iEluCGC9danpkXpzPWjW9vEu7q6H2bzkknHVK8sFE2wUJxp7U_NDUV1d4YcX8jQpA7BesJbEJXL6ye1KzXJeDxW6XO_ciybQ5nEhrPHPYGk3IyKWuy3NFif9sNkFU=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwv0IaZXG3J3noMnoE1jGPRV5BRFWyuaqqZwvMQUxBg5KIoyJmFgYAGJ7PpKkEe9MtObftAKxeEHZBbRmFbavTn8tZR9oBf63AGCWbUoog-kpsqVoCIRw8ugKbPIAr1xC5IuH7AB89GZ5CO=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxaIDuDpr7xwp9R7JhBU9ADyY3Y_9A8eyWIUvnA6vSNLJ7T_4dIE1eX-AVkL5veT8FHPa7L86My-9BfsLCEQ1O_-Bf1w4pf658RgT1F1f12bITSYm6nXvldApCPEMRyaeZupzBh3R-VvARr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy07pa7DPSfopUu10fL2gQ-Iz9APHXG9X43LRV4riLjAbN8rJkl9H_HNeJxE0KyPM5OdchmTPcOccA-OEQXx0XsyfB9o84I06JQ1RSQme28PlH9LjwQYKoxhGUSlIPXtvxQ87Dp-szpQdE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyMQJzyKeuZ3jAEPlpTr8VZJY9CZkDb7MLHCNZQvBB9rcJJBOy7wUpCYr0jraBLtOCF0ffMws6tCk9wi7ZMMAYzDiJyGHGduqt3CVIyYKKUf-ylME_nfeibxQS7vosK926Bzha35M588ryP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwsUcgZu41-IX8F0igYFAXaPUC2GCYvNlASF9Zv73OmI5vOmQX3w43owtq_13_zAjHehfMifHBodfYjoxZr1x9oK1TxwkeaCtgjSxOQeS5HfHrG2gv7P90utrG3EXcF60kgUXRH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzBDVUYG9XdID3hLkCEwPExImczfbB7kT-E1TALt_fJci0MDdrWj4ytZtVRFYFUYTTAndOW0AGvXGQSZKjDezqI11D0f7aG4DMpFEuWx6F2TtEYpCvEXSb1lEiALgBzRdvXiSni=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxR14U8acMVxM6OAs_GuYwmuhdy9_yeq6gMcfYMp_fVQw1SXPk953qPTiIkqXzvk1D0q0Mmnn_3wJyuyW_lpMJqOzBxjGgHlURwn1BU27eguWk3Vu5gJ5vA2PSuV99c1QtZnq0=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw2_LJ13c4lLa998-a75JQygMhadojz7kFyxOnGqVoDMZ7HAv7HvBadccBi2VkUIvkmkZjyafWUSnF21OsjBkT28PfzSG1m1nTi4G2ruBOhKgYxMtb_IRUfHnplvrbF1tOVFYXP9W2CLm8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwuTb2itCYMMY-3h1qK3YVfLF21UtWlB-ff5AVODs7uWVFtxAwH2j7K8rDGeSN9Mz1SNwtrjSKsceCxTeqEYXLEVtWmcv0_VrOUNsYNhn0tArRXVGL4liToJkytjZr3n9Aa8ic=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz4V7wREa92eoGyYvy-5vGJnumUqWohNpxk07qJZ8iVBpv4nk5wIz21vKMeKn3kTc25gzzaxMhrOYNZKu5oLkuIiMa-qNBZoJ-dECeMNoIEQA5ebiuG2j_iNOskQbGAX9VEEYCjTZKX7BGT=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz-wHckf_Gr2_AHEinkzkUU9I8fUmsIOvNKDsKmmvNP8if7rbVsL4TPjIJA2c5lyvrQFJFuuCleL3ApfbzturSEt4OHTFmbZ8H3__GuN0HJQTK1ON8C-66BNMcHKEYSeDJvQz-O=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmeLnGVPNXvcOJQfvzBNoTaoq8XeuvVN4_NjMfVrztECo5rUvTADrKY5X-GLCm12jVF5FMTZHLYnrU2zqKkX-q7r-XGTvhletJF89SW0ykv4bRZ9MrFERySMfYumJNOYZyGN5W4JzFEhI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz-84Un20OiINSZgDD_FG44jPjrgXUmlTsye2SpNp8NeWgTd2lRXrRMDqZI2QAem9HUIOB2e6yRHq1zbfuxm0zYTpI2Vo5GVQF5YJ4phmZ6BQsr55e2Oihjx3e3B2Ados57fQBu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGd9EUOsktZs1s0KDJoptG9AJQR4E_obz3YuxgY9u7VSIpwYLREnjm9dlEnO0eqpIEq4a-zVumnBPQgKNbZAJW6Yxl3N-QaHEM5VKrJmbFNQOtk7-GgbXbp1DNx3EFYxLVdEFV=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzkPeHvq29B4P6i_ow3NaBx_ft2AVKcGvKHaZ8nrQH3_0dxQlzNSwMkzfyPtTRB0X6PH1q0QR83_LAWUh4q0unIk5zexFQGRGwdJkeU-_cTcI9XkbB6TS_0E1Ew6fd9qbnMIDXt=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5gHiTnPClEnIxpRPpjfPlLPEQ54M8qvsCcLS3GF_vjjbZNhc5FC76ns_BXrAWeMDvndyvp0VgTL6rMSFLf7KlSFdZ8IJoeS6k1fkYiXm0brieXCRv4b6SjUn_uFqdFnwNKtl5bUL6Rm_p=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlGXmfY6C_ayg1C7xWgiyZbS7sM-5lbhX_i49gFhmTS0F269qRVb3_-REFhh9_iNxPpUSFEoJ6DG3PQd3HrWNfYO5x4lMmgqlR5uECX9QhlhwMROLSo9tpDhJvA3V8kHcGrb7NulY7fUf5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwTKE1YEpH9BaB6BEEW2GMhZ__sWtqcgQ_HE8MelA765IJyHfheRGG7jZa8_r7KsZZhI4Yf0d_SVIw5vuPzXjVnQoIWt7Zx7PaAtD73fYrcjgDISWZaxgig1XeKHj145w265V8F8iZsTX8_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwp2xB3kLkYEZOZW8gfEJ_vZzFEovoEpGL3wz_rY1sMXyHLs2BVZFroNMhQw8K1AFVAQhrs1SoiWHYK9dZa29nCLDawBG4QgUdFWiz0jsV0syIf74Fa9neYdu5Rd9N0PbFsc_cpnQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzAhOmfDUeEXCLC2Pv1KTP9kZ4ml0_P8VzRKpKpPQGSlHNhol0-PPn4QwMI6l-hLFURF3oBEwGhhA2Bt3b4ygXRrmfZUOFqYqZm1OWwdMhdqHIvhR9XGDWB0ntCyO2CSIWQjo8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPzgzScQMESfqd30IGYemycKBi5i2_Mbra-HszdWLLqN8OKJYLo8Ab6bNAe3KYY7PgxGv8sSmLOq9U4q2Qktt3hlu1kHLXFKh6_n7Ulf_LDsCyi3R_amkQVv4MNxMZ4cWR2ghYysgmPFVf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwkWwNXLfETuxtVz3q_urhkoRsJlf-UvJLKUaAWmo5J1HoYbh8HzIun-pWqD0nSoG1VXEuDMN4kEo0RbDmNemuWc5vULODduKp2uWAKPeFDweIL49u9WhlvWO6kGJwxdiZ8X-0px455VX9L=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxMXfD1Ji5airO3TuRl2EC7xcUF6SE3wbAJC7ruFrto0TDiimhvCeKEZxjm1TE3Lbk4Wbe-fKUZMieqgFfa0u7xsWoqVdjtnYduLaV8ELZ-mIVSZOmMCsJQmOgdZvhRNbyRCt725bs7Xo4=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwgeu9m5RBW7Xc5A-SvPS2ezggDiSTEDq9UQPRL3LrN9P1uuaMO2TSfSRrPVw90p0-k_EbkTJm_uDrAp2qUbey4u9KkbdPKooc_qjSKlpVMIegsEpYqqpeTkO-__pzI3iT7Cg53wfql29s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyTjMHU3KuwOXrkovEL4nOce97gv1RaR8swaiuO0i0BnneTXUDu885JAlONbBnE84V6jl8sscTpq1_mkebbCnSUDZsVLGOJGNDwKOgb6eEcA2FZI_i6PORK8W2W53cvA6Ab1B69xg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxOTM8dgzsTKPxoSCd2SQXhMBlRouzt_faD2jIFX9jpuKPOZOXKvsuzOinxsdIwP-o4xSWtb6eW84VwCwHce1YXO9mxFKMnm8LaaAipdNcZaeGF9fp8zUJpNcv7rWZUIuP_RDeA9VmG_jeM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzdwsEAZ7RSl3lJDEMR2-PZUMonNoBZb-592dpEl2ef62nm_tGuFnAF_11U222BJHDxZcYzQKhOS7XmjJyRVRtiQbJKmYDgtzlIYPHrUlKpWJyd8gW7a1eK-hCyLrs9qb959Fw9=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzj8yP7cuAoT2Jyz1nnmRgSWRlT4kXK87slJ2momCXt9Ha1Xn5hwtoMECTdQ1uxvxWERlfdijssBWURROD_Y5jqlbYd-pOnEguPsvP3y3GcvK4pwDlsuTQtkOcv3dFdWcoJazV_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzx52rSbEwNhWqA4jnWGu19HI94mH_boJss3kSOk12OjRGuFvYk1E8OFwIG1Eimba5g-gCMEacXXTpwisy-aKuKBPbyV182YDnomP6giyAzOloUIyfW5tROQjxFomM-ZKoRjAApGNatFt8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzmiZZB-e5gUpMHBhm1c8r5pzl-Vwj-4ktbaq2xoi7_Umw33-uhb-k6ADVOWvEATQQTI2SGhdXpdjaTLyT_sy455CyDbmAQQku075_BiqPAoVEMKFeLES0CdY_rpUmJDeNuEpJfhw0n5W8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxutyVyI51VRD07fKJrYSyoc9zlMS-V_jPSPWmN3u6TdJKiDcH9oJTGnkAlGRIheKqlVzeM4kbHZ_wjXNnxenU1f0tw7KQ2qfB5s6wxDTmD1cMiL-BiNVvN1kARISTID4rI61AF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx7ETy-XAqiFLs7X1RVAqYzC4e3A5UXMhNweg79zN7-qwcMb6HxwgOoP6laJb111dN_tmSpaIZES-NR5odSbPB0cWnYjcB9iZ5tZSMoZX7qion0rbBk3FIy1BoTIG4Cf8qE8jNy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyl-SJKCIEj2rlBURgd6YYaVgN3NAkH5lcWYO6ozMzQB-pmNfT9MgRGT517BqGWfOLaIKRVWCz5NyZxOMwmzYuqbEqU4GnghtKrjHVcL3bY8GIWLlKWdrA0kOg5qrAYZSP6YjE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxcIn1M2TG8YyO2bf6327BK74Vw2-KAzYy8sk9hXa0Ylfp9euxf2g0dY43AGQYrW6ZDSwWOLN8hPMmFrmijbnJkURm-7hK63KPBlL4ehP9XFgSPfmklk57Zd_ePvgn59SDBpObG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwy8yNQKZTerlMcmfXy-aoKRER4_yyzMdMxTMn8C76cmyu6xTP2ILu50xsDCohVXgZuIOx3dz5hmkf2gTZahcp3Z14jlYSsreU4u6eE5o8pLP314q5KBts1D5mPfKKGMnuvKihl=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwdu57qn0xDYozp1dRQ74hyv-vx9RMldbIL_v2rrUfGOPYB78acJGy0LsCgtYt7ic5-Ir5feLSJrSU-BX2i0lMNmGlLwrDDWQhPeOrPiHN1COiXnpXvFuuXkCY2eJkmvZMolkSqWIH9iLuA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM_KJVx32-iHpb0xS8H1JrGer2SFCxL6CjcfR8v=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "kat bartlett",
+      "rating": 5,
+      "time": "an hour ago",
+      "text": "Myself and my boyfriend managed to get a walk in appointment for a number 2 foot scrub. The whole experience was amazing, they offer you a drink and make the whole experience very relaxing. The scrub was AMAZING!! We have been travelling so have not been looking after our deer and this completely renewed our feet. Thank you very much Hailey and Anna, we would love to come back for more treatments - if you are in search of a good foot makeover, this is the place!"
+    },
+    {
+      "author": "Adam Alvarez Coreano",
+      "rating": 5,
+      "time": "3 days ago",
+      "text": "Good vibes and good service. Ask for Suzy"
+    },
+    {
+      "author": "Luu Paul",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "Kĩ Thuật Viên Thu (Annie) tay nghề rất tốt tôi đã trải nghiệm dịch vụ rất tốt tôi rất hài lòng và rất cảm ơn buổi trải nghiệm dịch vụ tuyệt vời"
+    },
+    {
+      "author": "K T",
+      "rating": 5,
+      "time": "4 days ago",
+      "text": "best nails i’ve had in vietnam!! my friend and i were lucky there wasn’t anyone in the shop so we just walked in. staff are the best and so cute my set was 920k vnd i loove them ♥️ staff are very talented in nail designs would 100% recc"
+    },
+    {
+      "author": "Chun.",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Cô Thu gội đầu mát xa đã lắm, c chủ dễ thương"
+    },
+    {
+      "author": "Aurora Ringen",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Best experience! They are so professional and talented. They made exactly what me and my friends wanted."
+    },
+    {
+      "author": "Torlae World",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "I walked into this salon to get my nails done, and it was such a good experience. The manager speaks really good English, so communication was super easy. I got my nails done by a nail tech named Anna — she was incredibly fast! My nails turned out really pretty, and the whole thing took only about an hour. The price was great too — totally worth it. I’ll definitely come back again the next time I’m in Ho Chi Minh City! 🩷💚🩵❤️🖤🩶🧡🤍💙💛🤎"
+    },
+    {
+      "author": "Simone Hentschel",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Thu gave me a wonderful massage and some tips on what I can do for my headache.\n\nThe rest of the team was also super nice and attentive.\n\nAbsolutely recommended 😘"
+    },
+    {
+      "author": "Claudia Lau",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "I visited Glam Nails Spa with a friend to get our nails done, and we were pleasantly surprised by our experience. Although we didn’t have a reservation and chose the shop randomly, it turned out to be a great decision. …"
+    },
+    {
+      "author": "Hui Ling Oh",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Bear (yes a guy) did my eyelash extensions. He is very fast and skillful, and he has done an excellent job. Best eyelash extensions I have ever had, not even in my own country. Very value for money, except that many of them cannot communicate well in English. Not a major issue, can always use the Google translator."
+    }
+  ]
+}

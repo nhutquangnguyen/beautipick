@@ -1,0 +1,116 @@
+{
+  "url": "https://www.google.com/maps/place/Diamond+Fitness+Center/data=!4m7!3m6!1s0x317528d282d7daa9:0x865031fcbfc41676!8m2!3d10.7919103!4d106.6876665!16s%2Fg%2F11bzt4dc6_!19sChIJqdrXgtIodTERdhbEv_wxUIY?authuser=0&hl=en&rclk=1",
+  "name": "Diamond Fitness Center",
+  "address": "31 Đặng Tất, Phường Tân Định, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 3.0,
+  "total_reviews": 298,
+  "phone": null,
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7919103,
+    "longitude": 106.6876665
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyvLaYh7hgXvjVR5J1jwd49it1EeIegOZn5N-cxA0_UNvS9Wud_tHI-r7YvTfFGmcuywn3cu8sg9omENivh7CC4EsirQNKR7U8O-X5gIX7Zu_RJpTjwhmHlNYccj04_u1hDFwk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSycvHEKe6Zu88psdur1Wnm_oEPcR5rZ4kwfpWKbfLRiidl4Dbo7xlp57o4mZkE5NsEwZ_ns301mHb_34xrcQGRI-ZcNLultQgmcqoXVcvlFqW2i_q8l3nX4RysScDkaMj2dfzfP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz6eg9T_92be1PSZWddYrecRh31KvbRi4RM4cv67PFOAWE-Ueg6FcvPeNsmgdqauszRawcTOWmgxscoO3M8j_MYkzmBOMQ9vHcGfS1i8pMm22CdHTW8tp3W6a6vMf0SamCY6XS1Lg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNnCbEDInnRYLe5sxMUszzwnUlwR-GfK5UvC8FG=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNdZOSbe_Owc_YUAWkv9zgNLKelSg5ISWyF_59_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyk12638GoG1abGRAZwfzPROkxTJWwdGFfQM5fycWrz1svfgaOowrX0YzqIS6kAeb_-F6qAs_x9072rT4c-OOvH-PNyBWsT4A1wcWSvTHuQmGWx44qhitmSDwV3EcGoC1M0dRE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxsJcCPflpxBR8zayJkUQN9OvcAREyDod79CW70P7F3kY6CppJhYO7a3gRVlSFETjgm1sn0-fe1IiG9KX6mfvSFnSSZRXVUcEOyn-AakhB02pmguid9i1KQ1zU0umP2cfg7NAmH=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyQ135Vs2IcVWt08r0pBVkITVsqMURjOjKCZkq9Wj7Vf-pM_gipnG-2xq7ZDktmu-PWdK-lpTbC9ZoqJMgYwKXlEeZC-ADJmOXKewGfHhK3f9uVKfezXewZhyy4mETHtBW-BUxL=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy-59kQV1VFn-quDEpNLAXqLayroOBCF1BrTaeygYgO-e6aHZb31NsNKJKBi4J1syvHP3kPaWGcjlr1HPAWom8A3ST6pqRLYUlBW4tMIrnsdbnSn6Il0UavPc_bLcQqpyVKnZnC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxx2G13aGaQueoiuTrQATDGA4PZqP0J_Vul7plpjbY4pkkatL1VXpz40myqCvJBMSIMRNr_ut_D2CeQlXpYi7ROhlBiXfQJbPbaMRZJaa5-ixZjuGmyOl0scs6iWqif5fceVH8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwlh1rxsURiYZ5wiRg3QKy81rEYqRy9BqHutHNuSBf_2_WpnF5YXEUzem5Ci2VfYf8TlZ0V_jDsJkV_EuTTdXHI4J5weC3rd89UPL1gnRv-zqvgepJ_mZDsRnk8lVp4D6c8wGY=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzT4O-x37IAjzWH9Go9mtsPk7-xOTGOzldoMX4px-GUDYJyLNqDZAGUibWz1c7IXsdVPJN9E13DKfd_wYgHIgsT1OEQ3leYzxn5BY7uYUDw1bOZKGZucxXzsTHWWMNM4pDQloM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5pJLkDP86KeD14H5AfshziYdz8H8JnSOHqDpPkshqo94Vj2bBoN8u_cgnqKc2rHWsGB7bpTJvKeQvWDVss4m18SqUrif7kIuveTIvkeF6aI26z9ibTVk_y2NihMFRxGij4rUu=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSypidNvkQVTvEWq8fSvG2Z4YaW-dZ5mjNZ0lkZdCsGXH4o5zUx5sPQ9Ld8ytwYzWqNxBPDFp1c7soH-ubFz3WRfTnyBOc_G36XRkMeNJK5Zu4ve7Q9Vnve2LfMrsrXGIDLzTGAP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzk5mjrQ2rlKqYjtptaSA7rf0o-LL9afvnNcV20G1zWkhWCdy3o0Sz0vBotW7ZjT_IkMuu0wnJpJFRE8L92eZpAMre93HqL5zX74bxSBlwO1Wt2nUer86br9JmzqGABJWtbHzKN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxnnuzj4MfbiaRhTo8sg7j-UrvDx9YD9jLmTTkzWqu4qJc-vxf-mNaYY0USzfSnAkK4OLlx0mVV8klLJ_fW0zVpoCohuicCKvFna9zGq0iOi3J5KbNvb0JSKM8lpIUS4v4sdvM=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz1lo3Dthq9vWZaPCx8jae7nIaYL5hGjFXo2MNt5o05lN4Y2Fo3m1VWraJ-EqUJQ8CeFqXZNAEKdiWP-coCsvSRn7qgxsBGH1XtwRm7AP0be4aCJAKPllQnwhCuPmirSw-CjHcGog=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz119USGlC8wJoEb1On-6XuLcTeMTSTsrnV7HQB595XBuaJGkJQejblTOS6qt_nF2xSWeQfwKiGFhmvFz6kssRVBdgNAOfvYRid1lqDQ4Kq31fwKxXCGy3oQ1aC9PMxnVHLLi_Q=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwNTA_UAS19PaNlAWQ8-rtioWYRe8CTJa0auq5EKmE2CscHH962hVzgIUZW9k6H4eukFOPnSCKvtIZZXb7LVegNHWlgFAeGVq_bd10UO49pw1TlWM0d4tw-nfMG-XrIIEYDQLmc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwEnrfvKqZRQEMfM6DYpJVdlisI0CGVM60dPDz4G1FpRnIeY2MrJrrAsRZY_Adii-uDQWbTDY-toj7NUU-sfmL1gQwHEXLlMAbMkRfzGtyV9L_Bx5tD67Kf_TmxEn2qmuf14mNtbw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyz7QDgL_VV_FQdpO2-QxISx7Zq_fS0HWGNXv6ry-KqUw0KyWThWZ24UIcULkNYghjg2FEXFsh9_LXucA_r6oO6XbmKTSqll87DxxxZPdtETm3_qGAacenQfM9mIrBlyT6vfu0QvQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy-Z_ikGUdhaI_FH4oeBj_zI9PLIV1XPAEiMicJPmjlk9fGmKKjDj1-jAf3jay69WRWKoC-G_Sc8N7nc4xRqsZXNNYnZSvu_fgnAJ9YUNnWKV6PRrh4fhJqEi0H_DLrqXHLyvph_w=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxOByE4h7hSMyq1HkKdRJjFsksrbqK6CG-Cj6ZAv8TqYRZi7EKv3A9BZYsmzcD1fl60VSsZBpWmpAxamem0NXWCrEQEnBhwsqNxmSZ30u3wNrt0h7IXvAjn-dxGS6VyFyCjHuvTdw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSynJO6JuM-ZUprOEJ4e7JdG8cWhPCB-LynR-ZzesoQ18cte3pLkZBE6KBeQgM2QST2YxQRnTJDIFD-eDjFMOS-kHe_QpIbZB1byH0CE6jTjB0prjaKYr72gV5i7sCvZca42_ZAFBg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyP6vkBcSPUsMHCq56iL00DO_SQ8Hv_z1UPPYSgtzX65bSu2NdTiuEp1O2HwyAmUbsNwmuSSvT2S7RhCs1SEHN0h1Qo6IOrOnEtlyb3dxW9g0hKLFDn_zdUMWCnprSGtNKI5Dw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy6wNolbTROT2E_iSBgHNPBauHYjQr4Q5YjWvqyuYoh5QhxbkcRcgBQPbYc0e6hD4E1T7xWTFF6U8wowU7iHU8xEJzP28bYthJd2O4a7qQ7HTfyurzvo7Ijn3lyLZsKjhn3ntKm=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOBcEIm2FC9WcfiIVAigDpjfI9hNVsdcU3BRDtC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwQeCeGVxKlb9SwNyhwKfPzD-w4cR1fyK2cbOjat9J0ZT652oQGWNMvuafEpM6AGzA7XqffWQlMNai06QqoB-oe4OuaY3i4LxgY9MU-y_MtB_PE96yjgs0r5OtEZHEN97Npi2Jy=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOHlXq7RxSL0SNskmPpmyOjHyeByg3KQB-N9s9m=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPPt7YKLe0KjYhn53srTGmMm9kIzixaaExgH50B=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwMlKh-Qp4-eH6jCkBpKgEHn_a0IiOveV1YHPdEs9eqw9kTTaPzV8tyhkk4zGVvBJXMvPkI-STMqVyBInbHdR6icHgRRQn00H7PVVpNDz00xWL0OAGjzaHzZGoMaTulf3zikZwhrA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSymTTtuX6y_rxnPy2iSDSito2VwKxS24DR1XoI9cXCc-2PSV9EGL7tLXF-AMDdx3pEXdqpBJ88XB1qESEHwHoF77x1mJU_yrxa-dKb9O3M6Tsj1Ndj5VUatmBH9qLk0fUbNuWIv=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzPrOMsufH14khbECVU2DGWZgatlUeg32lm5Tynn13I-r2NbUUwQvkFd0IguXv6lur9C7fSB0VWjAeqKTxxdrvfN4aF5782vBm3IvYrywIk8_7jL3TBss7nNu3KOdiOsFgDIfI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOJ-I-kHUh8SpOk5XZ8jRpxTnHxsSM18qCj-x7h=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyw5KUT5rgEZT3NE1_paCrs-DlOrSLwO3m_cYP6H0o_SprR0lj8vnwGs9IZU32_sFW0YH4D7bLjzdFAtilizN3Y7EdHO09oLLQ_8ShtnHyRWHC6SxyTg9fzlFcYwfSXVnLGsHmf=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSya0cv1Z3tvvA25FBO1hG4GDiUbH1ZjTV9dU8zkkiGY-Rjo8WLlEj0vosg76lKz8cqEZlVUQ4S2NFcXbY5d1Cg0FEPEO6Bj0LOZgdXCVdBMLbHvjWKlQn8KYj66J_CowH9R4ZxyZQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipOV2CC49sWfl7elSbAwLSqs23lFbkpx4fEsJGB_=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzjgnl1DQo_TbifLFh8y1NOCGSjWV5RVjZZS4Jw-LWRr-taOr5H3DpgcAjfPJaTJmzutf-WhOu2Mxry7VY1LF92ArKAGf6z7uv7L0ZxBxb0Gc3vJMTyYTKNeMEu4QJc6ef0_wBnTQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxPQccd-btyNser605ZLxMYQlaCg6K_aVsjYL7WDiW4rZZnKFm_TbtQQfFWoZg39Ufj5ZlHfV9zlPRWUt9YX39HLF4PoEmxxio2MK7Go54dsQFHJtYy15nTwUZi-GawmiyT8WIA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyGZUjB5lvyvQMHk0hvG0kiNsa9ykXhlhFr71f_Dh-1ytzx-xgLr7QXZJbrvIvdUCV1QsbXZXoNRdkESAJo7p4eogL_K1IM_gzkibvZxuIo1ckOw2AzhdBMXFDRoD4SFocAIJGlNA=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Trung Nguyễn",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "dịch vụ kém, nhiều quy định kì cục, PT chèo kéo khách, bạn bè ko cho chỉ nhau… nói chung là quá tệ. Diamond Gym h chuyển qua cho bên khác."
+    },
+    {
+      "author": "Mạnh cường phan",
+      "rating": 1,
+      "time": "a month ago"
+    },
+    {
+      "author": "Phuc Le",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "kinh doanh mất dạy. Trả tiền cho thiết bị, phòng tập nhưng luôn bị PT làm phiền và thằng quản lý dạy đời. Nhớ nhất 2 câu của nó\n1. Bạn tập thì biết giá trị chứ người nhà làm sao biết mà hỏi ý người nhà\n2. Mấy trăm ngàn một buổi ăn cũng hết, đóng tiền tập với PT cho sức khoẻ\n\nHãy cân nhắc kĩ trước khi đóng tiền vô để gặp trải nghiệm kiểu này"
+    },
+    {
+      "author": "Võ Văn Cừ",
+      "rating": 5,
+      "time": "2 months ago"
+    },
+    {
+      "author": "Long Phan",
+      "rating": 1,
+      "time": "7 months ago",
+      "text": "Dịch vụ kém"
+    },
+    {
+      "author": "Nguyễn Hồng Hân",
+      "rating": 1,
+      "time": "10 months ago",
+      "text": "Diamond Gym nhượng quyền cho chỗ khác, hiện giờ vẫn có thể tập nhưng không có nhân viên Diamond. Có PT đi theo khách chạy sale xong còn có vụ đi vs bạn, bạn chỉ tập cũng không cho 🤡🤡🤡🤡 có đá chén cơm của mấy anh đâu …"
+    },
+    {
+      "author": "Hoàng Trúc",
+      "rating": 4,
+      "time": "Edited 11 months ago"
+    },
+    {
+      "author": "Lan Anh Nguyễn",
+      "rating": 1,
+      "time": "11 months ago",
+      "text": "k tốt"
+    },
+    {
+      "author": "Phuc Nguyen",
+      "rating": 1,
+      "time": "a year ago",
+      "text": "Totally a scam. I subsribe 4 year membership and they just shut down all of their gym centers in my area without any notice. I just figured that they shut down when I got to the gym one day. Worst service, worst gym ever."
+    },
+    {
+      "author": "Liên Lương",
+      "rating": 1,
+      "time": "a year ago",
+      "text": "Âm thầm đóng cửa chi nhánh không thông báo đến hội viên. Trong khi hội viên đã đóng mấy chục triệu đến cả trăm triệu tiền mua gói tập."
+    }
+  ]
+}

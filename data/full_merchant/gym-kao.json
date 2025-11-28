@@ -1,0 +1,101 @@
+{
+  "url": "https://www.google.com/maps/place/GYM+KAO/data=!4m7!3m6!1s0x317527f405f1d64b:0x87ec42b4fb2f4393!8m2!3d10.8035362!4d106.7383809!16s%2Fg%2F11kt8tx94r!19sChIJS9bxBfQndTERk0Mv-7RC7Ic?authuser=0&hl=en&rclk=1",
+  "name": "GYM KAO",
+  "address": "14d9 Thảo Điền, Thủ Đức, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 4.7,
+  "total_reviews": 57,
+  "phone": "+84 767 380 156",
+  "website": null,
+  "category": "Gym",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.8035362,
+    "longitude": 106.7383809
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxJU3cRcwGepks8cMcw2lnLC2lj7mNHT6AmZMoZbqkXoaxB5I03LvM4OE8yhsxKs3kUUfHvNwbL5JbfcLx61ODjw97npPqMGnAviJliyS3KZgArOeGVsCJmdS0mpPk2CyXN4TPK=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxe0LMAlAKEuSJRwoCl5gGpefg4Q7rqG1Er2hqwp1heXy00t6c9rGnsyo9CicYOIjsY7p4wI2khhTfkEl-7B6cKMD3zPMRXEQ6KdeTRyil0XR9AdkItlagEMrZDoQYhgT1GB14R=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3KxAoAcviadCxSq-atKygPA74dXt3B8d_MdsP7h24flrrWnCtso_5ZMEss_alYLFxPzBQwjuV85BPJvX_5NYN1_GhSEnWJRIKwEa4qJymyT3LlOr6il-YmhoNf40spl0sC3Mg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSym2CXi3U1LR_-dBDQoAjvbJWYwgonrKOoBvzjiLbD60Yk5UYGHVOfS8uRnfjlmSiYFI5uwHfAeq62lfnJCHVsM0fKFYkYQHeKQW9OKRiqvS3s_GLSrT6fb1rn5l6xq89w8KiHgCw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3VYwJuRiixgZQO8c2UUvjaXz-ZaWV8MP9-eBj0uYez0nJlQCNSQjb4s9khcd3EHEvsl9_slV2zxFxYeDRQYhGvqbkbWW9gJKeBT3mvireMNv2NX3WXOMazBzq6vscxvj3FxTQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwp7d5DzvTuo3hLgK74JuOaRO2LVwLfiuzXtZ5WKXaJMAqTNKHh4dY2x_-aJ15SceYOnvUdfTrNeYPMOEXs_GWqZivAjYuVe_lSI033TKQFsBPctG9zSKxv4yMw9PCEbUMgmnce=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwP-58rRNJDESGXUX6PgHNC9h3bUdebz8GPp2Dzmkvz7UckrRS6v7DzWuANoeAa7PdmI7f0HejPrOQklVPrc6WIpVrspxLvh1ResnjPVK6MmTWJqScUJuR7pP_dx4bZXA9juag=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyaAjG1ZPpCMD7tr4eik6FgJOTTiquozqJAPI8YPraVKS1ShFG8mBLTGt4SOOE5ZSKu8EuoPwFvZ6xoVczxGZ8oeQv3xDfbRwzPSC40axCzF3t3tzdmZ6AELZUmeScqjPbc0AbrkQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMQZfrNFPJQxMnv-WUSpWzIe_yv9mh7F3GqLCuZ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyVusL9skNQ7b9iMVcEokblkNnQZbrxr3RwXwqiXeek24gIqzjbZJfsEvEtUvdgSYpadKMKMDX76XB9Rei6pJyXSdNQmtOgkVesR82UHvLri2zwJdmEDEu4CEHyUFa_qqTx_0y8UQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzTDymrZRP2HOuIWgf8XNVjIt3PFqLiahDg7r_4s6_lmUa7UwFuOV8SDva_AP7L_GdUQM7gX8OhB4P0pNv0_8ee8itZwve9JUsABALcCSi6k6ROmch6IeY5Xup2zeum1bjO8Jk=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzacs8AytP4xqAxrfmR_0UMF-QOCnBFSpvdZ1JO1vUtpRiHpWSd6JWF-QNilM8l3BkTqWTI_St78NaVFsHbMbys_xUEnNu_ofTiHNnj_C_Ho3cnnerc5CqCRUjmpmZxarb34clr=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwX_dN-baIEm1POsD6iOfAUkKI7wjJ8hEANOIfRAyVFAOtQS1OZUDEub10mvG4uVAoNHfdfiuBYIKtkp4t46LLngtiw6-7auWUdP-gZUENFu-V4OKtBtV5UWiEHzBG3EnYprvC-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyHmcYH2x6lN9vHK0_a1qzfC1SaRqXbwJH-Y_GD4G1AeK6-3spFiO0AR81_iWYtW8ndsaDnDs6tjRLrfP9JhfDOcJy7G3TkBr_u1g7dMHaR9n2SHCa3GCJxd7VZFTnTpzLLmKOaLg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwo5LAScDQfa-tKmm_bvM5gtGQAoowj10zgc8uJhqVsn4RtzAOeIg8rO0y30zsPf1Sd2XcoWo45PyoptxodYKl6aD9sGJUwgUvnQUTc90iSDevK9n8Hq_jkao-twsAWNrAX3Hlnug=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxexLvMOP9EdWOQNEO6CwbhN8Ps_qLpq9Trd-rzizxAlOE6LlvHfGCSRyYs81kwd72lAms17tVP-rnam48V3-xBpcqKovwHq5PQf37nFRJXpV9VW2CLla01K4cZuiEmrOY8DQd5=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5qJIE5JZInZa_FqX748MxVkyEdAWEkAKMTqPZ04G5_21Cd_yGqse5_oqr3GwN0H9DmgXlYWzHf5S9GUYVXXGSXaqU1rpQRl1TyDm6BL_EXq-40vD1TcVkd-fNhW863wUhj6KgIg=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUyOgp5wPsfJQEjIQS2dF76XlS3SUVa1aXC1bckSFBNVsYuL_1Yn0BmI5XLAaXiCim-i5UyWBXxQ-2N3FqnNGzmBUe-GaCtVRHc5CR7x0--F9KdLMjhz9Rq-I61oLxwK7peXiZWQ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxfV3cuUJ17gfV58W12UHLM6ElLAOHGN2bSueEWDmKe71JOdApT_78hg7Uv8EQx0Z7-5PvJV3T9KkTN77WqxjNgaRG-dzu2lujpwVtz8R27mfZ4tzXQH8mhCvMksqtJkFdk9Uny=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyiXM69s8SuOZAy678rKLcAhGaGHD-U6WrHI8OReLGoYIoE_5LZnCqjm4G4c7juLGHantNEBOFI1xNatcWostAd1ub-eaqQ_6rsR8uDjFZ2NozRJXLxgIgzoMbVX9ThoBEoj_XJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzeEobwxgcoXgJ04d9aPeHonRUhVxU2ma8Ir07O7X0MxCUxs4o2Wk5gj4FERnauuZJN2yElloG35RJzLaSK1oLMg17cNAxvyxdRJ7-ZmBAriTQhb8ApvGcmCMl2agQtCAK0RRVQB-34JR8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzwxbPj68xiSrqZ41WIQsp6X4IWD0_oCDpIZJHQU20XsYliArp3q_v4gDV7hBWTvy43KbL3nKsMMMDlTkGLlXMe4pIH2exrSz1xP9q6G-sNcC80yb5p3lFa9DCoWp0S8coBw-y1DtMc4_s=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz8_10ix9AtDfVhiVWnf2Uqvioe8nJuTxA6RuhOFX2i94f0SyLkYWD4yy6S9_6VWZsNikHMC4IlXIjcLSTlUo7cNzy4190rSHakBq58UuOq_l_R_bDJRGpsZpx6s_gT8ZCqa-Hv6jhSN24=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Hoa Pham",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Tập gym ở đây không gian thoáng mát. Tiếp tân thân thiện xinh đẹp dễ chịu..\n\nRecommended gym at Thao Dien"
+    },
+    {
+      "author": "keanu stone",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "The facilities r very good, not busy. The staff always kind, friendly. Highly recommended, only 800k for a month, 80k for day pass"
+    },
+    {
+      "author": "Anoop Kapukotuwa",
+      "rating": 5,
+      "time": "3 weeks ago"
+    },
+    {
+      "author": "Peter Martin",
+      "rating": 1,
+      "time": "a month ago",
+      "text": "Very arrogant people, especially the owner. I been thrown out just because moved bench couple meters to cable station and did not put it back. Bear in mind they have just only two benches. Been to hundreds of gyms but never experienced such level of arrogance and non-communication."
+    },
+    {
+      "author": "Nico Seemann",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "I’ve been here a couple of times now and it’s always been excellent. Very friendly staff, very clean and they have everything you need for a good session. Even free towels and good music. Can definitely recommend!"
+    },
+    {
+      "author": "geoffrey salmon",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "I’ve been coming to this gym for a while now, and I couldn’t be happier with my experience! The membership fee is incredibly reasonable — only 800k a month or 80k for a day pass — which is amazing for the quality you get. The staff are not only knowledgeable, but also always kind, friendly, and willing to help with anything you need, whether it’s correcting your form or giving you training tips. The atmosphere is welcoming and motivating, making it easy to stay consistent with workouts. If you’re looking for a great place to train without breaking the bank, give this gym a try — you won’t regret it!"
+    },
+    {
+      "author": "Alexander Dean",
+      "rating": 4,
+      "time": "3 months ago",
+      "text": "What’s the monthly or weekly price? There is no info?"
+    },
+    {
+      "author": "Mascintos An",
+      "rating": 2,
+      "time": "3 months ago",
+      "text": "Phòng sạch sẽ máy tốt nhưng nên mở cửa muộn hơn xíu thì sẽ thoải mái thời gian tập hơn vì mình đi làm cả ngày"
+    },
+    {
+      "author": "Mr L",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Pro\n- gutes Equipment\n- sehr gute Musik (ich brauche keine Kopfhörer)\n- freie Handtücher\n- sehr gute und nette Kinder\n\nCon\n- keine :)"
+    },
+    {
+      "author": "Quỳnh Trần",
+      "rating": 5,
+      "time": "7 months ago",
+      "text": "Phòng gym sạch sẽ, riêng tư, thân thiện, chuyên nghiệp, đặt biệt không chèo kéo khách hàng. 💪🏻🤩🌟🌟🌟🌟🌟 …"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "url": "https://www.google.com/maps/place/H%E1%BB%9Bt+t%C3%B3c+Qu%E1%BB%B3nh+Anh/data=!4m7!3m6!1s0x317528cced4ab0df:0xb1f27b3c02f78548!8m2!3d10.7915609!4d106.6922988!16s%2Fg%2F11c54_1w76!19sChIJ37BK7cwodTERSIX3Ajx78rE?authuser=0&hl=en&rclk=1",
+  "name": "Hớt tóc Quỳnh Anh",
+  "address": "111 Đ. Nguyễn Phi Khanh, Phường Tân Định, Quận 1, Thành phố Hồ Chí Minh, Vietnam",
+  "rating": 3.8,
+  "total_reviews": 13,
+  "phone": "+84 338 008 985",
+  "website": null,
+  "category": "Barber shop",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7915609,
+    "longitude": 106.6922988
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxULf1E3bXDYUm-r35NyMhi8gw1HPevnt5Sw_3QBV_K1O2Sv_2RwWqDJOs89LJioU6V8wkBbECDImxSFwGJoKbnBunbo8f5KKJCUNxs0Eserm9krPC9QRjTBr_0exzDmTjWNOGI=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw3r3YXza3vJ9Edr487kNEL7duINUCz1ZggtRmn8pF4_W00-JK__y1U9NhKmSZyn7FHJHc__39eWGT2wOuaqK6mxyYRaAIHJTKsqjaE5-iQBA8UmSqleINLVXbXtIwi-1-HSen_zA=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "HTM 123",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Very good service:)) absolutely recommend"
+    },
+    {
+      "author": "James Chen",
+      "rating": 5,
+      "time": "4 months ago"
+    },
+    {
+      "author": "Bao Lam",
+      "rating": 1,
+      "time": "9 months ago"
+    },
+    {
+      "author": "Thinh Cao",
+      "rating": 3,
+      "time": "10 months ago"
+    },
+    {
+      "author": "tam minh",
+      "rating": 5,
+      "time": "a year ago"
+    },
+    {
+      "author": "David Bey",
+      "rating": 1,
+      "time": "2 years ago",
+      "text": "Not a barber shop."
+    },
+    {
+      "author": "旅人",
+      "rating": 5,
+      "time": "6 years ago",
+      "text": "最高"
+    },
+    {
+      "author": "LZ Wang",
+      "rating": 4,
+      "time": "6 years ago"
+    },
+    {
+      "author": "he thang",
+      "rating": 5,
+      "time": "6 years ago",
+      "text": "Cũng ok lắm"
+    },
+    {
+      "author": "Nguyễn Cao Tâm",
+      "rating": 5,
+      "time": "7 years ago",
+      "text": "Tuyệt"
+    }
+  ]
+}

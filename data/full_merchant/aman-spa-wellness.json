@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/maps/place/Aman+Spa+%26+Wellness/data=!4m7!3m6!1s0x31752f750ef85179:0xe4faa0df54fe69f4!8m2!3d10.7737303!4d106.6982701!16s%2Fg%2F11hty9yw9r!19sChIJeVH4DnUvdTER9Gn-VN-g-uQ?authuser=0&hl=en&rclk=1",
+  "name": "Aman Spa & Wellness",
+  "address": "128 Lê Thánh Tôn, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh 71006, Vietnam",
+  "rating": 4.9,
+  "total_reviews": 563,
+  "phone": "+84 358 725 749",
+  "website": null,
+  "category": "Spa and health club",
+  "hours": null,
+  "coordinates": {
+    "latitude": 10.7737303,
+    "longitude": 106.6982701
+  },
+  "image_urls": [
+    "https://lh3.googleusercontent.com/p/AF1QipPsUaJs-bmPQKlvt3k1SGanVETvXEFF-5Owq43H=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwO7W5iBPArRS2h1mSfen-IC2rOYrtQp0fMKG8r2nNai1Lpvddt5UUGk8eobr_WSFMFCidUwl6Bu51vyD1M4mvutSFC5eFpHAEykdNARzXJhzazWyr6YyAA-U4UJZ7kXtcz4od5k4bi8s2z=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipN_qtLfcx0pA-mDElsnMxzVYwZF0q4u6Lwx08Sj=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwBYSLEBS8NfppO9XzTNzY-cGf_AfhV9h5iVsKjtWs-V-nXMeH6r0Ok542kCQwUG54LDgfBKTgZ5Y9sLv2Jd2r21Y6t5N-t4avzRjcaInV2rO5O65M_UCVDUzUNN_0uGH-hkoyA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwwhPj7YYYGrKZQDiEtuiMe4t2PQOsGLwdTqJyb7OTURLOwz3i3BOoeGv6LtZwoWl5bdw6PZs7XyZ1Eex9L86h5ZjCaaoHZAiHAIH-j12edXXZ83sRNiVgpGTUg8uq0fq6L3iEz_viMK4GP=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPt-bnKa4-iUWD3a_RVWN_GGv07D99GEXqazLgmi0dQpsmwJstiept2wITIqOoFXDqAytbeYOr0N3yfUHX1C5cLsucccEWl-ck3MqpE2pD-yjYAh_dOjpPGUGNkRMANNUbnNt-=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlMuDnQItkltzoSrEFgdlBWmkmjKCtIqsv5_a1qQVKe3PhYbtoPCqfW-jyG4LwI0guEddF4Z7IkX5x47_B4caOaTKRlMGof5Wcr0uszQS55XX4YROoRj4Zi73DSifYnd0YIiRA9dE_vm-o=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxtNGKZSe4aVLL-EaLY0ZVire3l5je-v96RxvOfE0la7xYULmGRGW2lRwJIpsV54_XWDtH2bJeNN7khRva7yvy9MFNdNMIKfGQJZpFWk_d5UTvSkRC4znARSs3ZrbvN7Act9onx=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzpQ8ZMcMi8pkecZVIp96XtDS387mwo9xW1_p8uSKXxkFHW-9i40etoqAV-OhU2qPpYeZE-aeqZSJ_IoiHFcsrL6HcfhIIJZOb7kY9UHq-lIrtMNYnua14v5KA1ttQhqSGtWIEaXw=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxDlR6DEv0qxLm2jIgvVU5NKrq1BDRQArWQ1KzNcpU4z7uhrFbgzmLKygOSPe1vMeiUx5fWjMJIiJm7ihOR5FU8a7RcEwPVkiuYVaGnlLyRWGArC9_4_DJ1tEj9JOl1Gpyi9RnW=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSygZ_GZDCn6UCoOm4ruz9Tl3jPL7QXUFJmjIXDC0A5ax_SZiVEX7-5Kcc_gG9AsFJ_s18B2shtVDxRNQNKeursezy0OJZH5-sKWfWSte5ufZTi5yV0Dkc5tbj0sZpRpgQB1LlkMTFQ7PG8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwqNBM3x8nZ1rv3u6XX3cDhme6r5QWWRwc6GBUSkiH9Ig7mu-FNCjw3aU47xav0-Awaa-wmpeHwVyKcqMWs1_lmrAnnH1lpwMuSelSTOeZv-HDpSFk9irdKK539fJEZCgGJWB4Wj9vu3SmA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyMjkLL2M9VDcn4epA0AdfiKN5vlQ-Dvnrlf-IUdmwTkTzkkoM1p4szlnnlN8khgrxiaHps0BtXXoIl2OFPDntxvo19rkRJ92gUMKGMdGe6MnPC9_hM5o_4lgeSdtvxLqtpYoopJA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipObhGQg0xgoDyTA-wcQ1vPWDeQwsCqwQkNcLpbF=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMW-DpXOo08Fwj2vfWfrC4A_mucz4sI94JsL7tC=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipNu7Q78s4fV5C8wYax206o5UyLmcf30v7s92EH8=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSynsN0w2EiC7a2V9Tu5hP_xf6G5rQZkc89J72lr5zOdEkwjlHe6Qbh12SC0XD2GaRaP9ExWYV2lETrzfAXnv_m1aBXqzUCM2yhWEupgq3aU-NT3nK92ynkgXk1fRCt02PBIZnY4n4ysdqsN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipME3YovoKPdfBEaL4pMJUFXK4kfH5dlQ-dWhAsa=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipM8dgTwOT_2L_daOOdj2i4JtjCsLSFuEzO8CWTJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMHsGRA6fUzXwiZsB0lLk05abqQuw04q_GI5-QE=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxUed57RtYE919AZruvsRBJ7pKS2x-hiBlR9aBGc1b_9hD_1pBYUpwmD1ZsY6GkU6DMwMxN2bZ8bfBrTaXWsSkS6wKSGiJbA0xap01mALM36rvZYBjKw70UXE3AirAYHXCY63bfpZBvXcH6=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipPb0SAm7TYEAthWD92vzWoJHJBx-b6S2ZaHReMR=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyWaWkf5KrVNshSzB5897fhlFHqWMiCuPdPfaRpSV8HOTSFM1x9zqGgcopUyKUTsKXLPRre7z6k-h4s9TEoufOf6jPzgs-bBEcZTkXGDbpxqufOweFs7F64wn8Hn1QeZ4uEuToh=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwS2JP9ikYCe5Q0Yxxdi3uiutP6kGTiMVax3BUbU_hJFp7QZu-89uRtQghTUNSuIKdsH2nmnFhixFaFx09g-gs7J7K1G90LvdzrS9zMWaH_Ff2G3pIbq5trRL--TJPpMUt6Vmc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzSnSwahg1puOWn0vAqSXI855YjlB2d90lG1UwzsYaDjnr-T8zj00q5j97NpW_DNhIPWmQOUSymuKjYzeCf9lM5sIHVt4ilYZ52vB-UodZd464twSyQfULNLVQZJJLqiQBCUCerYt4tK68=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz-yVKYTGvelNu_DVbvAfF5Styt7ojc3TOphRTblrxglvfeLhXVLk9i_tAUfYMw9ta4GB2lS-HfzoPJ3GwGa918IjlYajxeYMAoUxH3bQe1G89gvxweVjfixq-LjvG_u13gQjHimA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIYYHGpPqbH_WePQieB3z8ukVlQnbMQGVAJTSI6QvdegV0IGu7_Mtk0S24K7rZ46CCPIUVRUBFV2V_0pc1_jVsjrsDr8VIUsmWNEKLIFmQKNGZbWZM0RJc-MCNhoE1ZuOIv93iu8NiQ0U=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw9oayLYbJBz9OhjJOV54s0GqfclhQJrcudUF82S0GpbYLMgBsbrwVe8kELUryMRQH_pwY8pzXBOXsWIx8QCdkbRAidvf9iILFPfCm9EVsOuofrVrt8cpqA5Zp88eDh_mglyQrJ=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy5bSqKGYdxVBQYorkuEyz4kETbbJkwDyjDzRfuVdJDpqv91yD2T6M3uKgJlz0FSRdzpAzHNDTXG4iXqO4dGF5EMw-En1Rh6fVUbfHkpN8n6vVwEtvzmFccBiMHZdSTqyfypR4C8YX9F_c=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyfh5QiZnSLl7FZM8rO03XDlB0vZlXBOTqE0ku61co5gV0erLwQrkWfcgiNrFs7sRhR-eLB43bEDsir2BiBqtuen00OCXT_6vjomAfp1FiFnYYUKpWezqfDn_22QkPdz3lxsHdc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/p/AF1QipMk1fEWusQtw2iQ17ApzcP2w8b8REFfBLHHh4UA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzX-QTVV7rtq9iN4Vjs7at9Pj473jdElBEquRpb7F8nJhIfGnbQ2mfv3LNI1Yhwm5bwBQOFskNy-fG_DCZBatfyShl6wkmY23M44ws4SawfABEOWHhZ7wh_QyGb5pEhZ0B1wCMd=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxiCl6Ur_XBtEEeLriN8iGPItNER_bHdKfulJcO-hsZbM6GjJpSu7P_-VkOG6ZFvL_B2facFcb0_b4vgcjWmbJZwVxG6BOxdf9eKkEX1XyB-KFR2WGj9MUI-w96LqsbZyqQyGxOZGfLBvi2=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyfRJ_czrHVStdIfMqpCCorAHoUSUk0TgEVhjrzmHBHLG15cWdEptOe8Lc5W6TomQDQ4okbrRpeqRDNWPVjiO0Q80nVnc4nOoz-BaOzGfKrYrI-geIFZ-jx3ZAgl_D4RU4m4tW0QaPhS1KN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzpFqzpSSUzg0LACZZC_70pgib12Z8zXOcaXIYgvO5BUDONty_vebk8vMfgvN22NjhpfGNFj2X3Hj7H-j6_oX-D-_BAFr5rIPJQj2lbYa7ma4dMjX_DO-CAcHfYewWofxvCxwn0pWz7soma=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyu3KLANvTf59hfV5XjQoMqZJDm2Zv7iNxUjrYk9WzrJUkZPVb0uYyuPe6Qbvm5Hm1vT-iEKS27TP52XRhX4Q4Wjn6OLAgvPuyxhUpF-yJE1-UUEz_kHT-kgJMzFVet_UjlbxKc=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwYL-G4bsZ8NWCVB9qJ0H_IXvryuDUzgNqiAeB_uwD0gB-NP2yPogNSXS3Q8cayOj0yis7IUoqNzXIoTekOj9nTdKTdrZUriE9ptBm6DbkAShHTyK_QyzLsZwIfM2X0erSR3DijSA=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSziIZYTDR15HgJ5jMLJu410HA-gABOA3IQdJR4wjHPBqr6H0i7byqhuwA47LK-8KFnPbIgos1Dfi46UDbd8eK46Yzk8f1q8HwywnQW6KOhYWPE3shGaSPz42wVVTU8pjB-e_MOz=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWuDm_U4uG30wqaX2RLksmZO3LVFL4kO8GNYS5TArIT0hcI9tZoWAfIlbpf7XGPGm2g6U5f5VBBqdvzTZdb6z4WSSg1WZlq3k---sCJrFbDQPywSFbwiJVhi2G-NqvuqjLGNSmeqBFiPRN=w1200-h1200-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxEyRJZqeejr28J_XSUFwF8Q9ghn2MMBwfVL63O3KAP_GpOBMJXXz70PcJERlVsViSscY3R643EqtFJT0rVbAlxTMagh0MNVh3CpW9V3l7s4vc2wQVeY8_Cxxy9SCM2Pa4Duz8=w1200-h1200-k-no"
+  ],
+  "reviews": [
+    {
+      "author": "Nora Lee",
+      "rating": 5,
+      "time": "an hour ago"
+    },
+    {
+      "author": "Lagi",
+      "rating": 5,
+      "time": "2 hours ago",
+      "text": "Good massage"
+    },
+    {
+      "author": "Bich Tram Phan",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Dịch vụ tốt"
+    },
+    {
+      "author": "korthiwada mounik",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Nice foot therapy massage done by queeni she’s is good and well experienced"
+    },
+    {
+      "author": "Mika",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "ワッツアップで連絡してすぐ予約が取れました。\nフットマッサージをお願いしましたが、すごく気持ち良くて満足です。\n空いてるしとってもおすすめです"
+    },
+    {
+      "author": "איתי כץ",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "The best massage in Saigon!"
+    },
+    {
+      "author": "SH P",
+      "rating": 3,
+      "time": "a week ago",
+      "text": "Massage is ok, environment is soso"
+    },
+    {
+      "author": "Jacky",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Very nice and relaxing"
+    },
+    {
+      "author": "Salome Leinhäuser",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "Top!"
+    },
+    {
+      "author": "Gerald Koh",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "great experience! very clean and amazing therapist"
+    }
+  ]
+}
